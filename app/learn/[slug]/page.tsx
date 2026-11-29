@@ -24,6 +24,9 @@ import { isLearnIndexable } from '@/lib/index-policy' // v2.5
 
 /* ============================================================
    TRIKAL VAANI — /learn/[slug]
+   VERSION: 2.7 (29 Nov 2026) — VideoObject JSON-LD when body_content has a
+     !youtube[Caption](url) line (SeoPageLayout v2.2 renders the player). Approved by
+     Rohiit 29 Nov 2026. Nothing else changed.
    VERSION: 2.6 (24 Nov 2026) — Next 16 upgrade (Vercel->Cloudflare move, Rohiit approved): params/searchParams now awaited. Nothing else changed.
    VERSION: 2.5 — NOINDEX UNTIL REVIEWED (19 Nov 2026)
    ============================================================
@@ -128,6 +131,22 @@ import { isLearnIndexable } from '@/lib/index-policy' // v2.5
    ============================================================ */
 
 export const revalidate = 86400
+
+// v2.7 — server-side copy of the YouTube id parser (SeoPageLayout is a client
+// module, so its helper cannot be called from this server component).
+function extractYouTubeId(url: string): string | null {
+  const patterns = [
+    /youtube\.com\/shorts\/([\w-]{11})/,
+    /youtube\.com\/watch\?v=([\w-]{11})/,
+    /youtu\.be\/([\w-]{11})/,
+    /youtube\.com\/embed\/([\w-]{11})/,
+  ]
+  for (const re of patterns) {
+    const m = url.match(re)
+    if (m) return m[1]
+  }
+  return null
+}
 
 interface Props {
   params: Promise<{ slug: string }>
@@ -290,6 +309,26 @@ export default async function SeoLearnPage(props: Props) {
         name: faq.q,
         acceptedAnswer: { '@type': 'Answer', text: faq.a },
       })),
+    })
+  }
+
+  // v2.7 — VideoObject for the first !youtube[...] line in the body
+  const ytLine = (page.body_content ?? '').match(/^!youtube\[([^\]]*)\]\(\s*([^)\s]+)\s*\)\s*$/m)
+  const ytId = ytLine ? extractYouTubeId(ytLine[2]) : null
+  if (ytLine && ytId) {
+    schemas.push({
+      '@context': 'https://schema.org',
+      '@type': 'VideoObject',
+      '@id': `${canonicalUrl}#video`,
+      name: ytLine[1]?.trim() || displayPage.title_en,
+      description: page.meta_description,
+      thumbnailUrl: [`https://i.ytimg.com/vi/${ytId}/hqdefault.jpg`],
+      // proxy: the page's last update (the true upload date is not stored)
+      uploadDate: (page as { updated_at?: string }).updated_at ?? page.created_at,
+      embedUrl: `https://www.youtube.com/embed/${ytId}`,
+      contentUrl: `https://www.youtube.com/watch?v=${ytId}`,
+      author: { '@type': 'Person', name: 'Rohiit Gupta', url: 'https://trikalvaani.com/founder' },
+      publisher: { '@type': 'Organization', name: 'Trikaal Vaani', url: 'https://trikalvaani.com' },
     })
   }
 

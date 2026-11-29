@@ -1,7 +1,10 @@
 'use client'
 /* ============================================================
    components/seo/SeoPageLayout.tsx — /learn/[slug] layout
-   VERSION: 2.1 (16 Oct 2026) — featured image in the Infobox (editorial_rulings #20,
+   VERSION: 2.2 (29 Nov 2026) — YouTube embed in /learn bodies, same syntax and look as
+   /blog: a standalone line  !youtube[Caption](https://www.youtube.com/shorts/ID)
+   renders a 9:16 (Shorts) or 16:9 player. Approved by Rohiit 29 Nov 2026. Nothing else changed.
+   PREVIOUS: VERSION 2.1 (16 Oct 2026) — featured image in the Infobox (editorial_rulings #20,
    Option A): seo_pillar_pages.hero_image → Infobox hero (WikiBlocks v1.1).
    Requires lib/wiki.ts v1.3 + lib/seo-content.ts v5.
    PREVIOUS: VERSION 2.0 (27 Sep 2026) — TRIKAAL VAANI STANDARD FORMAT
@@ -55,6 +58,22 @@ interface Props {
   page: SeoPage
   clusterPages: Pick<SeoPage, 'slug' | 'title_en' | 'page_type'>[]
   relatedPages: Pick<SeoPage, 'slug' | 'title_en' | 'meta_description'>[]
+}
+
+/* v2.2 — !youtube[Caption](url) on its own line (same as lib/blog-posts.ts v3.5) */
+const YOUTUBE_RE = /^!youtube\[([^\]]*)\]\(\s*([^)\s]+)\s*\)$/
+function extractYouTubeId(url: string): string | null {
+  const patterns = [
+    /youtube\.com\/shorts\/([\w-]{11})/,
+    /youtube\.com\/watch\?v=([\w-]{11})/,
+    /youtu\.be\/([\w-]{11})/,
+    /youtube\.com\/embed\/([\w-]{11})/,
+  ]
+  for (const re of patterns) {
+    const m = url.match(re)
+    if (m) return m[1]
+  }
+  return null
 }
 
 /* ── Markdown-to-JSX renderer (lightweight, no dependency) ── */
@@ -173,6 +192,38 @@ function renderMarkdown(md: string, st?: MdState): React.ReactNode[] {
       flushList()
       nodes.push(<h1 key={`h1-${i}`} className="seo-h1" dangerouslySetInnerHTML={{ __html: inlineFormat(line.slice(2)) }} />)
       i++; continue
+    }
+
+    // v2.2 — YouTube video (standalone line)
+    const yt = line.trim().match(YOUTUBE_RE)
+    if (yt) {
+      const vid = extractYouTubeId(yt[2])
+      if (vid) {
+        flushList()
+        const isShort = /youtube\.com\/shorts\//.test(yt[2])
+        const cap = yt[1]?.trim()
+        nodes.push(
+          <figure key={`yt-${i}`} className="my-8 mx-auto">
+            <div
+              className={
+                'mx-auto overflow-hidden rounded-xl border border-amber-900/40 bg-slate-950/60 ' +
+                (isShort ? 'aspect-[9/16] max-w-xs md:max-w-sm' : 'aspect-video max-w-2xl')
+              }
+            >
+              <iframe
+                className="h-full w-full"
+                src={`https://www.youtube.com/embed/${vid}?playsinline=1&rel=0`}
+                title={cap || 'Trikaal Vaani video'}
+                loading="lazy"
+                allow="encrypted-media; picture-in-picture; web-share"
+                allowFullScreen
+              />
+            </div>
+            {cap && <figcaption className="mt-3 text-center text-sm italic" style={{ color: '#8C7B60' }}>{cap}</figcaption>}
+          </figure>
+        )
+        i++; continue
+      }
     }
 
     // Blockquote (GEO block)
