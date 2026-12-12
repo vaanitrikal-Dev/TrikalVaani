@@ -1,7 +1,9 @@
 // ════════════════════════════════════════════════════════════════════════════
 // 🔱 TRIKAAL VAANI — CEO PROTECTION HEADER
 // File:    lib/index-policy.ts   (NEW FILE)
-// Version: v1.2 (29 Nov 2026) — first reviewed /learn page reopened: rahu-ketu-transit-2026
+// Version: v1.3 (12 Dec 2026) — FRESH START: adds CITY_COPIES_GONE (city copies + hubs answer
+//          410 from middleware.ts v1.3). LEARN_INDEX_KEEP is now also read by middleware.
+// Previous: v1.2 (29 Nov 2026) — first reviewed /learn page reopened: rahu-ketu-transit-2026
 //          (best CTR page on the site, Rohiit's own video added). The /learn HUB stays
 //          noindex on its own flag (it lists all 133 pages). Approved by Rohiit 29 Nov 2026.
 // Previous: v1.1 (19 Nov 2026) — after Google rejected the 12 Nov reconsideration
@@ -78,3 +80,7 @@ export function isFestivalInIndexWindow(date: string | null | undefined): boolea
 }
 
 // END — lib/index-policy.ts v1.2 | Trikaal Vaani | Rohiit Gupta
+
+/** v1.3 (12 Dec 2026, fresh start approved by Rohiit): city festival copies and city
+ *  hubs answer 410 Gone from middleware.ts v1.3 and are never put in the sitemap. */
+export const CITY_COPIES_GONE = true;

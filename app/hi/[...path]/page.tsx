@@ -2,6 +2,9 @@
 // 🔱 TRIKAAL VAANI — CEO PROTECTION HEADER
 // ════════════════════════════════════════════════════════════════════════════
 // File:    app/hi/[...path]/page.tsx
+// Version: v1.8 (12 Dec 2026) — FRESH START (approved by Rohiit 12 Dec 2026): a national Hindi
+//          festival page outside today..+92 days is no longer served (404). City copies
+//          (/hi/<city>/...) now answer 410 from middleware.ts v1.3 and never reach this file.
 // Version: v1.7 (24 Nov 2026) — Next 16 upgrade (Vercel->Cloudflare move, Rohiit approved): params/searchParams now awaited. Nothing else changed.
 // Version: v1.6 (19 Nov 2026) — national Hindi festival page indexable only when its date is
 //          today..+92 days (lib/index-policy.ts). Approved by Rohiit 19 Nov 2026.
@@ -152,6 +155,9 @@ export default async function Page(props: Params) {
   const festival = await resolveFestival(p.slug, "hi");
   if (!festival) notFound();
 
+  // v1.8 — only festivals of the next ~3 months are public
+  if (!city && !isFestivalInIndexWindow(festival.date)) notFound();
+
   // v1.5 — retired Hindi city copy → the city's row on the national Hindi page
   if (city && !isCityPageIndexable(`/hi/${city.slug}/${p.slug}`)) {
     permanentRedirect(`/hi/${p.slug}#${city.slug}`);
@@ -164,4 +170,4 @@ export default async function Page(props: Params) {
   return <FestivalPillar festival={festival} city={city} lang="hi" />;
 }
 
-// END — app/hi/[...path]/page.tsx v1.6 | Trikaal Vaani | Rohiit Gupta
+// END — app/hi/[...path]/page.tsx v1.8 | Trikaal Vaani | Rohiit Gupta

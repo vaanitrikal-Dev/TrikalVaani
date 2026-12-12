@@ -1,6 +1,8 @@
 // ════════════════════════════════════════════════════════════════════════════
 // 🔱 TRIKAAL VAANI — CEO PROTECTION HEADER
 // File:    app/events/[slug]/page.tsx
+// Version: v4.7 (12 Dec 2026) — FRESH START (approved by Rohiit 12 Dec 2026): a festival page whose
+//          date is outside today..+92 days is no longer served (404) after the past-date redirect.
 // Version: v4.6 (24 Nov 2026) — Next 16 upgrade (Vercel->Cloudflare move, Rohiit approved): params/searchParams now awaited. Nothing else changed.
 // Version: v4.5 (19 Nov 2026) — indexable only when the festival date is today..+92 days
 //          (lib/index-policy.ts isFestivalInIndexWindow). Approved by Rohiit 19 Nov 2026.
@@ -104,6 +106,9 @@ export default async function Page(props: Params) {
     const next = await nextOccurrenceSlug(baseSlug(festival.festival_slug));
     if (next && next !== festival.festival_slug) permanentRedirect(`/events/${next}`);
   }
+
+  // v4.7 — only festivals of the next ~3 months are public
+  if (!isFestivalInIndexWindow(festival.date)) notFound();
 
   return <FestivalPillar festival={festival} city={null} lang="en" />;
 }

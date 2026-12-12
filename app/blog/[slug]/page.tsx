@@ -1,6 +1,17 @@
 // ============================================================
 // TRIKAL VAANI — DYNAMIC BLOG ARTICLE PAGE (SSR)
 // CEO: Rohiit Gupta | Chief Vedic Architect
+// Version: 4.4 (12 Dec 2026) — FRESH START, approved by Rohiit 12 Dec 2026 after Google's 4th
+//   rejection ("remove ... keep good pages only", data stays in Supabase):
+//   • A post with blog_posts.noindex = true is no longer served: notFound() (404).
+//     Only Rohiit-approved posts (noindex = false) are public. A post comes back the
+//     moment Blog Fix sets noindex = false after his OK (revalidate route).
+//   • Preview for his review: app/blog-preview/[token]/page.tsx calls this page with
+//     preview = true, which renders a noindex draft (robots handled by that route).
+//   • "Read in English / हिंदी में पढ़ें" link and hreflang only when the other
+//     language post is itself public; the /learn hreflang only for kept /learn pages.
+//   • Footer says "Last reviewed by Rohiit Gupta" ONLY when reviewed_at is set;
+//     otherwise "Draft — awaiting review by Rohiit Gupta" (never a false claim).
 // Version: 4.3 (24 Nov 2026) — Next 16 upgrade (Vercel->Cloudflare move, Rohiit approved): params/searchParams now awaited. Nothing else changed.
 // Version: 4.2 (5 Nov 2026 — GOOGLE MANUAL ACTION RECOVERY, approved by Rohiit 5 Nov 2026.
 //   A post with blog_posts.noindex = true now sends robots "noindex, follow" (googleBot
@@ -296,6 +307,7 @@ import {
   ogImageFor, // v4.0
   type WikiHeroImage, // v4.0
 } from '@/lib/wiki';
+import { isLearnIndexable } from '@/lib/index-policy'; // v4.4
 
 
 // ------------------------------------------------------------------
@@ -508,6 +520,13 @@ async function learnSlugForHindiPost(hindiSlug: string): Promise<string | null> 
   }
 }
 
+// v4.4 — the other-language post, only if it is itself public (not noindex)
+async function publicAltSlug(post: BlogPost): Promise<string | null> {
+  if (!post.altLangSlug) return null;
+  const alt = await getPostBySlug(post.altLangSlug);
+  return alt && !alt.noindex ? alt.slug : null;
+}
+
 // ==================================================================
 // METADATA
 // ==================================================================
@@ -515,10 +534,11 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
   const params = await props.params;
   const post = await getPostBySlug(params.slug);
 
-  if (!post) {
+  if (!post || post.noindex) { // v4.4 — unapproved posts are not public
     return {
       title: 'Article Not Found | Trikaal Vaani',
       description: 'The requested article could not be found.',
+      robots: { index: false, follow: false },
     };
   }
 
@@ -526,13 +546,14 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
 
   // ── v2.4: hreflang pairing via alt_lang_slug (both live under /blog/) ──
   const selfUrl = canonicalUrl;
-  let altUrl: string | null = post.altLangSlug
-    ? `https://trikalvaani.com/blog/${post.altLangSlug}`
+  const altPublic = await publicAltSlug(post); // v4.4
+  let altUrl: string | null = altPublic
+    ? `https://trikalvaani.com/blog/${altPublic}`
     : null;
   // v3.7 — Hindi post with no blog pair: is it the Hindi side of a /learn page?
-  if (!altUrl && post.lang === 'hi') {
+  if (!altUrl && !post.altLangSlug && post.lang === 'hi') {
     const learnSlug = await learnSlugForHindiPost(post.slug);
-    if (learnSlug) altUrl = `https://trikalvaani.com/learn/${learnSlug}`;
+    if (learnSlug && isLearnIndexable(learnSlug)) altUrl = `https://trikalvaani.com/learn/${learnSlug}`; // v4.4
   }
   const enUrl = post.lang === 'hi' ? altUrl : selfUrl;
   const hiUrl = post.lang === 'hi' ? selfUrl : altUrl;
@@ -1372,6 +1393,7 @@ function LocalNapBlock({ lang, primaryHref }: { lang: string; primaryHref?: stri
 export default async function BlogArticlePage(
   props: {
     params: Promise<{ slug: string }>;
+    preview?: boolean; // v4.4 — set only by app/blog-preview/[token]/page.tsx
   }
 ) {
   const params = await props.params;
@@ -1380,6 +1402,11 @@ export default async function BlogArticlePage(
   if (!post) {
     notFound();
   }
+  // v4.4 — an unapproved (noindex) post is public only as a token preview
+  if (post.noindex && !props.preview) {
+    notFound();
+  }
+  const altPublic     = await publicAltSlug(post); // v4.4
 
   // v3.4: fetch the hub pillar in the SAME query as related posts
   const fetchSlugs    = post.pillarSlug && post.pillarSlug !== post.slug
@@ -1450,10 +1477,10 @@ export default async function BlogArticlePage(
           </nav>
 
           {/* ── v2.4: CROSS-LANGUAGE LINK (hreflang pair) ── */}
-          {post.altLangSlug && (
+          {altPublic && (
             <div className="mb-6">
               <Link
-                href={`/blog/${post.altLangSlug}`}
+                href={`/blog/${altPublic}`}
                 className="inline-flex items-center gap-2 rounded-full border border-amber-700/40 bg-amber-950/30 px-4 py-1.5 text-sm font-semibold text-amber-300 hover:bg-amber-900/30 transition"
               >
                 {post.lang === 'hi' ? 'Read in English →' : 'हिंदी में पढ़ें →'}
@@ -1750,16 +1777,20 @@ export default async function BlogArticlePage(
           {/* FOOTER */}
           <footer className="mt-16 border-t border-amber-900/40 pt-8 text-sm text-slate-400">
             <p className="mb-2">
-              <em>Last reviewed by{' '}
-                <Link href="/founder" className="text-amber-300 hover:underline">Rohiit Gupta</Link>
-                {formatReviewedIST(post.reviewedAt) && (
-                  <>
-                    {' · '}
-                    <time dateTime={post.reviewedAt ?? undefined}>{formatReviewedIST(post.reviewedAt)}</time>
-                  </>
-                )}
-                , Chief Vedic Architect, Trikaal Vaani · India · UDYAM-DL-10-0119070
-              </em>
+              {/* v4.4 — "Last reviewed" only when Rohiit really reviewed it */}
+              {formatReviewedIST(post.reviewedAt) ? (
+                <em>Last reviewed by{' '}
+                  <Link href="/founder" className="text-amber-300 hover:underline">Rohiit Gupta</Link>
+                  {' · '}
+                  <time dateTime={post.reviewedAt ?? undefined}>{formatReviewedIST(post.reviewedAt)}</time>
+                  , Chief Vedic Architect, Trikaal Vaani · India · UDYAM-DL-10-0119070
+                </em>
+              ) : (
+                <em>Draft — awaiting review by{' '}
+                  <Link href="/founder" className="text-amber-300 hover:underline">Rohiit Gupta</Link>
+                  , Chief Vedic Architect, Trikaal Vaani · India · UDYAM-DL-10-0119070
+                </em>
+              )}
             </p>
             {/* v3.2: legacy line only when the Granth Sandarbh box is absent */}
             {post.citations.length === 0 && post.classicalSources && (

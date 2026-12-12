@@ -1,4 +1,10 @@
 /* ═══════════════════════════════════════════════════════════════════════════
+   v10.6 — 12 December 2026 — FRESH START (approved by Rohiit 12 Dec 2026):
+   city festival copies (/<city>/events/*, /hi/<city>/*) now answer 410 Gone
+   (middleware.ts v1.3), so they are no longer emitted. Nothing else changed.
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ═══════════════════════════════════════════════════════════════════════════
    v10.5 — 19 November 2026 — after the rejected reconsideration (approved by
    Rohiit 19 Nov 2026), per lib/index-policy.ts v1.1: the 288 compatibility
    pages, the /learn hub and every /learn page not in LEARN_INDEX_KEEP are no
@@ -429,6 +435,7 @@ import {
   isSwapnaSymbolIndexable, SWAPNA_CATEGORIES_INDEXABLE, PANCHANG_DATES_INDEXABLE,
   CITY_HUBS_INDEXABLE, isVivahYearIndexable,
   COMPATIBILITY_INDEXABLE, isLearnIndexable, LEARN_HUB_INDEXABLE, isFestivalInIndexWindow,
+  CITY_COPIES_GONE, // v10.6
 } from '@/lib/index-policy'; // v10.2, v10.5
 import { createClient } from '@supabase/supabase-js';
 import citiesData from './data/cities.json';
@@ -1310,7 +1317,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         });
       }
 
-      for (const c of cities) {
+      for (const c of CITY_COPIES_GONE ? [] : cities) { // v10.6 — city copies answer 410
         if (!festivalInState(f.festival_scope, f.home_states, c.state)) continue;
 
         const enCity = `${BASE}/${c.slug}/events/${f.festival_slug}`;
