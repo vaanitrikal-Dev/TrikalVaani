@@ -2,7 +2,8 @@
 
 // ============================================================
 // File: app/calculators/free-gemstone-calculator/page.tsx
-// Version: v2.3 (19 Oct 2026) — Radar weekly report 17 Oct 2026 PUSH: all 6 calc-gemstone keywords are
+// Version: v2.4 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden; no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). "Should I wear" tiles and the "har stone ka alag check" line removed (pages 410). Nothing else changed.
+// (previous) Version: v2.3 (19 Oct 2026) — Radar weekly report 17 Oct 2026 PUSH: all 6 calc-gemstone keywords are
 //   'tool' SERPs with no Trikaal page in them. +2 EN H2 (calculator by date of birth / lucky stone;
 //   which gemstone suits me), 2 H2 renamed so the Hindi keywords sit on the sections that already
 //   answer them (रत्न कैलकुलेटर → 'kundali-ke-hisaab-se'; मेरा भाग्य रत्न → 'punya-ratna'), +2 FAQ,
@@ -82,6 +83,27 @@ import SiteNav from '@/components/layout/SiteNav';
 // ⭐ 21 Sep 2026 — granth ka ratna + upay (BPHS 84.17, JP 2.21)
 import { GranthRatnaBox } from '@/components/calculators/StoneScoreboard';
 
+import { isPublicBlog } from '@/lib/public-blog'; // 12 Dec 2026 — no links to 404 blog pages
+
+// 12 Dec 2026 — "read more" articles; only Rohiit-approved (public) posts are linked.
+const GEM_READ_LINKS: { slug: string; label: string }[] = [
+                { slug: 'which-gemstone-should-i-wear-hindi', label: 'कौन सा रत्न पहनना चाहिए?' },
+                { slug: 'why-wrong-gemstone-can-harm-you-hindi', label: 'गलत रत्न आपको नुकसान क्यों पहुंचा सकता है' },
+                { slug: 'gemstone-wearing-rules-practical-guide-hindi', label: 'रत्न धारण नियम: करें और न करें' },
+                { slug: 'upratna-substitute-gemstone-guide-hindi', label: 'उपरत्न गाइड: हर ग्रह के विकल्प रत्न' },
+                { slug: 'gemstone-faq-vedic-astrology-hindi', label: 'रत्न से जुड़े सारे सवाल — पूरी FAQ' },
+                { slug: 'pukhraj-yellow-sapphire-benefits-side-effects-hindi', label: 'पुखराज किसे पहनना चाहिए?' },
+                { slug: 'neelam-blue-sapphire-benefits-side-effects-hindi', label: 'नीलम किसे पहनना चाहिए? ⚠️' },
+                { slug: 'moti-pearl-benefits-side-effects-hindi', label: 'मोती किसे पहनना चाहिए?' },
+                { slug: 'moonga-red-coral-benefits-side-effects-hindi', label: 'मूंगा किसे पहनना चाहिए?' },
+                { slug: 'panna-emerald-benefits-side-effects-hindi', label: 'पन्ना किसे पहनना चाहिए?' },
+                { slug: 'manik-ruby-benefits-side-effects-hindi', label: 'माणिक किसे पहनना चाहिए?' },
+                { slug: 'heera-diamond-benefits-side-effects-hindi', label: 'हीरा किसे पहनना चाहिए?' },
+                { slug: 'gomed-hessonite-benefits-side-effects-hindi', label: 'गोमेद किसे पहनना चाहिए? ⚠️' },
+                { slug: 'lehsunia-cats-eye-benefits-side-effects-hindi', label: 'लहसुनिया किसे पहनना चाहिए? ⚠️' },
+                { slug: 'which-gemstone-should-i-wear', label: 'Which gemstone should I wear? (English)' },
+                { slug: 'upratna-substitute-gemstone-guide', label: 'Upratna guide — substitutes for every planet' },
+].filter((b) => isPublicBlog(b.slug));
 const GOLD = '#D4AF37';
 const GOLD_RGBA = (a: number) => `rgba(212,175,55,${a})`;
 
@@ -377,7 +399,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       'यह पेज एक ही सवाल का उत्तर देता है, और वह सटीकता से: **आपका मुख्य रत्न कौन सा है।** तरीका तीन कदम का है। पहला, आपके जन्म समय और स्थान से **लग्न** निकाला जाता है। दूसरा, लग्न राशि का **स्वामी ग्रह** पहचाना जाता है। तीसरा, उस ग्रह का रत्न आपका **जीवन रत्न (Life Stone)** होता है — साथ में धातु, उंगली, दिन और मंत्र।',
       'अब वह बात जो अधिकांश "accurate gemstone calculator" नहीं बताते: **यह पूरा उत्तर नहीं है।** लग्न स्वामी का रत्न *कौन सा* है यह बताना आसान है; असली सवाल यह है कि *क्या वह आपके लिए सुरक्षित भी है*। इसके लिए चार और चीज़ें देखनी पड़ती हैं — वह ग्रह **फंक्शनल बेनेफिक है या मैलेफिक**, उसका **षड्बल** कितना है, वह कहीं **दुष्टस्थान (6/8/12) का स्वामी** तो नहीं, और कहीं **अस्त (combust)** तो नहीं।',
-      'वही काम [रत्न सुटेबिलिटी कैलकुलेटर](/calculators/free-gemstone-suitability-calculator) करता है — हर रत्न को **0 से 100** का स्कोर देकर। इसलिए सही क्रम यह है: पहले यहाँ अपना जीवन रत्न जानिए, फिर वहाँ जाँचिए कि उसे पहनना चाहिए या नहीं। गलत रत्न से क्या होता है, यह [गलत रत्न आपको नुकसान क्यों पहुंचा सकता है](/blog/why-wrong-gemstone-can-harm-you-hindi) में साफ लिखा है — और यह पढ़ने लायक है, क्योंकि रत्न एकमात्र उपाय है जो सक्रिय रूप से नुकसान कर सकता है।',
+      'वही काम [रत्न सुटेबिलिटी कैलकुलेटर](/calculators/free-gemstone-suitability-calculator) करता है — हर रत्न को **0 से 100** का स्कोर देकर। इसलिए सही क्रम यह है: पहले यहाँ अपना जीवन रत्न जानिए, फिर वहाँ जाँचिए कि उसे पहनना चाहिए या नहीं। गलत रत्न से क्या होता है, यह गलत रत्न आपको नुकसान क्यों पहुंचा सकता है में साफ लिखा है — और यह पढ़ने लायक है, क्योंकि रत्न एकमात्र उपाय है जो सक्रिय रूप से नुकसान कर सकता है।',
     ],
   },
   {
@@ -393,7 +415,7 @@ const PILLAR: PillarSection[] = [
     h2: 'Which Gemstone Suits Me? — Free Astrology Check in Two Steps',
     paras: [
       '**Step one — find the candidate.** Run the calculator above: it gives the stone of your Lagna lord (your life stone) and of your current Mahadasha lord. **Step two — check it is safe.** A stone strengthens its planet, so it suits you only if that planet is a functional benefic for your Lagna, reasonably strong in Shadbala, not ruling a dusthana (6th, 8th or 12th) and not combust. The [suitability check](/calculators/free-gemstone-suitability-calculator) scores every stone 0–100 on exactly these points.',
-      'Two shortcuts to avoid: choosing by Sun sign or birth month (that is the Western birthstone system, explained below), and choosing by what is "generally lucky". Per BPHS Chapter 34 the same planet can be a yogakaraka for one Lagna and a malefic for another — Saturn, for example, is a yogakaraka for Taurus Lagna and a malefic for Aries Lagna — so the same stone can help one person and harm the next. The fuller walk-through is in [Which Gemstone Should I Wear?](/blog/which-gemstone-should-i-wear).',
+      'Two shortcuts to avoid: choosing by Sun sign or birth month (that is the Western birthstone system, explained below), and choosing by what is "generally lucky". Per BPHS Chapter 34 the same planet can be a yogakaraka for one Lagna and a malefic for another — Saturn, for example, is a yogakaraka for Taurus Lagna and a malefic for Aries Lagna — so the same stone can help one person and harm the next. The fuller walk-through is in Which Gemstone Should I Wear?.',
     ],
   },
   {
@@ -402,7 +424,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       'ईमानदार जवाब पहले: **"84 उपरत्न" की कोई प्रामाणिक, शास्त्र-सम्मत सूची मौजूद नहीं है।** यह संख्या इंटरनेट पर घूमती है और हर जगह अलग-अलग सूची के साथ मिलती है — कहीं 84, कहीं 64, कहीं 21। हम कोई मनगढ़ंत 84 की सूची नहीं देंगे, क्योंकि वह लिखते ही यह पेज उसी श्रेणी में चला जाएगा जिसकी आलोचना यह कर रहा है।',
       'जो **वास्तव में प्रामाणिक** है वह यह है: नवग्रह के नौ मुख्य रत्नों में से हर एक के लिए **कुछ मान्य विकल्प (उपरत्न)** शास्त्र और परंपरा दोनों में मिलते हैं। उपरत्न का उद्देश्य एक ही है — जब मुख्य रत्न बहुत महँगा हो, तो कम कीमत में उसी ग्रह की ऊर्जा का हल्का रूप मिल सके। नीचे की तालिका में नौ ग्रह और उनके मान्य उपरत्न दिए हैं।',
-      'दो बातें जो उपरत्न खरीदने से पहले जान लेनी चाहिए। पहली, **उपरत्न हल्का होता है, इसलिए वजन अधिक लगता है** — आमतौर पर मुख्य रत्न से दो से तीन गुना, और सही वजन जानकार से ही तय कराइए। दूसरी, और यह ज्यादा जरूरी है: **उपरत्न "सुरक्षित विकल्प" नहीं है।** अगर मुख्य रत्न आपके लिए हानिकारक है, तो उसका उपरत्न भी हानिकारक रहेगा — बस असर धीमा होगा। पूरा विवरण [उपरत्न गाइड: हर ग्रह के लिए विकल्प रत्न](/blog/upratna-substitute-gemstone-guide-hindi) में है।',
+      'दो बातें जो उपरत्न खरीदने से पहले जान लेनी चाहिए। पहली, **उपरत्न हल्का होता है, इसलिए वजन अधिक लगता है** — आमतौर पर मुख्य रत्न से दो से तीन गुना, और सही वजन जानकार से ही तय कराइए। दूसरी, और यह ज्यादा जरूरी है: **उपरत्न "सुरक्षित विकल्प" नहीं है।** अगर मुख्य रत्न आपके लिए हानिकारक है, तो उसका उपरत्न भी हानिकारक रहेगा — बस असर धीमा होगा। पूरा विवरण उपरत्न गाइड: हर ग्रह के लिए विकल्प रत्न में है।',
     ],
   },
   {
@@ -429,7 +451,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       'शास्त्रीय परंपरा में **तीन रत्न** बताए जाते हैं, और तीनों अलग काम के लिए हैं। **जीवन रत्न** — लग्न स्वामी का, जो आत्म-बल, स्वास्थ्य और समग्र जीवन को सहारा देता है; यही सबसे मुख्य है। **भाग्य रत्न** — नवम भाव के स्वामी का, क्योंकि नवम भाव भाग्य और पुण्य का स्थान है। **कार्य रत्न** — दशम भाव के स्वामी का, करियर और कर्म के लिए।',
       'पर यहीं वह बात है जो अधिकांश दुकानें नहीं बतातीं: **तीनों एक साथ पहनना अक्सर गलत होता है।** अगर तीनों में से कोई एक ग्रह आपकी कुंडली में फंक्शनल मैलेफिक है, तो उसका रत्न पहनना उस ग्रह को बल देकर नुकसान बढ़ा सकता है। रत्न ग्रह को *मजबूत* करता है — और कमजोर मैलेफिक को मजबूत करना कमजोर छोड़ देने से बुरा है।',
-      'इसलिए सही क्रम: **पहले एक रत्न, वह भी सुटेबिलिटी जाँचने के बाद, और कम से कम तीन महीने पहनकर देखने के बाद ही दूसरे की सोचिए।** कौन सा ग्रह आपके लिए शुभ है यह लग्न पर निर्भर करता है, और हर लग्न के लिए अलग विश्लेषण [कौन सा रत्न पहनना चाहिए?](/blog/which-gemstone-should-i-wear-hindi) और अपने लग्न वाले पेज में है — नीचे की तालिका से सीधे पहुँच सकते हैं। ग्रह की असली शक्ति [ग्रह बल कैलकुलेटर](/calculators/free-graha-bal-calculator) से देखिए।',
+      'इसलिए सही क्रम: **पहले एक रत्न, वह भी सुटेबिलिटी जाँचने के बाद, और कम से कम तीन महीने पहनकर देखने के बाद ही दूसरे की सोचिए।** कौन सा ग्रह आपके लिए शुभ है यह लग्न पर निर्भर करता है, और हर लग्न के लिए अलग विश्लेषण कौन सा रत्न पहनना चाहिए? और अपने लग्न वाले पेज में है — नीचे की तालिका से सीधे पहुँच सकते हैं। ग्रह की असली शक्ति [ग्रह बल कैलकुलेटर](/calculators/free-graha-bal-calculator) से देखिए।',
     ],
   },
   {
@@ -447,7 +469,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       'पहले एक साफ घोषणा, क्योंकि यह ईमानदारी की बात है: **त्रिकाल वाणी पराशर BPHS परंपरा में काम करता है, लाल किताब में नहीं।** लाल किताब बीसवीं सदी की एक अलग पद्धति है, अपने अलग नियमों और अलग तर्क के साथ। यहाँ जो बताया जा रहा है वह सूचना है, हमारी सिफारिश नहीं।',
       'लाल किताब का रत्न को लेकर रुख उल्लेखनीय रूप से **सतर्क** है, और यह जानने लायक है। लाल किताब में रत्न को अंतिम विकल्प माना गया है, पहला नहीं — वहाँ जोर **टोटकों** पर है: दान, बहते जल में वस्तु प्रवाहित करना, किसी को कुछ देना। तर्क यह है कि रत्न ग्रह की ऊर्जा **बढ़ाता** है, और अगर ग्रह पहले से गड़बड़ स्थिति में है तो बढ़ाना खतरनाक है। यह चेतावनी पराशर परंपरा की फंक्शनल-मैलेफिक चेतावनी से मेल खाती है, भले शब्द अलग हों।',
-      'हमारी सलाह वही है जो पितृ दोष के मामले में है: **अगर आप लाल किताब मानते हैं तो किसी लाल किताब के जानकार से ही परामर्श लीजिए, दो पद्धतियों को मिलाइए मत।** मिलाने पर न कोई नियम पूरा लागू होता है, न परिणाम जाँचा जा सकता है। पराशर-आधारित पूरे नियम [रत्न धारण नियम: व्यावहारिक करें और न करें](/blog/gemstone-wearing-rules-practical-guide-hindi) में हैं।',
+      'हमारी सलाह वही है जो पितृ दोष के मामले में है: **अगर आप लाल किताब मानते हैं तो किसी लाल किताब के जानकार से ही परामर्श लीजिए, दो पद्धतियों को मिलाइए मत।** मिलाने पर न कोई नियम पूरा लागू होता है, न परिणाम जाँचा जा सकता है। पराशर-आधारित पूरे नियम रत्न धारण नियम: व्यावहारिक करें और न करें में हैं।',
     ],
   },
   {
@@ -456,7 +478,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       'The twelve birthstones — garnet for January, amethyst for February, aquamarine for March and so on — belong to the **Western birthstone tradition**, not to Jyotish. The modern list was standardised by the American jewellery trade in 1912 and revised since. It is a calendar-month system, and it has **no connection to Vedic gemstone astrology** whatsoever.',
       'The two systems disagree on almost everything that matters. Western birthstones are assigned by **calendar month**; Vedic stones are assigned by **planet**, and the planet is found from your ascendant lord or your Moon sign. Western birthstones carry **no risk framework** — every month gets a stone and nobody is warned off one. Vedic Jyotish explicitly holds that the **wrong stone can harm you**, which is why Neelam, Gomed and Lehsunia come with warnings and a trial period.',
-      'So if you were born in September, the Western list gives you sapphire. Whether you should actually wear a blue sapphire depends on your Saturn — its functional nature, its Shadbala, whether it rules a dusthana, whether it is combust. Those are different questions with different answers, and only one of them is about your birth month. Wearing a birthstone as jewellery is entirely fine; treating it as a Vedic remedy is a category error. The full comparison is in [Gemstone Questions Answered](/blog/gemstone-faq-vedic-astrology).',
+      'So if you were born in September, the Western list gives you sapphire. Whether you should actually wear a blue sapphire depends on your Saturn — its functional nature, its Shadbala, whether it rules a dusthana, whether it is combust. Those are different questions with different answers, and only one of them is about your birth month. Wearing a birthstone as jewellery is entirely fine; treating it as a Vedic remedy is a category error. The full comparison is in Gemstone Questions Answered.',
     ],
   },
   {
@@ -483,7 +505,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       'The honest answer is the one nobody selling stones will give you: **there is no universally lucky gemstone.** A stone is lucky for you only if the planet it strengthens is a benefic for your ascendant. The same stone that transforms one person\'s year can quietly work against the next person\'s, and both outcomes are consistent with the same classical rules.',
       'That said, two stones are **most often** recommended, and the reason is structural rather than mystical. **Pukhraj (Yellow Sapphire)** carries Jupiter, and Jupiter is the natural benefic of the chart — it also has the widest safety margin, which is why it is suggested more than any other stone. **Moti (Pearl)** carries the Moon, and the Moon rules the mind; a pearl is the gentlest of the nine and is very rarely harmful. If someone insists on a "generally safe" answer, those two are it — but generally safe is not the same as right for you.',
-      'And the corollary, which matters more: **three stones are the least universally safe** — [Neelam](/blog/neelam-blue-sapphire-benefits-side-effects-hindi) (Saturn), [Gomed](/blog/gomed-hessonite-benefits-side-effects-hindi) (Rahu) and [Lehsunia](/blog/lehsunia-cats-eye-benefits-side-effects-hindi) (Ketu). Neelam in particular is famous for acting fast in both directions, which is exactly why classical practice demands a three-day trial before permanent wear. Never buy one on a shop\'s recommendation. Run the [suitability check](/calculators/free-gemstone-suitability-calculator) first, then trial it, then decide.',
+      'And the corollary, which matters more: **three stones are the least universally safe** — Neelam (Saturn), Gomed (Rahu) and Lehsunia (Ketu). Neelam in particular is famous for acting fast in both directions, which is exactly why classical practice demands a three-day trial before permanent wear. Never buy one on a shop\'s recommendation. Run the [suitability check](/calculators/free-gemstone-suitability-calculator) first, then trial it, then decide.',
     ],
   },
   {
@@ -491,7 +513,7 @@ const PILLAR: PillarSection[] = [
     h2: "रत्नों के फ़ायदे और नुकसान — पुखराज, पन्ना, गोमेद, नीलम, मूंगा",
     paras: [
       "हर रत्न अपने ग्रह को **बल देता है** — फ़ायदा भी इसी से है और नुकसान भी। **पुखराज** (गुरु) — ज्ञान, संतान और विवाह के कारक को बल। **पन्ना** (बुध) — बुद्धि, वाणी और व्यापार। **मूंगा** (मंगल) — साहस, ऊर्जा और भूमि। **मोती** (चंद्र) — मन की स्थिरता। **माणिक्य** (सूर्य) — आत्मविश्वास और पद। **नीलम** (शनि) और **गोमेद** (राहु) — सबसे तेज़ असर और सबसे ज़्यादा जोखिम वाले, इसलिए इन दोनों को बिना जाँच के कभी न पहनें।",
-      "नुकसान तब होता है जब ग्रह आपके लग्न के लिए अशुभ हो — तब रत्न उसकी अशुभता भी बढ़ा देता है। इसीलिए **रत्न पहला उपाय नहीं है**; पहले जाँच, फिर निर्णय। हर रत्न की अलग जाँच मुफ़्त है: [पुखराज](/calculators/free-should-i-wear-pukhraj), [पन्ना](/calculators/free-should-i-wear-panna), [गोमेद](/calculators/free-should-i-wear-gomed), [नीलम](/calculators/free-should-i-wear-neelam), [मूंगा](/calculators/free-should-i-wear-moonga), [मोती](/calculators/free-should-i-wear-moti), [माणिक्य](/calculators/free-should-i-wear-manik)।",
+      "नुकसान तब होता है जब ग्रह आपके लग्न के लिए अशुभ हो — तब रत्न उसकी अशुभता भी बढ़ा देता है। इसीलिए **रत्न पहला उपाय नहीं है**; पहले जाँच, फिर निर्णय। हर रत्न की अलग जाँच मुफ़्त है: पुखराज, पन्ना, गोमेद, नीलम, मूंगा, मोती, माणिक्य।",
     ],
   },
   {
@@ -822,7 +844,7 @@ export default function FreeGemstoneCalculatorPage() {
                   <div className="mt-4 text-xs rounded-lg p-3 text-left" style={{ background: lifeGem.caution === 'high' ? 'rgba(239,68,68,0.1)' : 'rgba(255,255,255,0.03)', border: `1px solid ${lifeGem.caution === 'high' ? 'rgba(239,68,68,0.3)' : GOLD_RGBA(0.15)}`, color: lifeGem.caution === 'high' ? '#FCA5A5' : '#94a3b8' }}>
                     {lifeGem.caution === 'high' ? '⚠️ ' : 'ℹ️ '}{CAUTION_TEXT[lifeGem.caution]}
                   </div>
-                  {lifeStoneArticle && (
+                  {lifeStoneArticle && isPublicBlog(lifeStoneArticle.slug) && (
                     <Link href={`/blog/${lifeStoneArticle.slug}`} className="inline-block mt-4 text-sm font-semibold underline underline-offset-2" style={{ color: GOLD }}>
                       {lifeGem.hi} किसे पहनना चाहिए — पूरा लेख →
                     </Link>
@@ -880,7 +902,7 @@ export default function FreeGemstoneCalculatorPage() {
                 <div className="rounded-xl p-4 text-sm" style={{ background: 'rgba(239,68,68,0.08)', border: '1px solid rgba(239,68,68,0.3)', color: '#FCA5A5' }}>
                   ⚠️ <strong>Mahatvapurna:</strong> Aapke sujhav mein ek &ldquo;strong&rdquo; ratna (Neelam/Gomed/Lehsunia) hai. Aise ratna kabhi bhi bina jaankaar astrologer ki salaah aur 3-din trial ke nahi pehne jaate. Pehle{' '}
                   <Link href="/calculators/free-gemstone-suitability-calculator" className="underline underline-offset-2" style={{ color: GOLD }}>Gemstone Suitability Calculator</Link>{' '}se check karein, aur{' '}
-                  <Link href="/blog/why-wrong-gemstone-can-harm-you-hindi" className="underline underline-offset-2" style={{ color: GOLD }}>गलत रत्न का नुकसान</Link>{' '}zaroor padhein.
+                  गलत रत्न का नुकसान{' '}zaroor padhein.
                 </div>
               )}
 
@@ -936,7 +958,7 @@ export default function FreeGemstoneCalculatorPage() {
                           <tr key={u.planet} style={{ borderTop: '1px solid rgba(255,255,255,0.08)' }}>
                             <td className="p-3">{u.planet}</td>
                             <td className="p-3 font-semibold">
-                              <Link href={`/blog/${u.slug}`} className="underline underline-offset-2" style={{ color: GOLD }}>{u.main}</Link>
+                              {isPublicBlog(u.slug) ? <Link href={`/blog/${u.slug}`} className="underline underline-offset-2" style={{ color: GOLD }}>{u.main}</Link> : <>{u.main}</>}
                             </td>
                             <td className="p-3">{u.sub}</td>
                           </tr>
@@ -962,9 +984,11 @@ export default function FreeGemstoneCalculatorPage() {
                         {RASHI_RATNA.map((r) => (
                           <tr key={r.rashi} style={{ borderTop: '1px solid rgba(255,255,255,0.08)' }}>
                             <td className="p-3 font-semibold">
-                              <Link href={`/blog/${r.slug}`} className="underline underline-offset-2" style={{ color: GOLD }}>
+                              {isPublicBlog(r.slug) ? <Link href={`/blog/${r.slug}`} className="underline underline-offset-2" style={{ color: GOLD }}>
                                 {r.rashi} ({r.en})
-                              </Link>
+                              </Link> : <>
+                                {r.rashi} ({r.en})
+                              </>}
                             </td>
                             <td className="p-3">{r.lord}</td>
                             <td className="p-3">{r.stone}</td>
@@ -1017,9 +1041,9 @@ export default function FreeGemstoneCalculatorPage() {
             </ol>
             <p className="text-slate-300 leading-relaxed mb-4">
               Poore niyam, aur woh galtiyan jo log sabse zyada karte hain, in do guides mein hain —{' '}
-              <Link href="/blog/gemstone-wearing-rules-practical-guide-hindi" className="underline underline-offset-2 font-semibold" style={{ color: GOLD }}>रत्न धारण नियम</Link>{' '}
+              रत्न धारण नियम{' '}
               aur{' '}
-              <Link href="/blog/gemstone-faq-vedic-astrology-hindi" className="underline underline-offset-2 font-semibold" style={{ color: GOLD }}>रत्न FAQ</Link>.
+              रत्न FAQ.
             </p>
 
             <h2 className="text-2xl font-serif font-bold mb-4 mt-8" style={{ color: GOLD }}>Trikaal Vaani Gemstone Calculator — Doosre Tools Se Kya Alag Hai</h2>
@@ -1060,32 +1084,16 @@ export default function FreeGemstoneCalculatorPage() {
           </section>
 
           {/* DEEPER READING */}
+          {GEM_READ_LINKS.length > 0 && (
           <section className="mt-12">
             <h2 className="text-2xl font-serif font-bold mb-4" style={{ color: GOLD }}>Ratna Par Poora Guide Padhein</h2>
             <p className="text-slate-300 leading-relaxed mb-5">
               Sabse pehle{' '}
-              <Link href="/blog/why-wrong-gemstone-can-harm-you-hindi" className="underline underline-offset-2 font-semibold" style={{ color: GOLD }}>गलत रत्न नुकसान क्यों पहुंचाता है</Link>{' '}
+              गलत रत्न नुकसान क्यों पहुंचाता है{' '}
               padhiye — ratna ekmatra upay hai jise galat pehnna khaali jeb se zyada mehnga pad sakta hai.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              {[
-                { slug: 'which-gemstone-should-i-wear-hindi', label: 'कौन सा रत्न पहनना चाहिए?' },
-                { slug: 'why-wrong-gemstone-can-harm-you-hindi', label: 'गलत रत्न आपको नुकसान क्यों पहुंचा सकता है' },
-                { slug: 'gemstone-wearing-rules-practical-guide-hindi', label: 'रत्न धारण नियम: करें और न करें' },
-                { slug: 'upratna-substitute-gemstone-guide-hindi', label: 'उपरत्न गाइड: हर ग्रह के विकल्प रत्न' },
-                { slug: 'gemstone-faq-vedic-astrology-hindi', label: 'रत्न से जुड़े सारे सवाल — पूरी FAQ' },
-                { slug: 'pukhraj-yellow-sapphire-benefits-side-effects-hindi', label: 'पुखराज किसे पहनना चाहिए?' },
-                { slug: 'neelam-blue-sapphire-benefits-side-effects-hindi', label: 'नीलम किसे पहनना चाहिए? ⚠️' },
-                { slug: 'moti-pearl-benefits-side-effects-hindi', label: 'मोती किसे पहनना चाहिए?' },
-                { slug: 'moonga-red-coral-benefits-side-effects-hindi', label: 'मूंगा किसे पहनना चाहिए?' },
-                { slug: 'panna-emerald-benefits-side-effects-hindi', label: 'पन्ना किसे पहनना चाहिए?' },
-                { slug: 'manik-ruby-benefits-side-effects-hindi', label: 'माणिक किसे पहनना चाहिए?' },
-                { slug: 'heera-diamond-benefits-side-effects-hindi', label: 'हीरा किसे पहनना चाहिए?' },
-                { slug: 'gomed-hessonite-benefits-side-effects-hindi', label: 'गोमेद किसे पहनना चाहिए? ⚠️' },
-                { slug: 'lehsunia-cats-eye-benefits-side-effects-hindi', label: 'लहसुनिया किसे पहनना चाहिए? ⚠️' },
-                { slug: 'which-gemstone-should-i-wear', label: 'Which gemstone should I wear? (English)' },
-                { slug: 'upratna-substitute-gemstone-guide', label: 'Upratna guide — substitutes for every planet' },
-              ].map((b) => (
+              {GEM_READ_LINKS.map((b) => (
                 <Link key={b.slug} href={`/blog/${b.slug}`}
                   className="p-3 rounded-xl text-sm transition-all hover:opacity-90"
                   style={{ background: 'rgba(212,175,55,0.06)', border: '1px solid rgba(212,175,55,0.2)', color: '#cbd5e1' }}>
@@ -1094,22 +1102,18 @@ export default function FreeGemstoneCalculatorPage() {
               ))}
             </div>
           </section>
+          )}
 
           <section className="mt-12">
             <h2 className="text-2xl font-serif font-bold mb-4" style={{ color: GOLD }}>Aur Bhi Free Calculators</h2>
             <p className="text-slate-300 leading-relaxed mb-5">
               Ratna kharidne se pehle sabse zaroori kadam:{' '}
               <Link href="/calculators/free-gemstone-suitability-calculator" className="underline underline-offset-2 font-semibold" style={{ color: GOLD }}>Suitability Calculator</Link>{' '}
-              — woh batata hai ki yeh ratna aapke liye safe hai ya nahi, 0–100 score ke saath. Har stone ke liye alag &ldquo;Should I wear&rdquo; check bhi hai.
+              — woh batata hai ki yeh ratna aapke liye safe hai ya nahi, 0–100 score ke saath.
             </p>
             <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
               {[
                 { slug: 'free-gemstone-suitability-calculator', name: 'Gemstone Suitability' },
-                { slug: 'free-should-i-wear-pukhraj', name: 'Should I Wear Pukhraj?' },
-                { slug: 'free-should-i-wear-neelam', name: 'Should I Wear Neelam?' },
-                { slug: 'free-should-i-wear-moti', name: 'Should I Wear Moti?' },
-                { slug: 'free-should-i-wear-moonga', name: 'Should I Wear Moonga?' },
-                { slug: 'free-should-i-wear-panna', name: 'Should I Wear Panna?' },
                 { slug: 'free-graha-bal-calculator', name: 'Graha Bal Calculator' },
                 { slug: 'free-weak-planet-finder', name: 'Weak Planet Finder' },
                 { slug: 'free-lagna-calculator', name: 'Lagna Calculator' },
@@ -1130,7 +1134,7 @@ export default function FreeGemstoneCalculatorPage() {
           <footer className="mt-16 pt-8 text-sm text-slate-400" style={{ borderTop: '1px solid rgba(212,175,55,0.2)' }}>
             <p className="mb-2">
               <em>
-                Reviewed by{' '}
+                Published by{' '}
                 <Link href="/founder" className="underline underline-offset-2" style={{ color: GOLD }}>Rohiit Gupta</Link>,
                 Chief Vedic Architect, Trikaal Vaani · Dwarka, New Delhi · UDYAM-DL-10-0119070
               </em>

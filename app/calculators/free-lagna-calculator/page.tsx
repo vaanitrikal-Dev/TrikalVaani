@@ -2,7 +2,8 @@
 
 // ============================================================
 // File: app/calculators/free-lagna-calculator/page.tsx
-// Version: v2.2 (8 Nov 2026) — Radar weekly job cycle 2026-11-07: +1 H2 (ascendant calculator vedic astrology free) +1 FAQ. Guard: lagna bal H2 dropped (owned by /calculators/free-lagna-bal-calculator).
+// Version: v2.3 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+// (previous) Version: v2.2 (8 Nov 2026) — Radar weekly job cycle 2026-11-07: +1 H2 (ascendant calculator vedic astrology free) +1 FAQ. Guard: lagna bal H2 dropped (owned by /calculators/free-lagna-bal-calculator).
 // (previous) Version: v2.1 (19 Oct 2026) — competitor brand names removed from visible copy (Rohiit rule 18 Oct 2026). Content/logic otherwise unchanged.
 // (previous) Version: v2.0 (05 Sep 2026) — Free Lagna (Ascendant) Calculator
 // Engine: Swiss Ephemeris + Parashar BPHS + Shadbala + Bhrigu
@@ -273,7 +274,7 @@ const SECTIONS: LcSection[] = [
     h2: "Ascendant Calculator in Vedic Astrology — Free and Sidereal",
     paras: [
       "A Vedic ascendant calculator finds the sign rising on the eastern horizon at your birth — your **Lagna**, the 1st house (body, nature and the overall direction of life). The free calculator above needs your date, exact time and place of birth; it computes the ascendant with Swiss Ephemeris and then applies **Lahiri ayanamsa** to give the sidereal (nirayan) Lagna used in Jyotish. You get the **Lagna sign, its degree, the Lagna lord, the Lagna nakshatra and pada**, the element and the classical body and nature indications — no sign-up, no payment.",
-      "If a Western app shows a different rising sign, that is expected: Western astrology uses the tropical zodiac, and the gap is about 24 degrees, so the Vedic ascendant is often one sign earlier. The method is explained step by step in [how to find your Lagna (ascendant)](/blog/how-to-find-your-lagna-ascendant), and how the chart is built from it in [Lagna chart explained](/blog/lagna-chart-explained).",
+      "If a Western app shows a different rising sign, that is expected: Western astrology uses the tropical zodiac, and the gap is about 24 degrees, so the Vedic ascendant is often one sign earlier. The method is explained step by step in how to find your Lagna (ascendant), and how the chart is built from it in Lagna chart explained.",
     ],
   },
   {
@@ -480,7 +481,7 @@ const SECTIONS: LcSection[] = [
       'Ye prashn bahut aata hai, aur uttar aadha "haan" aur aadha "nahi" hai.',
       'Jo nikalta hai: **lagna ka tatva aur lagnesh ka swabhav** ek mota jhukav dikhate hain. Agni lagna pahal aur netritva wale kaam ki taraf, prithvi lagna vyavharik aur sthir kaam ki taraf, vayu lagna sanvaad aur vichaar wale kaam ki taraf, jal lagna sewa aur bhavna wale kaam ki taraf.',
       'Jo nahi nikalta: **kaunsa career.** Uske liye **dasham bhaav, uska swami, Dasamsa (D-10) aur chal rahi dasha** dekhne padte hain — aur wo har vyakti ke alag hain, chahe lagna ek hi ho.',
-      'Isliye lagna ko career ka **rang** maaniye, uska naam nahi. Poora vishleshan [Career Prediction Astrology](/learn/career-prediction-astrology) aur [Best career from your birth chart](/learn/best-career-birth-chart) par hai.',
+      'Isliye lagna ko career ka **rang** maaniye, uska naam nahi. Poora vishleshan Career Prediction Astrology aur Best career from your birth chart par hai.',
     ],
   },
   {
@@ -608,7 +609,7 @@ const SECTIONS: LcSection[] = [
     paras: [
       '**Lagna kitna mazboot hai** — [Lagna Bal Calculator](/calculators/free-lagna-bal-calculator) par lagnesh ka bhaav, uski Shadbala aur pehle bhaav ke graha milte hain.',
       '**Poori kundali** — [Kundali Calculator](/calculators/free-janam-kundali-calculator) par lagna ke saath nau graha degree ke saath, bhaav, nakshatra aur dasha. Chandra rashi [Rashi Calculator](/calculators/free-rashi-calculator) par aur nakshatra [Nakshatra Calculator](/calculators/free-nakshatra-calculator) par.',
-      '**Sidhant** — [Planets in Astrology](/learn/planets-in-astrology) mein har graha, [Planetary dignity](/learn/planetary-dignity-exaltation-debilitation) mein uchch-neech, [Raj Yoga](/learn/raj-yoga) mein yog, aur [Mahadasha explained](/learn/mahadasha-explained) mein samay ka kram.',
+      '**Sidhant** — Planets in Astrology mein har graha, Planetary dignity mein uchch-neech, Raj Yoga mein yog, aur Mahadasha explained mein samay ka kram.',
     ],
   },
 ];
@@ -628,15 +629,6 @@ const HUB_CALC: LcLink[] = [
 ];
 
 const HUB_LEARN: LcLink[] = [
-  { href: '/learn/planets-in-astrology', label: 'Planets in Astrology', note: 'Lagnesh ka kaarakattva' },
-  { href: '/learn/planetary-dignity-exaltation-debilitation', label: 'Dignity — uchch aur neech', note: 'Graha ki sthiti' },
-  { href: '/learn/shadbala-planetary-strength-vedic-astrology', label: 'Shadbala', note: 'Bal naapne ka tarika' },
-  { href: '/learn/mahadasha-explained', label: 'Mahadasha explained', note: 'Lagnesh ki dasha' },
-  { href: '/learn/raj-yoga', label: 'Raj Yoga', note: 'Kendra aur trikona' },
-  { href: '/learn/vipreet-raj-yoga', label: 'Vipreet Raj Yoga', note: '6, 8, 12 ka yog' },
-  { href: '/learn/neech-bhang-raj-yoga', label: 'Neech Bhang Raj Yoga', note: 'Neech ka dosh kat jaana' },
-  { href: '/learn/career-prediction-astrology', label: 'Career Prediction', note: 'Dasham bhaav ka prashn' },
-  { href: '/learn/how-to-wear-gemstone-vedic', label: 'Ratna pehanne ki vidhi', note: 'Faisle ke baad' },
 ];
 
 function LcRich({ text, k }: { text: string; k: string }) {
@@ -1045,10 +1037,12 @@ export default function FreeLagnaCalculatorPage() {
                 <h3 className="mb-2 pb-1.5 text-sm font-bold border-b" style={{ color: '#e2e8f0', borderColor: 'rgba(212,175,55,0.25)' }}>Aur bhi free calculators</h3>
                 <LcHub items={HUB_CALC} />
               </div>
+              {HUB_LEARN.length > 0 && (
               <div>
                 <h3 className="mb-2 pb-1.5 text-sm font-bold border-b" style={{ color: '#e2e8f0', borderColor: 'rgba(212,175,55,0.25)' }}>Sidhant samjhiye</h3>
                 <LcHub items={HUB_LEARN} />
               </div>
+              )}
             </div>
           </section>
 

@@ -2,7 +2,8 @@
  * TRIKAAL VAANI — trikalvaani.com
  * Chief Vedic Architect: Rohiit Gupta
  * FILE TO PASTE → app/services/spiritual-purpose/page.tsx
- * Version: 5.1 (11 Oct 2026) — PLAY STORE APP: Maa Shakti dakshina section app mein HIDE.
+ * Version: 5.2 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+ * (previous) Version: 5.1 (11 Oct 2026) — PLAY STORE APP: Maa Shakti dakshina section app mein HIDE.
  *   Rohiit ka faisla #4 (11 Oct 2026): Google Play app ke andar WhatsApp par dakshina
  *   (Arzi / Dhanyewaad amount chips + pay links) wala section NAHI dikhega — Google
  *   bahar ke payment ki taraf bhejna mana karta hai. Sirf us section ko
@@ -160,7 +161,7 @@ const V6_SECTIONS: V6Section[] = [
       'Shastra mein baarah bhaavon ko char shreniyon mein baanta gaya hai, aur unme se ek poori tarah adhyatm ki hai.',
       '**Moksha trikona = chautha, aathvaan aur barahvaan bhaav.** Chautha — antar ki shanti aur mann ka thikana. Aathvaan — gehrai, parivartan, chhupi hui vidya. Barahvaan — tyag, ekaant, aur moksha.',
       'Agar aapke chart mein in teen bhaavon mein graha bhare hain, ya inke swami balwan hain, to shastra ise **adhyatmik jhukav** maanta hai — yaani ye vishay aapke liye swabhavik hai, thopa hua nahi.',
-      'Par yahan ek zaroori sudhar: **ye teeno "dusthana" bhi kehlaate hain**, aur bahut jagah inhe bura bata diya jaata hai. Ye adhoora hai. Aathvaan bhaav gehri khoj deta hai aur barahvaan wo shanti jo bheed mein nahi milti. Yahi bhaav **Vipreet Raj Yoga** bhi banate hain — [vistaar se yahan](/learn/vipreet-raj-yoga).',
+      'Par yahan ek zaroori sudhar: **ye teeno "dusthana" bhi kehlaate hain**, aur bahut jagah inhe bura bata diya jaata hai. Ye adhoora hai. Aathvaan bhaav gehri khoj deta hai aur barahvaan wo shanti jo bheed mein nahi milti. Yahi bhaav **Vipreet Raj Yoga** bhi banate hain — vistaar se yahan.',
     ],
   },
   {
@@ -212,7 +213,7 @@ const V6_SECTIONS: V6Section[] = [
       'Ye vishay is page par aata hai aur uspar imandari zaroori hai.',
       'Shastra mein **Ketu, aathvaan aur barahvaan bhaav** poorv-janm ke karm se jode gaye hain. Ketu jahan hai, wahan ka kaam "poora ho chuka" maana jaata hai — isi liye wahan nipunta hoti hai par ruchi nahi.',
       'Isi tarah **Rahu wo dikhata hai jo is janm mein seekhna hai** — Ketu ke bilkul saamne. Rahu ke bhaav mein sab kuch naya, ulajhan bhara aur khinchne wala lagta hai, kyunki wo anubhav pehli baar aa raha hai.',
-      'Par seema saaf: **koi chart ye nahi bata sakta ki aap pichle janm mein kaun the.** Jo koi naam, jagah ya kahani batae, wo kalpana bech raha hai. Jo shastra deta hai wo **pravritti** hai — kaunsa kshetra sahaj hai aur kaunsa nayi seekh ka. Vistaar se [Past life aur karmic bond](/blog/past-life-karmic-bond-8th-12th-house-astrology) mein.',
+      'Par seema saaf: **koi chart ye nahi bata sakta ki aap pichle janm mein kaun the.** Jo koi naam, jagah ya kahani batae, wo kalpana bech raha hai. Jo shastra deta hai wo **pravritti** hai — kaunsa kshetra sahaj hai aur kaunsa nayi seekh ka. Vistaar se Past life aur karmic bond mein.',
     ],
   },
   {
@@ -366,8 +367,8 @@ const V6_SECTIONS: V6Section[] = [
     id: 'aage-kya',
     h2: 'Aage kya padhein',
     paras: [
-      '**Poora vishay** — [Spiritual purpose astrology](/blog/spiritual-purpose-astrology-kundli-reading) (3,788 shabd), [What is Ketu](/blog/what-is-ketu), aur [Ketu Mahadasha aur vairagya](/blog/ketu-mahadasha-vairagya-symptoms).',
-      '**Gehri baatein** — [Past life aur karmic bond](/blog/past-life-karmic-bond-8th-12th-house-astrology), Hindi mein [पूर्व जन्म का कर्म बंधन](/blog/past-life-karmic-bond-8th-12th-house-astrology-hindi), [Guru Mahadasha](/blog/guru-mahadasha-wisdom-growth), aur [Vipreet Raj Yoga](/learn/vipreet-raj-yoga).',
+      '**Poora vishay** — Spiritual purpose astrology (3,788 shabd), [What is Ketu](/blog/what-is-ketu), aur [Ketu Mahadasha aur vairagya](/blog/ketu-mahadasha-vairagya-symptoms).',
+      '**Gehri baatein** — Past life aur karmic bond, Hindi mein पूर्व जन्म का कर्म बंधन, [Guru Mahadasha](/blog/guru-mahadasha-wisdom-growth), aur Vipreet Raj Yoga.',
       '**Muft jaanch** — [Kundali Calculator](/calculators/free-janam-kundali-calculator), [Dasha Calculator](/calculators/free-dasha-calculator), [Nakshatra Calculator](/calculators/free-nakshatra-calculator), [Gemstone Suitability](/calculators/free-gemstone-suitability-calculator), aur roz ka [Panchang](/panchang).',
     ],
   },
@@ -464,15 +465,10 @@ const V6_SECTIONS: V6Section[] = [
 ];
 
 const V6_HUB_READ: V6Link[] = [
-  { href: '/blog/spiritual-purpose-astrology-kundli-reading', label: 'Spiritual purpose astrology', note: 'Poora vishay, 3,788 shabd' },
   { href: '/blog/what-is-ketu', label: 'What is Ketu', note: 'Ketu ka swabhav' },
   { href: '/blog/ketu-mahadasha-vairagya-symptoms', label: 'Ketu Mahadasha aur vairagya', note: 'Us daur ke lakshan' },
-  { href: '/blog/past-life-karmic-bond-8th-12th-house-astrology', label: 'Past life karmic bond', note: 'Aathvaan aur barahvaan' },
-  { href: '/blog/past-life-karmic-bond-8th-12th-house-astrology-hindi', label: 'पूर्व जन्म का कर्म बंधन', note: 'हिंदी में' },
   { href: '/blog/guru-mahadasha-wisdom-growth', label: 'Guru Mahadasha', note: 'Gyaan ka daur' },
   { href: '/blog/shani-mahadasha-effects-guide', label: 'Shani Mahadasha', note: 'Sabse kathin guru' },
-  { href: '/learn/vipreet-raj-yoga', label: 'Vipreet Raj Yoga', note: '6, 8, 12 ka yog' },
-  { href: '/spirituality', label: 'Spirituality hub', note: 'Saare vishay ek jagah' },
 ];
 
 const V6_HUB_CALC: V6Link[] = [

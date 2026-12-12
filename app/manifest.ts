@@ -1,7 +1,8 @@
 // ============================================================
 // CEO: Rohiit Gupta | Chief Vedic Architect | Trikaal Vaani
 // FILE: app/manifest.ts   (NEW FILE — repo mein pehle nahi tha)
-// VERSION: 1.0 (11 Oct 2026)
+// VERSION: 1.1 (12 Dec 2026) — Rohiit approved 12 Dec 2026: no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
+// (previous) VERSION: 1.0 (11 Oct 2026)
 // PURPOSE: Web App Manifest — Play Store app (TWA) ki pehli zaroorat.
 //   Next.js 13.5 isse apne aap /manifest.webmanifest par serve karta hai
 //   aur har page ke <head> mein <link rel="manifest"> khud jod deta hai.
@@ -21,7 +22,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Trikaal Vaani — Kundli & Vedic Astrology",
     short_name: "Trikaal Vaani",
     description:
-      "Free Kundli, Kundali Milan, Panchang aur Vedic astrology predictions — Swiss Ephemeris + BPHS. Rooted in Granth · Verified by Rohiit · Powered by AI.",
+      "Free Kundli, Kundali Milan, Panchang aur Vedic astrology predictions — Swiss Ephemeris + BPHS. Rooted in Granth · Guided by Rohiit · Powered by AI.",
     start_url: "/",
     scope: "/",
     display: "standalone",

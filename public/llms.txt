@@ -2,7 +2,7 @@
 
 > Trikaal Vaani is an AI-powered Vedic astrology (Jyotish) platform for India and the global Indian diaspora. It provides a free AI Janam Kundli plus personalised, human-led predictions and remedies for career, wealth, marriage, health, legal and other life matters — in Hindi and English.
 
-Tagline: "Granth ka Gyaan · Rohiit ki Parakh · AI ki Shakti" — in English, "Rooted in Granth · Verified by Rohiit · Powered by AI". Every reading starts from the classical granths, is built on Rohiit Gupta's framework, and uses AI only for speed and delivery.
+Tagline: "Granth ka Gyaan · Rohiit ka Margdarshan · AI ki Shakti" — in English, "Rooted in Granth · Guided by Rohiit · Powered by AI". Every reading starts from the classical granths, is built on Rohiit Gupta's framework, and uses AI only for speed and delivery.
 
 Trikaal Vaani is founded by Rohiit Gupta, Chief Vedic Architect. Predictions are computed with the Swiss Ephemeris for precise planetary positions and interpreted using classical Vedic texts — Brihat Parashara Hora Shastra (BPHS), Bhrigu Nandi Nadi, and Shadbala strength scoring — then refined for clarity. Trikaal Vaani is a Government of India MSME-registered enterprise (Udyam Registration UDYAM-DL-10-0119070). Readings range from a free Kundli summary to voice (₹11), deep (₹51), AI Hast Rekha palm reading (₹51), Swapna Shastra dream reading (free symbol meaning; ₹51 personal), Kundali Milan marriage matching (free, and ₹51 for the full couple + parent report), Child Birth Muhurat (₹51 full report with ten remedies), and karmic (₹101) readings. Customers outside India are charged in US dollars rather than a converted rupee price, and can pay by PayPal or by debit or credit card as a guest without a PayPal account. Primary site: https://trikalvaani.com
 
@@ -58,20 +58,10 @@ Kaal Sarp Dosh is the chart pattern in which all seven grahas (Sun through Satur
 - [Free Kaal Sarp Dosh Calculator](https://trikalvaani.com/calculators/free-kaal-sarp-dosh-calculator): Swiss Ephemeris longitudes with Lahiri Ayanamsha; returns a strict yes/no verdict and the type.
 
 ## Life Domain Guides
-- [Career & Profession Astrology](https://trikalvaani.com/career)
-- [Wealth & Finance Astrology](https://trikalvaani.com/wealth)
-- [Marriage Astrology](https://trikalvaani.com/marriage)
-- [Relationships Astrology](https://trikalvaani.com/relationships)
-- [Health & Wellbeing Astrology](https://trikalvaani.com/health)
-- [Family Life Astrology](https://trikalvaani.com/family)
-- [Education & Learning Astrology](https://trikalvaani.com/education)
-- [Business & Entrepreneurship Astrology](https://trikalvaani.com/business)
-- [Legal Matters Astrology](https://trikalvaani.com/legal)
-- [Home & Property Astrology](https://trikalvaani.com/home)
-- [Foreign Settlement Astrology](https://trikalvaani.com/foreign-settlement)
-- [Spirituality & Moksha Astrology](https://trikalvaani.com/spirituality)
-- [Mental Wellbeing Astrology](https://trikalvaani.com/wellbeing)
-- [Travel Astrology](https://trikalvaani.com/travel)
+- [Career Reading](https://trikalvaani.com/services/career-pivot)
+- [Wealth Reading](https://trikalvaani.com/services/wealth-reading)
+- [Property Yog](https://trikalvaani.com/services/property-yog)
+- [Spiritual Purpose](https://trikalvaani.com/services/spiritual-purpose)
 
 ## Doshas, Dashas & Remedies
 - [All Articles](https://trikalvaani.com/blog): The Trikaal Vaani blog.
@@ -105,13 +95,13 @@ Kaal Sarp Dosh is the chart pattern in which all seven grahas (Sun through Satur
 - [Free Vivah Muhurat](https://trikalvaani.com/vivah-muhurat): Strict-classical shubh marriage dates for the year, excluding Kharmas, Adhik Maas and Chaturmas.
 - [Free Shubh Muhurat Calculator](https://trikalvaani.com/calculators/free-shubh-muhurat-calculator): Auspicious dates AND time windows for 40 kinds of work — marriage, griha pravesh, property, vehicle, business, exam forms, child samskaras, travel — computed from the seeker's own birth chart. Rules from Varahamihira's Brihat Samhita ch.97 (nakshatra classes), ch.98 (tithi) and ch.99 (karana); each date carries the verse behind it. Rikta tithi, Vishti (Bhadra), Amavasya, Vyatipata and Vaidhriti are always excluded. Tara bala, Chandra bala, Rahu Kaal and Abhijit are labelled parampara, not grantha. Three months free; twelve months with remedies ₹51.
 - [Free Child Birth Muhurat Calculator](https://trikalvaani.com/calculators/free-child-birth-muhurat-calculator): Auspicious delivery windows within a doctor-approved range; full report with ten remedies ₹51.
-There are 34 free calculators in total, including a dedicated "Should I Wear" suitability check for each of the nine Vedic gemstones at /calculators/free-should-i-wear-[stone]; the complete set is on the calculators hub and in the sitemap.
+The complete set of free calculators is on the calculators hub and in the sitemap.
 
 ## Panchang & Festivals
 - [Daily Panchang](https://trikalvaani.com/panchang): Today's tithi, nakshatra, yoga, karana and muhurat.
 
 ## Consultation by Location
-- [Astrologer in Delhi](https://trikalvaani.com/astrologer-delhi)
+- [Contact & office address (Dwarka, New Delhi)](https://trikalvaani.com/contact)
 
 ## Optional
 - [Privacy Policy](https://trikalvaani.com/privacy)

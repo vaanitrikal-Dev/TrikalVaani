@@ -2,7 +2,8 @@
 
 // ============================================================
 // File: app/calculators/free-gemstone-suitability-calculator/page.tsx
-// Version: v2.1 (19 Oct 2026) — competitor brand names removed from visible copy (Rohiit rule 18 Oct 2026). Content/logic otherwise unchanged.
+// Version: v2.2 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. "Should I wear" tiles removed (pages 410); hub heading "Kisi ek ratna ka poora vishay" → "Aage ke kadam" and its line no longer says each stone has its own page. Nothing else changed.
+// (previous) Version: v2.1 (19 Oct 2026) — competitor brand names removed from visible copy (Rohiit rule 18 Oct 2026). Content/logic otherwise unchanged.
 // (previous) Version: v2.0 (05 Sep 2026) — Gemstone Suitability (0–100, all 9 ratna)
 // Now uses shared brain: lib/jyotish/gemstone.ts + GemstoneForm + StoneScoreboard.
 // CEO: Rohiit Gupta | Chief Vedic Architect | Trikaal Vaani
@@ -195,7 +196,7 @@ const SECTIONS: GsSection[] = [
       'Nahi, aur ye galatfehmi bahut mehngi padti hai.',
       '**Uchch (exaltation) ek khagolik sthiti hai** — graha apni sabse anukool rashi mein hai. Par uska ye matlab nahi ki wo graha **aapke liye** shubh hai. Wo abhi bhi kisi bhaav ka swami hai, aur agar wo bhaav marak ya badhak hai to uchch hona sirf ye batata hai ki wo apna kaam **aur mazbooti se** karega.',
       'Udaharan: agar aapke lagna ke liye koi graha marak hai aur wo uchch bhi hai, to uska ratna pehnna us marak paksh ko aur bal de dega.',
-      'Isi liye kram ye hai: **pehle bhaav-swamitva, phir sthiti, phir bal.** Uchch hona teesre khaane mein aata hai, pehle mein nahi. Ye antar [Planetary dignity](/learn/planetary-dignity-exaltation-debilitation) mein aur khola gaya hai.',
+      'Isi liye kram ye hai: **pehle bhaav-swamitva, phir sthiti, phir bal.** Uchch hona teesre khaane mein aata hai, pehle mein nahi. Ye antar Planetary dignity mein aur khola gaya hai.',
     ],
   },
   {
@@ -235,7 +236,7 @@ const SECTIONS: GsSection[] = [
       'Har graha ka ek mukhya ratna hai aur ye jodi sthir hai. Isse aage ki poori jaanch isi par khadi hoti hai.',
       '**Surya — Manik (Ruby). Chandra — Moti (Pearl). Mangal — Moonga (Red Coral). Budh — Panna (Emerald). Guru — Pukhraj (Yellow Sapphire).**',
       '**Shukra — Heera (Diamond). Shani — Neelam (Blue Sapphire). Rahu — Gomed (Hessonite). Ketu — Lehsunia (Cat\'s Eye).**',
-      'Har ratna ka apna page bhi hai jahan us ek patthar ka poora vishay khola gaya hai — [Pukhraj](/calculators/free-should-i-wear-pukhraj), [Neelam](/calculators/free-should-i-wear-neelam), [Panna](/calculators/free-should-i-wear-panna), [Manik](/calculators/free-should-i-wear-manik), [Moonga](/calculators/free-should-i-wear-moonga), [Moti](/calculators/free-should-i-wear-moti), [Heera](/calculators/free-should-i-wear-heera), [Gomed](/calculators/free-should-i-wear-gomed) aur [Lehsunia](/calculators/free-should-i-wear-cats-eye) — sab free.',
+      'Har ratna ka apna page bhi hai jahan us ek patthar ka poora vishay khola gaya hai — Pukhraj, Neelam, Panna, Manik, Moonga, Moti, Heera, Gomed aur Lehsunia — sab free.',
     ],
   },
   {
@@ -245,7 +246,7 @@ const SECTIONS: GsSection[] = [
       'In teenon ko paramapara mein alag shreni mein rakha jaata hai, aur uski wajah samajh leni chahiye.',
       'Teeno **Shani, Rahu aur Ketu** ke ratna hain — teen graha jinhe shastra mein sabse gehra aur sabse tez asar dene wala maana gaya hai. Inka phal prayah **jaldi** dikhta hai, chahe wo anukool ho ya nahi. Isi liye inhe "test kar ke dekh lete hain" wali soch ke saath nahi pehnna chahiye.',
       'Paramparik salah: **pehle teen din ke liye pehen kar dekhiye**, aur agar neend, mann ya sehat mein spashta gadbad lage to utaar dijiye. Ye reet in teenon ke liye khaas kah kar batayi jaati hai.',
-      'Aur ek baat jo saaf kehni chahiye: **Neelam sabse zyada becha jaane wala ratna hai** — kyunki wo mehnga hai aur uske "chamatkar" ki kahaniyaan sabse zyada chalti hain. Uska poora vishay [Should I Wear Neelam](/calculators/free-should-i-wear-neelam) par hai.',
+      'Aur ek baat jo saaf kehni chahiye: **Neelam sabse zyada becha jaane wala ratna hai** — kyunki wo mehnga hai aur uske "chamatkar" ki kahaniyaan sabse zyada chalti hain. Uska poora vishay Should I Wear Neelam par hai.',
     ],
   },
   {
@@ -275,7 +276,7 @@ const SECTIONS: GsSection[] = [
       'यह PASF में बार-बार आता है, इसलिए संतुलित उत्तर देना चाहिए।',
       'परंपरा में विधि यह है: उस ग्रह का **वार**, **शुक्ल पक्ष**, और हो सके तो उसी ग्रह की **होरा**। पुखराज गुरुवार, नीलम शनिवार, मोती सोमवार, पन्ना बुधवार, मूँगा मंगलवार, माणिक रविवार, हीरा शुक्रवार। पहनने से पहले दूध या गंगाजल में रखना और उस ग्रह का मंत्र जपना भी कहा जाता है।',
       'इसका वज़न कितना है — ईमानदारी से, **इससे बहुत कम कि रत्न सही है या नहीं।** ग़लत रत्न सही मुहूर्त में पहनने से सही नहीं हो जाता, और सही रत्न किसी भी दिन पहनने से बेकार नहीं होता।',
-      'इसलिए क्रम यह रखिए: **पहले जाँच, फिर मुहूर्त।** पूरी विधि [रत्न पहनने की विधि](/learn/how-to-wear-gemstone-vedic) में है और उस दिन का पंचांग [यहाँ](/panchang) मुफ़्त है।',
+      'इसलिए क्रम यह रखिए: **पहले जाँच, फिर मुहूर्त।** पूरी विधि रत्न पहनने की विधि में है और उस दिन का पंचांग [यहाँ](/panchang) मुफ़्त है।',
     ],
   },
   {
@@ -454,15 +455,15 @@ const SECTIONS: GsSection[] = [
       'Maa-baap ye poochhte hain aur uttar saaf hona chahiye.',
       '**Paramapara mein chhote bachchon ke liye ratna nahi kaha gaya.** Shastra mein ratna dharan ki koi nyoontam aayu likhi hui nahi hai, par vyavharik reet ye rahi hai ki ratna badon ke liye hai — kyunki uska asar tez hota hai aur bachcha bata bhi nahi sakta ki use kaisa lag raha hai.',
       'Bachchon ke liye jo kaha gaya hai wo **saral upay** hain — us graha ke din daan, ghar mein mantra, aur bas. Ye teeno surakshit hain aur inme paisa bhi nahi lagta.',
-      'Aur ek baat jo shanti se kehni chahiye: **bachche ki kundali dekh kar ghabrana aur uspar bhaari upay lagana** us bachche ke liye kisi bhi graha se zyada nuksandeh hai. Bachchon se jude prashn [Child Birth Prediction](/learn/child-birth-prediction) par hain.',
+      'Aur ek baat jo shanti se kehni chahiye: **bachche ki kundali dekh kar ghabrana aur uspar bhaari upay lagana** us bachche ke liye kisi bhi graha se zyada nuksandeh hai. Bachchon se jude prashn Child Birth Prediction par hain.',
     ],
   },
   {
     id: 'aage-kya',
     h2: 'Jaanch ke baad — aage kya',
     paras: [
-      '**Kisi ek ratna ka poora vishay** — [Pukhraj](/calculators/free-should-i-wear-pukhraj), [Neelam](/calculators/free-should-i-wear-neelam), [Panna](/calculators/free-should-i-wear-panna), [Manik](/calculators/free-should-i-wear-manik), [Moonga](/calculators/free-should-i-wear-moonga), [Moti](/calculators/free-should-i-wear-moti), [Heera](/calculators/free-should-i-wear-heera), [Gomed](/calculators/free-should-i-wear-gomed), [Lehsunia](/calculators/free-should-i-wear-cats-eye).',
-      '**Sidhant aur vidhi** — [Gemstone Astrology](/learn/gemstone-astrology-vedic) mein poora aadhaar, aur [Ratna pehanne ki vidhi](/learn/how-to-wear-gemstone-vedic) mein ungli, dhatu, vazan aur muhurat.',
+      '**Kisi ek ratna ka poora vishay** — Pukhraj, Neelam, Panna, Manik, Moonga, Moti, Heera, Gomed, Lehsunia.',
+      '**Sidhant aur vidhi** — Gemstone Astrology mein poora aadhaar, aur Ratna pehanne ki vidhi mein ungli, dhatu, vazan aur muhurat.',
       '**Aur agar ratna se pehle buniyad dekhni ho** — apna lagna [Lagna Calculator](/calculators/free-lagna-calculator) se, graha ka bal [Graha Bal Calculator](/calculators/free-graha-bal-calculator) se, kamzor graha aur uske **muft upay** [Weak Planet Finder](/calculators/free-weak-planet-finder) se, aur chal rahi dasha [Dasha Calculator](/calculators/free-dasha-calculator) se.',
     ],
   },
@@ -471,26 +472,14 @@ const SECTIONS: GsSection[] = [
 type GsLink = { href: string; label: string; note: string };
 
 const HUB_STONE: GsLink[] = [
-  { href: '/calculators/free-should-i-wear-pukhraj', label: 'Pukhraj (Yellow Sapphire)', note: 'Guru ka ratna' },
-  { href: '/calculators/free-should-i-wear-neelam', label: 'Neelam (Blue Sapphire)', note: 'Shani — sabse tez' },
-  { href: '/calculators/free-should-i-wear-panna', label: 'Panna (Emerald)', note: 'Budh ka ratna' },
-  { href: '/calculators/free-should-i-wear-manik', label: 'Manik (Ruby)', note: 'Surya ka ratna' },
-  { href: '/calculators/free-should-i-wear-moonga', label: 'Moonga (Red Coral)', note: 'Mangal ka ratna' },
-  { href: '/calculators/free-should-i-wear-moti', label: 'Moti (Pearl)', note: 'Chandra ka ratna' },
-  { href: '/calculators/free-should-i-wear-heera', label: 'Heera (Diamond)', note: 'Shukra ka ratna' },
-  { href: '/calculators/free-should-i-wear-gomed', label: 'Gomed (Hessonite)', note: 'Rahu — savdhaani se' },
-  { href: '/calculators/free-should-i-wear-cats-eye', label: "Lehsunia (Cat's Eye)", note: 'Ketu — savdhaani se' },
 ];
 
 const HUB_MORE: GsLink[] = [
-  { href: '/learn/gemstone-astrology-vedic', label: 'Gemstone Astrology', note: 'Poora sidhant' },
-  { href: '/learn/how-to-wear-gemstone-vedic', label: 'Ratna pehanne ki vidhi', note: 'Ungli, dhatu, muhurat' },
   { href: '/calculators/free-lagna-calculator', label: 'Lagna Calculator', note: 'Faisle ki buniyad' },
   { href: '/calculators/free-graha-bal-calculator', label: 'Graha Bal Calculator', note: 'Graha ka asli bal' },
   { href: '/calculators/free-weak-planet-finder', label: 'Weak Planet Finder', note: 'Muft upay bhi wahin' },
   { href: '/calculators/free-dasha-calculator', label: 'Dasha Calculator', note: 'Kaunsi dasha chal rahi hai' },
   { href: '/calculators/free-janam-kundali-calculator', label: 'Kundali Calculator', note: 'Poori kundali free' },
-  { href: '/learn/planetary-dignity-exaltation-debilitation', label: 'Dignity — uchch aur neech', note: 'Uchch matlab shubh nahi' },
   { href: '/panchang', label: 'Panchang', note: 'Dharan ka muhurat' },
 ];
 
@@ -696,15 +685,17 @@ export default function GemstoneSuitabilityPage() {
 
           {/* ── v2.0: the nine per-stone pages and the theory ── */}
           <section className="mt-12 rounded-2xl p-5 md:p-6" style={{ background: '#0B0F1A', border: '1px solid rgba(255,255,255,0.07)' }}>
-            <h2 className="text-base font-bold m-0 mb-2" style={{ color: GOLD }}>Kisi ek ratna ka poora vishay</h2>
+            <h2 className="text-base font-bold m-0 mb-2" style={{ color: GOLD }}>Aage ke kadam</h2>
             <p className="text-xs leading-relaxed mb-4" style={{ color: '#94a3b8' }}>
-              Ye page nau ratna ki jaanch karta hai. Kisi ek patthar ka vistrit sawal ho to uska apna page hai — sab free, aur kahin kuch bikta nahi.
+              Ye page nau ratna ki jaanch karta hai. Ratna ka faisla lagna, graha bal aur dasha par tikta hai — neeche ke calculators sab free hain.
             </p>
             <div className="grid gap-6 md:grid-cols-2">
+              {HUB_STONE.length > 0 && (
               <div>
                 <h3 className="mb-2 pb-1.5 text-sm font-bold border-b" style={{ color: '#e2e8f0', borderColor: 'rgba(212,175,55,0.25)' }}>Nau ratna, alag-alag</h3>
                 <GsHub items={HUB_STONE} />
               </div>
+              )}
               <div>
                 <h3 className="mb-2 pb-1.5 text-sm font-bold border-b" style={{ color: '#e2e8f0', borderColor: 'rgba(212,175,55,0.25)' }}>Sidhant aur buniyad</h3>
                 <GsHub items={HUB_MORE} />
@@ -729,8 +720,6 @@ export default function GemstoneSuitabilityPage() {
             <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
               {[
                 { slug: 'free-gemstone-calculator', name: 'Lucky Gemstone' },
-                { slug: 'free-should-i-wear-neelam', name: 'Should I Wear Neelam?' },
-                { slug: 'free-should-i-wear-cats-eye', name: "Should I Wear Cat's Eye?" },
                 { slug: 'free-weak-planet-finder', name: 'Weak Planet Finder' },
                 { slug: 'free-graha-bal-calculator', name: 'Graha Bal Calculator' },
                 { slug: 'free-janam-kundali-calculator', name: 'Kundli Calculator' },

@@ -1,6 +1,11 @@
-// 🔱 TRIKAAL VAANI | components/landing/DeepReadingsGrid.tsx | v1.0
+// 🔱 TRIKAAL VAANI | components/landing/DeepReadingsGrid.tsx | v1.1
 // Owner: Rohiit Gupta, Chief Vedic Architect
-// Date: 2026-06-27
+// Date: 2026-12-12
+// ============================================================================
+// v1.1 (12 Dec 2026, Rohiit approved): the "Or Explore by Life Domain" block
+//   (15 links to /career … /digital-career) removed — those pages answer 410
+//   Gone since middleware v1.4. The 8 readings cards are unchanged.
+// PREVIOUS: v1.0 (2026-06-27)
 // ============================================================================
 // PURPOSE: The "8 Deep Vedic Readings" question-menu, extracted verbatim from
 //   HomepageGEO v2.3 (GEO Element 3) into its own component so it can be placed
@@ -33,6 +38,7 @@ const READINGS = [
   { title: "Spiritual Purpose", slug: "spiritual-purpose", emoji: "🕉", hook: "Soul's purpose?" },
 ];
 
+// v1.1 — no longer rendered (domain pages removed); kept for reference.
 const DOMAINS = [
   { name: "Career", slug: "career" },
   { name: "Wealth", slug: "wealth" },
@@ -103,28 +109,13 @@ export default function DeepReadingsGrid() {
           </Link>
         </div>
 
-        <div className="mt-16 pt-12 border-t border-white/5">
-          <h3 className="font-serif text-xl md:text-2xl font-bold text-white text-center mb-8">
-            Or Explore by <span className="text-[#D4AF37]">Life Domain</span>
-          </h3>
-          <div className="flex flex-wrap justify-center gap-3">
-            {DOMAINS.map((d) => (
-              <Link
-                key={d.slug}
-                href={`/${d.slug}`}
-                className="text-sm border border-[#D4AF37]/30 text-[#D4AF37] px-4 py-2 rounded-full hover:bg-[#D4AF37]/10 transition-all duration-200"
-              >
-                {d.name}
-              </Link>
-            ))}
-          </div>
-        </div>
+        {/* v1.1 — "Explore by Life Domain" block removed (domain pages are 410 Gone) */}
       </div>
     </section>
   );
 }
 
 // ============================================================================
-// END — components/landing/DeepReadingsGrid.tsx v1.0
+// END — components/landing/DeepReadingsGrid.tsx v1.1
 // 🔱 Trikaal Vaani | Rohiit Gupta, Chief Vedic Architect
 // ============================================================================

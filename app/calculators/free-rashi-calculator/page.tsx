@@ -2,7 +2,8 @@
 
 // ============================================================
 // File: app/calculators/free-rashi-calculator/page.tsx
-// Version: 2.2 (19 Oct 2026) — competitor brand names removed from visible copy (Rohiit rule 18 Oct 2026). Content/logic otherwise unchanged.
+// Version: 2.3 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+// (previous) Version: 2.2 (19 Oct 2026) — competitor brand names removed from visible copy (Rohiit rule 18 Oct 2026). Content/logic otherwise unchanged.
 // (previous) Version: 2.1 (1 Oct 2026 — "📜 Granth ke Upay — BPHS 84" dabba (components/calculators/GranthUpayBox); upay heading "(Parashar)" -> "(Parampara)") (05 Sep 2026) — Free Rashi (Moon Sign) Calculator
 // Engine: Swiss Ephemeris + Parashar BPHS + Shadbala + Bhrigu
 // CEO: Rohiit Gupta | Chief Vedic Architect | Trikaal Vaani
@@ -350,7 +351,7 @@ const SECTIONS: RcSection[] = [
     paras: [
       'Rashi barah hain, **nakshatra sattais**. Dono ek hi aakash ko baantte hain, bas alag naap se — aur dono ek saath chalte hain.',
       'Ganit seedha hai: **har rashi mein sawa do nakshatra aate hain**, aur har nakshatra ke char pada hote hain. Isliye ek rashi mein nau pada aate hain. Yahi nau pada wo nau akshar dete hain jo us rashi ke naam-akshar hain — aur isi tarah naam, nakshatra aur rashi ek dhaage mein bandhe hain.',
-      'Vyavharik antar: **rashi mota chitra deti hai, nakshatra sookshm.** Do log ek hi rashi ke ho sakte hain par alag nakshatra ke, aur unka swabhav kaafi alag hoga. Apna nakshatra aur pada dekhna ho to [Nakshatra Calculator](/calculators/free-nakshatra-calculator) free hai, aur poora parichay [Nakshatra Guide](/learn/nakshatra-guide) mein.',
+      'Vyavharik antar: **rashi mota chitra deti hai, nakshatra sookshm.** Do log ek hi rashi ke ho sakte hain par alag nakshatra ke, aur unka swabhav kaafi alag hoga. Apna nakshatra aur pada dekhna ho to [Nakshatra Calculator](/calculators/free-nakshatra-calculator) free hai, aur poora parichay Nakshatra Guide mein.',
     ],
   },
   {
@@ -423,7 +424,7 @@ const SECTIONS: RcSection[] = [
     paras: [
       'Bazaar mein "aapki rashi ka ratna" sabse zyada becha jaane wala saamaan hai, aur yahi sabse zyada galat salah bhi hai.',
       'Wajah: **ratna rashi se nahi, lagna se tay hota hai.** Dekha jaata hai ki wo graha aapke lagna ke liye shubh hai ya marak — yaani wo kaunse bhaavon ka swami hai. Sirf rashi dekh kar ratna dena matlab barah mein se ek jaankari par faisla lena.',
-      'Iska natija ye hota hai ki **kabhi-kabhi wo ratna ulta asar karta hai**, kyunki us graha ki urja badhane se uska marak paksh bhi balwan ho jaata hai. Apne lagna ke hisaab se jaanchne ke liye [Gemstone Suitability Calculator](/calculators/free-gemstone-suitability-calculator) free hai, aur pehanne ki vidhi [How to wear a gemstone](/learn/how-to-wear-gemstone-vedic) mein.',
+      'Iska natija ye hota hai ki **kabhi-kabhi wo ratna ulta asar karta hai**, kyunki us graha ki urja badhane se uska marak paksh bhi balwan ho jaata hai. Apne lagna ke hisaab se jaanchne ke liye [Gemstone Suitability Calculator](/calculators/free-gemstone-suitability-calculator) free hai, aur pehanne ki vidhi How to wear a gemstone mein.',
     ],
   },
   {
@@ -495,7 +496,7 @@ const SECTIONS: RcSection[] = [
     paras: [
       'Rashi jaan lena pehla kadam hai. Doosra kadam prayah chhod diya jaata hai: **us rashi ka swami graha aapki kundali mein kitna balwan hai.**',
       'Wajah seedhi hai — rashi ka phal uske swami se chalta hai. Karka rashi ka swami Chandra hai; agar aapka Chandra balwan hai to Karka ke gun khul kar aate hain, aur kamzor hai to wahi gun dabe rehte hain. Do log ek hi rashi ke, par swami ke bal mein antar — aur anubhav bilkul alag.',
-      'Ye bal Shadbala se naapa jaata hai — chhe drishtikonon se, aur us graha ke apne classical minimum ke saamne. Apne rashi swami ka bal dekhna ho to [Weak Planet Finder](/calculators/free-weak-planet-finder) free hai, aur sidhant [Shadbala](/learn/shadbala-planetary-strength-vedic-astrology) mein.',
+      'Ye bal Shadbala se naapa jaata hai — chhe drishtikonon se, aur us graha ke apne classical minimum ke saamne. Apne rashi swami ka bal dekhna ho to [Weak Planet Finder](/calculators/free-weak-planet-finder) free hai, aur sidhant Shadbala mein.',
     ],
   },
   {
@@ -504,7 +505,7 @@ const SECTIONS: RcSection[] = [
     paras: [
       'Agar aap ye soch rahe hain ki "meri rashi to pata chal gayi, ab mera samay kaisa hai" — to jawab rashi mein nahi, **dasha** mein hai.',
       'Rashi ek sthir tathya hai; wo jeevan bhar nahi badalti aur isliye wo samay ke bare mein kuch nahi bata sakti. **Vimshottari Dasha** wo paddhati hai jo samay batati hai — kaunse graha ka daur chal raha hai aur kab badlega. Aur wo har vyakti ki alag hoti hai, kyunki wo **janm ke nakshatra** se shuru hoti hai.',
-      'Yahi wajah hai ki ek hi rashi ke do log ek hi saal mein bilkul alag anubhav karte hain. Apni chal rahi dasha [Dasha Calculator](/calculators/free-dasha-calculator) se dekhiye; kram ka sidhant [Mahadasha explained](/learn/mahadasha-explained) mein hai.',
+      'Yahi wajah hai ki ek hi rashi ke do log ek hi saal mein bilkul alag anubhav karte hain. Apni chal rahi dasha [Dasha Calculator](/calculators/free-dasha-calculator) se dekhiye; kram ka sidhant Mahadasha explained mein hai.',
     ],
   },
   {
@@ -559,7 +560,7 @@ const SECTIONS: RcSection[] = [
     paras: [
       'Internet par "aapki rashi ke liye best career" jaisi soochiyaan bahut milti hain. Inka aadhaar kamzor hai aur wajah samajh leni chahiye.',
       'Career ka bhaav **dasham** hai, aur uska vishleshan **dasham bhaav, uska swami, Dasamsa (D-10) aur chal rahi dasha** se hota hai — rashi se nahi. Rashi barah mein se ek hai; agar rashi se career tay hota to duniya ke har barahve vyakti ka kaam ek jaisa hota.',
-      'Rashi ka itna hissa zaroor hai ki uska **swami graha** aapke jhukav mein dikhta hai — Budh pradhan ho to vishleshan aur sanvaad, Mangal pradhan ho to kriya aur takniki. Par ye jhukav hai, disha nahi. Sahi vishleshan [Best career from your birth chart](/learn/best-career-birth-chart) aur [Career Prediction Astrology](/learn/career-prediction-astrology) par hai.',
+      'Rashi ka itna hissa zaroor hai ki uska **swami graha** aapke jhukav mein dikhta hai — Budh pradhan ho to vishleshan aur sanvaad, Mangal pradhan ho to kriya aur takniki. Par ye jhukav hai, disha nahi. Sahi vishleshan Best career from your birth chart aur Career Prediction Astrology par hai.',
     ],
   },
   {
@@ -577,7 +578,7 @@ const SECTIONS: RcSection[] = [
     paras: [
       'Puri list yaad rakhna zaroori nahi, par dhancha samajh lena kaam ka hai.',
       'Ganit ye hai: **sattais nakshatra, har ek 13 degree 20 minute ka. Barah rashi, har ek 30 degree ki.** Isliye ek rashi mein **do poore nakshatra aur ek nakshatra ka ek chauthai hissa** aata hai — kul sawa do nakshatra, yaani nau pada.',
-      'Kram is tarah chalta hai: **Mesh** — Ashwini, Bharani, aur Krittika ka pehla pada. **Vrishabh** — Krittika ke baaki teen pada, Rohini, aur Mrigashira ke do pada. Isi kram mein aage. Isi liye ek hi nakshatra do rashiyon mein pad sakta hai, aur pada dekhna zaroori ho jaata hai. Poori soochi [Nakshatra Guide](/learn/nakshatra-guide) mein hai.',
+      'Kram is tarah chalta hai: **Mesh** — Ashwini, Bharani, aur Krittika ka pehla pada. **Vrishabh** — Krittika ke baaki teen pada, Rohini, aur Mrigashira ke do pada. Isi kram mein aage. Isi liye ek hi nakshatra do rashiyon mein pad sakta hai, aur pada dekhna zaroori ho jaata hai. Poori soochi Nakshatra Guide mein hai.',
     ],
   },
   {
@@ -586,7 +587,7 @@ const SECTIONS: RcSection[] = [
     paras: [
       'Rashi ke baad agla swabhavik kadam — nakshatra aur pada ke liye [Nakshatra Calculator](/calculators/free-nakshatra-calculator), poori kundali ke liye [Kundali Calculator](/calculators/free-janam-kundali-calculator), aur lagna ke liye [Lagna Calculator](/calculators/free-lagna-calculator).',
       'Rashi se jude sawal — Sade Sati ke liye [Sade Sati Calculator](/calculators/free-sade-sati-calculator), bachche ke naam ke liye [Baby Name by Nakshatra](/calculators/free-baby-name-by-nakshatra), aur ratna ke liye [Gemstone Suitability Calculator](/calculators/free-gemstone-suitability-calculator).',
-      'Ank-shastra alag vishay hai — [Numerology Calculator](/calculators/free-numerology-calculator) aur [Lucky Day Calculator](/calculators/free-lucky-day-calculator). Sidhant samajhna ho to [Planets in Astrology](/learn/planets-in-astrology) aur [Nakshatra Guide](/learn/nakshatra-guide).',
+      'Ank-shastra alag vishay hai — [Numerology Calculator](/calculators/free-numerology-calculator) aur [Lucky Day Calculator](/calculators/free-lucky-day-calculator). Sidhant samajhna ho to Planets in Astrology aur Nakshatra Guide.',
     ],
   },
 ];
@@ -606,15 +607,7 @@ const HUB_CALC: RcLink[] = [
 ];
 
 const HUB_LEARN: RcLink[] = [
-  { href: '/learn/nakshatra-guide', label: 'Nakshatra Guide', note: 'Sattais nakshatra' },
-  { href: '/learn/planets-in-astrology', label: 'Planets in Astrology', note: 'Rashi swami ka kaarakattva' },
-  { href: '/learn/planetary-dignity-exaltation-debilitation', label: 'Dignity — uchch aur neech', note: 'Rashi mein graha ka bal' },
-  { href: '/learn/mahadasha-explained', label: 'Mahadasha explained', note: 'Vyaktigat samay' },
-  { href: '/learn/how-to-wear-gemstone-vedic', label: 'Ratna pehanne ki vidhi', note: 'Faisle ke baad' },
-  { href: '/learn/gemstone-astrology-vedic', label: 'Gemstone Astrology', note: 'Ratna ka sidhant' },
   { href: '/blog/shani-mahadasha-effects-guide', label: 'Shani Mahadasha', note: 'Sade Sati se alag' },
-  { href: '/learn/raj-yoga', label: 'Raj Yoga', note: 'Yog ka sidhant' },
-  { href: '/learn/shadbala-planetary-strength-vedic-astrology', label: 'Shadbala', note: 'Bal naapne ka tarika' },
 ];
 
 function RcRich({ text, k }: { text: string; k: string }) {

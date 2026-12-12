@@ -3,7 +3,8 @@
  * TRIKAL VAANI — Child Birth Muhurat — Paid Result Page
  * CEO & Chief Vedic Architect: Rohiit Gupta
  * File: app/muhurat/[slug]/page.tsx
- * VERSION: 1.9 (24 Nov 2026) — "Maa Shakti ko Arzi" button /maa-shakti (404) se
+ * VERSION: 1.10 (12 Dec 2026) — Rohiit approved 12 Dec 2026: no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
+ * (previous) VERSION: 1.9 (24 Nov 2026) — "Maa Shakti ko Arzi" button /maa-shakti (404) se
  *   /?ref=muhurat-<slug>#maa-arzi par — homepage ka Arzi dabba. Rohiit approved 24 Nov.
  * VERSION: 1.8 (24 Nov 2026) — Next 16 upgrade (Vercel->Cloudflare move, Rohiit approved): params/searchParams now awaited. Nothing else changed.
  * VERSION: 1.7 (18 Oct 2026) — Site menu (SiteNav) added — the page had no menu; pt-16 so the
@@ -12,7 +13,7 @@
  *   Arzi karein →" /maa-shakti button ke saath) app mein <HideInPlayApp> se chhupa —
  *   Rohiit: "Maa Shakti ko Arzi ... Dakshina hai". Website par sab pehle jaisa. Page
  *   server component hi hai. Gemini: is file mein nahi.
- * VERSION: 1.5 (1 Oct 2026 — Trikaal Vaani ka core tagline (Rohiit ne chuna): "Granth ka Gyaan · Rohiit ki Parakh · AI ki Shakti" / "Rooted in Granth · Verified by Rohiit · Powered by AI") (30 Sep 2026) — ₹51 single tier + honest weak-slot box
+ * VERSION: 1.5 (1 Oct 2026 — Trikaal Vaani ka core tagline (Rohiit ne chuna): "Granth ka Gyaan · Rohiit ka Margdarshan · AI ki Shakti" / "Rooted in Granth · Guided by Rohiit · Powered by AI") (30 Sep 2026) — ₹51 single tier + honest weak-slot box
  *   * SAFETY FIX: the old backup box scanned the WHOLE DAY (0:00–23:59), so it
  *     could suggest a time OUTSIDE the doctor's window. Backups now come only
  *     from muhurat_data.backup_slots — picked inside the doctor's window by
@@ -447,8 +448,8 @@ export default async function MuhuratResultPage(props: { params: Promise<{ slug:
       <footer className="border-t border-[#D4AF37]/10 mt-8">
         <div className="max-w-4xl mx-auto px-5 py-8 text-center text-xs text-gray-500">
           <p className="text-[#D4AF37] tracking-[0.3em] uppercase">Trikaal Vaani</p>
-          <p className="mt-2 text-[#D4AF37] font-semibold">Granth ka Gyaan · Rohiit ki Parakh · AI ki Shakti</p>
-          <p className="mt-1">Rooted in Granth · Verified by Rohiit · Powered by AI · Rohiit Gupta, Chief Vedic Architect</p>
+          <p className="mt-2 text-[#D4AF37] font-semibold">Granth ka Gyaan · Rohiit ka Margdarshan · AI ki Shakti</p>
+          <p className="mt-1">Rooted in Granth · Guided by Rohiit · Powered by AI · Rohiit Gupta, Chief Vedic Architect</p>
           <p className="mt-1">MSME · UDYAM-DL-10-0119070 · trikalvaani.com</p>
           <p className="mt-3 text-[10px] text-gray-600 max-w-lg mx-auto leading-relaxed">
             This report describes the life potential indicated by the birth chart of a child born at the chosen

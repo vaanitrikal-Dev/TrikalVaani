@@ -2,7 +2,8 @@
 
 // ============================================================
 // File: app/calculators/free-graha-bal-calculator/page.tsx
-// Version: 2.3 (24 Oct 2026 — Radar 24 Oct: +4 H2, +4 FAQ (marriage-delay planet, aalasi graha, sabse ashubh graha,
+// Version: 2.4 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+// (previous) Version: 2.3 (24 Oct 2026 — Radar 24 Oct: +4 H2, +4 FAQ (marriage-delay planet, aalasi graha, sabse ashubh graha,
 //   shukra bal jaanch). BPHS 3.11, 3.22, 3.29, 3.59, 27.32-33 verified in bphs_slokas. Form/API/JSON-LD unchanged.)
 // (previous) Version: 2.2 (19 Oct 2026 — Radar 17 Oct FIX: 'ग्रह बल कैलकुलेटर' at rank 12. +2 H2 (graha-bal-hindi,
 //   shadbala-online-free), +2 FAQ, competitor names removed from comparison-table H2 and vs-others copy.
@@ -312,7 +313,7 @@ const SECTIONS: GbSection[] = [
     h2: 'ग्रह बल कैलकुलेटर — कुंडली में ग्रहों का बल कैसे जानें',
     paras: [
       'ग्रह बल यानी कुंडली में किसी ग्रह की **फल देने की क्षमता।** महर्षि पराशर ने बृहत् पराशर होरा शास्त्र (BPHS) में इसे **षड्बल** — छह प्रकार के बल — से नापने की विधि दी है: **स्थान बल** (राशि और वर्ग में स्थिति), **दिग्बल** (भाव की दिशा), **काल बल** (जन्म का समय, दिन-रात, पक्ष), **चेष्टा बल** (गति, वक्री होना), **नैसर्गिक बल** (स्वाभाविक बल) और **दृक् बल** (दूसरे ग्रहों की दृष्टि)। ऊपर का ग्रह बल कैलकुलेटर जन्म तिथि, सटीक समय और स्थान से सातों ग्रहों के छहों बल, कुल रूपा, शास्त्रीय न्यूनतम और अनुपात मुफ़्त निकालता है।',
-      'पढ़ने का नियम एक है: **अनुपात 1.0 से ऊपर तो ग्रह बलवान, नीचे तो कमज़ोर** — क्योंकि हर ग्रह का न्यूनतम अलग है (बुध 7.0, गुरु 6.5, सूर्य-चंद्र 6.0, शुक्र 5.5, मंगल-शनि 5.0 रूपा)। कौन सा ग्रह पीछे है और उसका उपाय क्या है, यह निदान [Weak Planet Finder](/calculators/free-weak-planet-finder) पर है, और हिंदी में पूरा सिद्धांत [कुंडली में षड्बल और ग्रह बल](/blog/kundali-mein-shadbala-grah-bal) में।',
+      'पढ़ने का नियम एक है: **अनुपात 1.0 से ऊपर तो ग्रह बलवान, नीचे तो कमज़ोर** — क्योंकि हर ग्रह का न्यूनतम अलग है (बुध 7.0, गुरु 6.5, सूर्य-चंद्र 6.0, शुक्र 5.5, मंगल-शनि 5.0 रूपा)। कौन सा ग्रह पीछे है और उसका उपाय क्या है, यह निदान [Weak Planet Finder](/calculators/free-weak-planet-finder) पर है, और हिंदी में पूरा सिद्धांत कुंडली में षड्बल और ग्रह बल में।',
     ],
   },
   {
@@ -474,7 +475,7 @@ const SECTIONS: GbSection[] = [
     paras: [
       'Bal ka aankda tabhi arth rakhta hai jab pata ho ki wo graha **kya chalata hai.** Ye classical kaarakattva hain.',
       '**Surya** — aatma, pita, pad, sarkar. **Chandra** — mann, maa, neend, poshan. **Mangal** — urja, saahas, bhai, sampatti. **Budh** — buddhi, sanvaad, vyapaar, ganana. **Guru** — gyaan, dhan, santan, guru. **Shukra** — sambandh, kala, sukh, vaahan. **Shani** — sewa, anushasan, aayu, karm.',
-      'Ek zaroori sudhar jo aksar chhoot jaata hai: **kaarakattva sabke liye ek hai, par bhaav-swamitva har lagna ke liye alag.** Shukra sabke liye sambandh ka kaarak hai — par aapki kundali mein wo kaunse bhaavon ka swami hai, ye aapke lagna par tikta hai. Result dono dikhata hai, alag-alag. Har graha ka vistaar [Planets in Astrology](/learn/planets-in-astrology) mein hai.',
+      'Ek zaroori sudhar jo aksar chhoot jaata hai: **kaarakattva sabke liye ek hai, par bhaav-swamitva har lagna ke liye alag.** Shukra sabke liye sambandh ka kaarak hai — par aapki kundali mein wo kaunse bhaavon ka swami hai, ye aapke lagna par tikta hai. Result dono dikhata hai, alag-alag. Har graha ka vistaar Planets in Astrology mein hai.',
     ],
   },
   {
@@ -628,7 +629,7 @@ const SECTIONS: GbSection[] = [
       'Ye is page ka sabse bada vyavharik sabak hai, aur ise chhod dene se bahut galat nishkarsh nikalte hain.',
       '**Yog batata hai kya ban raha hai; bal batata hai wo ban paayega ya nahi.** Raj Yoga ka hona ek baat hai; use banane wale grahon ka apne minimum se upar hona bilkul doosri. Bahut si kundaliyon mein "Raj Yoga" milta hai aur kuch hota nahi — kyunki yog banane wale graha 0.7 ratio par baithe hain.',
       'Isi ka ulta bhi sach hai: **saamanya dikhne wali kundali mein agar do-teen graha 1.4 se upar hon**, to unke kshetra bina kisi naamdaar yog ke bhi khul jaate hain. Naam wale yog aakarshak lagte hain, par phal bal se aata hai.',
-      'Isliye kram ye rakhiye: **pehle yog dekhiye, phir un grahon ka bal.** Yog ke liye [Raj Yoga](/learn/raj-yoga) aur [Vipreet Raj Yoga](/learn/vipreet-raj-yoga), aur bal yahan.',
+      'Isliye kram ye rakhiye: **pehle yog dekhiye, phir un grahon ka bal.** Yog ke liye Raj Yoga aur Vipreet Raj Yoga, aur bal yahan.',
     ],
   },
   {
@@ -688,7 +689,7 @@ const SECTIONS: GbSection[] = [
     paras: [
       'Prashn "kya rok raha hai aur kya karun" ho — [Weak Planet Finder](/calculators/free-weak-planet-finder) uske liye bana hai: kamzor graha, uske kshetra aur classical upay.',
       'Doosre maap dekhne hon — bhaav ka bal [Kundali Strength Calculator](/calculators/free-kundali-strength-calculator), lagna ka bal [Lagna Bal Calculator](/calculators/free-lagna-bal-calculator), poori kundali [Kundali Calculator](/calculators/free-janam-kundali-calculator), aur samay [Dasha Calculator](/calculators/free-dasha-calculator).',
-      'Sidhant samajhna ho — [Shadbala](/learn/shadbala-planetary-strength-vedic-astrology), [Planets in Astrology](/learn/planets-in-astrology), [Planetary dignity](/learn/planetary-dignity-exaltation-debilitation), aur Hindi mein [कुंडली में षड्बल और ग्रह बल](/blog/kundali-mein-shadbala-grah-bal). Yog ke liye [Raj Yoga](/learn/raj-yoga) aur [Vipreet Raj Yoga](/learn/vipreet-raj-yoga).',
+      'Sidhant samajhna ho — Shadbala, Planets in Astrology, Planetary dignity, aur Hindi mein कुंडली में षड्बल और ग्रह बल. Yog ke liye Raj Yoga aur Vipreet Raj Yoga.',
     ],
   },
 ];
@@ -708,15 +709,6 @@ const HUB_CALC: GbLink[] = [
 ];
 
 const HUB_LEARN: GbLink[] = [
-  { href: '/learn/shadbala-planetary-strength-vedic-astrology', label: 'Shadbala — poora sidhant', note: 'Maap ka aadhaar' },
-  { href: '/learn/planets-in-astrology', label: 'Planets in Astrology', note: 'Har graha ka kaarakattva' },
-  { href: '/learn/planetary-dignity-exaltation-debilitation', label: 'Dignity — uchch aur neech', note: 'Uchcha Bala ka aadhaar' },
-  { href: '/learn/mahadasha-explained', label: 'Mahadasha explained', note: 'Bal aur samay' },
-  { href: '/learn/raj-yoga', label: 'Raj Yoga', note: 'Bal aur yog ka antar' },
-  { href: '/learn/vipreet-raj-yoga', label: 'Vipreet Raj Yoga', note: '6, 8, 12 se banta yog' },
-  { href: '/learn/neech-bhang-raj-yoga', label: 'Neech Bhang Raj Yoga', note: 'Neech ka dosh kat jaana' },
-  { href: '/learn/how-to-wear-gemstone-vedic', label: 'Ratna pehanne ki vidhi', note: 'Faisle ke baad' },
-  { href: '/blog/kundali-mein-shadbala-grah-bal', label: 'षड्बल और ग्रह बल — हिंदी', note: 'Hindi mein poora lekh' },
 ];
 
 function GbRich({ text, k }: { text: string; k: string }) {
@@ -1215,10 +1207,12 @@ export default function FreeGrahaBalCalculatorPage() {
                 <h3 className="mb-2 pb-1.5 text-sm font-bold border-b" style={{ color: '#e2e8f0', borderColor: 'rgba(212,175,55,0.25)' }}>Aur bhi free calculators</h3>
                 <GbHub items={HUB_CALC} />
               </div>
+              {HUB_LEARN.length > 0 && (
               <div>
                 <h3 className="mb-2 pb-1.5 text-sm font-bold border-b" style={{ color: '#e2e8f0', borderColor: 'rgba(212,175,55,0.25)' }}>Sidhant samjhiye</h3>
                 <GbHub items={HUB_LEARN} />
               </div>
+              )}
             </div>
           </section>
 

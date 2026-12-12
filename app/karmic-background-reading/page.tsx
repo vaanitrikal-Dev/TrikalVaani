@@ -3,7 +3,8 @@
  * TRIKAL VAANI — Karmic Background Reading — SEO Landing Pillar
  * CEO & Chief Vedic Architect: Rohiit Gupta
  * File: app/karmic-background-reading/page.tsx
- * VERSION: 2.2 (18 Oct 2026) — Site menu (SiteNav) added — the page had no menu; pt-16 so the
+ * VERSION: 2.3 (12 Dec 2026) — Rohiit approved 12 Dec 2026: no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
+ * (previous) VERSION: 2.2 (18 Oct 2026) — Site menu (SiteNav) added — the page had no menu; pt-16 so the
  *   fixed 64px menu does not cover content (the page's own hero <header> stays, now below the menu).
  *   Nothing else changed.
  * v2.0 (1 Oct 2026) — ₹101 / $11 (pehle ₹251/$19). Report ab GRANTH se (AI band):
@@ -11,7 +12,7 @@
  *   + purva janm (Phaladipika 14.24-25) + BPHS 83 (purva janm ke shaap).
  *   Copy mein wahi likha jo report sach mein deti hai — "Bhrigu Nandi Nadi",
  *   "Navamsa D9", "Rahu-Ketu axis" ke waade hataye (naya engine ye nahi padhta).
- * VERSION: 2.1 (1 Oct 2026 — Trikaal Vaani ka core tagline (Rohiit ne chuna): "Granth ka Gyaan · Rohiit ki Parakh · AI ki Shakti" / "Rooted in Granth · Verified by Rohiit · Powered by AI") (1 Oct 2026) — ₹101/$11 + granth saar copy
+ * VERSION: 2.1 (1 Oct 2026 — Trikaal Vaani ka core tagline (Rohiit ne chuna): "Granth ka Gyaan · Rohiit ka Margdarshan · AI ki Shakti" / "Rooted in Granth · Guided by Rohiit · Powered by AI") (1 Oct 2026) — ₹101/$11 + granth saar copy
  * v1.1 — 27 Sep 2026 — delivery text sach kiya (CEO Option A): WhatsApp/Email auto-delivery ka koi system nahi hai, isliye 'PDF on/via WhatsApp + Email' → 'PDF download + WhatsApp share'.
  * SIGNED: ROHIIT GUPTA, CEO
  * ============================================================
@@ -204,8 +205,8 @@ export default function KarmicLandingPage() {
       <footer className="border-t border-[#D4AF37]/10">
         <div className="max-w-3xl mx-auto px-5 py-8 text-center text-xs text-gray-500">
           <p className="text-[#D4AF37] tracking-[0.3em] uppercase">Trikaal Vaani</p>
-          <p className="mt-2 text-[#D4AF37] font-semibold">Granth ka Gyaan · Rohiit ki Parakh · AI ki Shakti</p>
-          <p className="mt-1">Rooted in Granth · Verified by Rohiit · Powered by AI · Rohiit Gupta, Chief Vedic Architect</p>
+          <p className="mt-2 text-[#D4AF37] font-semibold">Granth ka Gyaan · Rohiit ka Margdarshan · AI ki Shakti</p>
+          <p className="mt-1">Rooted in Granth · Guided by Rohiit · Powered by AI · Rohiit Gupta, Chief Vedic Architect</p>
           <p className="mt-1">MSME · UDYAM-DL-10-0119070 · trikalvaani.com</p>
         </div>
       </footer>

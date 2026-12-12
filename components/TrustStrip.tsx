@@ -3,7 +3,8 @@
  * TRIKAL VAANI — Trust Strip (Visible-Only)
  * CEO & Chief Vedic Architect: Rohiit Gupta
  * File: components/TrustStrip.tsx
- * VERSION: 3.0 — Schemas removed (owned by layout.tsx) + IR-0 cleanup
+ * VERSION: 3.1 (12 Dec 2026) — Rohiit approved 12 Dec 2026: no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
+ * (previous) VERSION: 3.0 — Schemas removed (owned by layout.tsx) + IR-0 cleanup
  * SIGNED: ROHIIT GUPTA, CEO
  * DATE: 2026-05-27
  * ============================================================
@@ -212,7 +213,7 @@ export default function TrustStrip() {
           }}
         >
           <span>🔱</span>
-          <span style={{ fontWeight: 500 }}>Verified by</span>
+          <span style={{ fontWeight: 500 }}>Method by</span>
           <a
             href="https://trikalvaani.com/founder"
             style={{

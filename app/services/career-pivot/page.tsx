@@ -2,7 +2,8 @@
  * TRIKAAL VAANI — trikalvaani.com
  * Chief Vedic Architect: Rohiit Gupta
  * FILE TO PASTE → app/services/career-pivot/page.tsx
- * Version: 5.1 (11 Oct 2026) — PLAY STORE APP: Maa Shakti dakshina section app mein HIDE.
+ * Version: 5.2 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+ * (previous) Version: 5.1 (11 Oct 2026) — PLAY STORE APP: Maa Shakti dakshina section app mein HIDE.
  *   Rohiit ka faisla #4 (11 Oct 2026): Google Play app ke andar WhatsApp par dakshina
  *   (Arzi / Dhanyewaad amount chips + pay links) wala section NAHI dikhega — Google
  *   bahar ke payment ki taraf bhejna mana karta hai. Sirf us section ko
@@ -111,7 +112,7 @@ const V6_SECTIONS: V6Section[] = [
       'Career ka har prashn **dasham bhaav** se shuru hota hai. Shastra mein ise **karm bhaav** kaha gaya hai — pesha, pad, samaj mein sthaan.',
       'Teen cheezein dekhi jaati hain: **dasham mein kaun baitha hai**, **uska swami kahan hai** (kendra ya trikona mein ho to sthiti mazboot; chhathe, aathve ya barahve mein ho to sangharsh), aur **uska bal** Shadbala se.',
       'Ek zaroori sudhar: **khaali dasham bhaav kamzor nahi hota.** Bhaav ka phal uske **swami** se chalta hai, grahon ki bheed se nahi. Khaali dasham aur balwan dashamesh wali kundali prayah bhare dasham aur peedit swami wali se behtar hoti hai.',
-      'Poora sidhant [Career Prediction Astrology](/learn/career-prediction-astrology) par hai — yahan dobara nahi likha, kyunki wo page usi ke liye bana hai.',
+      'Poora sidhant Career Prediction Astrology par hai — yahan dobara nahi likha, kyunki wo page usi ke liye bana hai.',
     ],
   },
   {
@@ -131,7 +132,7 @@ const V6_SECTIONS: V6Section[] = [
       'Ye sawaal poora uttar nahi paa sakta, aur ye kah dena imandari hai. Par **disha** zaroor milti hai.',
       'Dekha jaata hai: **dashamesh kaunsa graha hai** — Budh ho to sanvaad, vyapaar, likhat; Mangal ho to takniki, rakshaa, shalya; Guru ho to shiksha, salah, kanoon; Shukra ho to kala, saundarya, sambandh; Shani ho to sewa, nirmaan, lambe anushasit kaam.',
       'Iske saath **Atmakaraka** (sabse ooncha degree wala graha) aur **Amatyakaraka** (doosra sabse ooncha) — Jaimini paddhati mein Amatyakaraka hi pesha darshata hai.',
-      'Par seema saaf: **chart kshetra ka rang batata hai, uska naam nahi.** "Aap engineer banenge" jaisa uttar koi shastra nahi deta. Poora vishleshan [Best career from your birth chart](/learn/best-career-birth-chart) par hai.',
+      'Par seema saaf: **chart kshetra ka rang batata hai, uska naam nahi.** "Aap engineer banenge" jaisa uttar koi shastra nahi deta. Poora vishleshan Best career from your birth chart par hai.',
     ],
   },
   {
@@ -151,7 +152,7 @@ const V6_SECTIONS: V6Section[] = [
       'Ye alag prashn hai aur alag bhaavon se dekha jaata hai — isliye ise "career badlun" wale sawaal se mila dena galat nishkarsh deta hai.',
       '**Naukri** chhathe bhaav ka vishay hai — sewa aur pratiyogita. **Apna kaam** saatve aur dasham ka — saajhedaari aur swatantra karm. Balwan saptam aur ekadash ke saath vyapaar ka yog prabal maana jaata hai.',
       'Sanket: **Budh aur Shukra** balwan hon to vyapaar sahaj; **Shani** pradhan ho to naukri aur sansthagat kaam zyada anukool, kyunki Shani dhaanche mein kaam karta hai.',
-      'Aur ek imandar baat: **ye faisla poonji, parivaar ki sthiti aur jokhim uthane ki kshamata se zyada juda hai** — aur wo teeno chart mein nahi hain. Startup ka vishay [Career astrology for startup founders](/learn/career-astrology-for-startup-founders) par hai.',
+      'Aur ek imandar baat: **ye faisla poonji, parivaar ki sthiti aur jokhim uthane ki kshamata se zyada juda hai** — aur wo teeno chart mein nahi hain. Startup ka vishay Career astrology for startup founders par hai.',
     ],
   },
   {
@@ -161,7 +162,7 @@ const V6_SECTIONS: V6Section[] = [
       'Ye prashn is page par aata hai par uska uttar alag jagah hai, aur ye saaf kar dena chahiye.',
       'Sarkari sewa ke liye dekhe jaate hain **Surya** (adhikaar aur sarkar ka kaarak), **dasham bhaav ka Surya se sambandh**, aur **Raj Yoga** ke sanyog. Private kshetra ke liye **Budh, Shukra aur ekadash** ka vazan zyada hai.',
       'Aur pratiyogi pariksha ka apna alag vishleshan hai — panchma bhaav (buddhi), navam (bhagya) aur dasha ka mel.',
-      'Agar aapka asli sawaal sarkari naukri ka hai to uske liye alag pages hain aur wo behtar uttar denge — [Government Job & UPSC](/learn/government-job-chances) aur [IAS Astrology Calculator](/calculators/free-ias-astrology-calculator), jo free hai.',
+      'Agar aapka asli sawaal sarkari naukri ka hai to uske liye alag pages hain aur wo behtar uttar denge — Government Job & UPSC aur [IAS Astrology Calculator](/calculators/free-ias-astrology-calculator), jo free hai.',
     ],
   },
   {
@@ -180,7 +181,7 @@ const V6_SECTIONS: V6Section[] = [
     paras: [
       'Career pivot ka bada hissa nayi padhai ya skill hota hai, aur uske apne sanket hain.',
       'Dekhe jaate hain **panchma bhaav** (buddhi aur seekhne ki kshamata), **Budh** (vishleshan aur abhyaas), aur **Guru** (uchch shiksha aur gyaan). Balwan Budh-Guru ke saath nayi skill jaldi baithti hai.',
-      '**Saraswati Yoga** — jab Budh, Guru aur Shukra kendra ya trikona mein achhi sthiti mein hon — vidya aur kala ke liye bahut anukool maana jaata hai. Uska vistaar [Saraswati Yoga](/blog/saraswati-yoga-child-education-astrology) mein hai.',
+      '**Saraswati Yoga** — jab Budh, Guru aur Shukra kendra ya trikona mein achhi sthiti mein hon — vidya aur kala ke liye bahut anukool maana jaata hai. Uska vistaar Saraswati Yoga mein hai.',
       'Vyavharik salah: **Guru ki dasha ya antardasha padhai ke liye sabse anukool** maani jaati hai. Agar wo abhi chal rahi hai to nayi degree ya certification ka samay theek hai.',
     ],
   },
@@ -211,7 +212,7 @@ const V6_SECTIONS: V6Section[] = [
       'Ye shastra ka wo hissa hai jo career ke prashn mein sabse zyada raahat deta hai aur sabse kam bataya jaata hai.',
       '**Vipreet Raj Yoga** tab banta hai jab chhathe, aathve ya barahve bhaav ke swami aapas mein sambandh banayein. Teen "kathin" bhaav mil kar ek shubh yog bana dete hain, aur shastra kehta hai aisa vyakti **kathinai ke raste se hi ooncha uthta hai.**',
       'Career mein iska seedha arth hai: **jo naukri chhootna aaj sabse bada jhatka lag raha hai, wahi aage chal kar sabse bada mod ban sakta hai.**',
-      'Ye yog aam hai aur reading mein alag se dikhta hai. Poora vishay [Vipreet Raj Yoga](/learn/vipreet-raj-yoga) par hai.',
+      'Ye yog aam hai aur reading mein alag se dikhta hai. Poora vishay Vipreet Raj Yoga par hai.',
     ],
   },
   {
@@ -266,8 +267,8 @@ const V6_SECTIONS: V6Section[] = [
     id: 'aage-kya',
     h2: 'Aage kya padhein',
     paras: [
-      '**Career ka poora sidhant** — [Career Prediction Astrology](/learn/career-prediction-astrology), [Best career from your birth chart](/learn/best-career-birth-chart), [Career growth prediction](/learn/career-growth-prediction), aur Hindi mein [करियर भविष्यवाणी — पूरी गाइड](/blog/career-prediction-kundli-complete-guide-hindi).',
-      '**Khaas prashn** — sarkari naukri ke liye [Government Job & UPSC](/learn/government-job-chances), apna kaam shuru karne ke liye [Startup founders](/learn/career-astrology-for-startup-founders), aur [Dream career aur profession](/blog/dream-career-profession-astrology).',
+      '**Career ka poora sidhant** — Career Prediction Astrology, Best career from your birth chart, Career growth prediction, aur Hindi mein करियर भविष्यवाणी — पूरी गाइड.',
+      '**Khaas prashn** — sarkari naukri ke liye Government Job & UPSC, apna kaam shuru karne ke liye Startup founders, aur Dream career aur profession.',
       '**Muft jaanch** — [Dasha Calculator](/calculators/free-dasha-calculator), [Sade Sati Calculator](/calculators/free-sade-sati-calculator), [Kundali Strength Calculator](/calculators/free-kundali-strength-calculator), [IAS Astrology Calculator](/calculators/free-ias-astrology-calculator), [Kundali Calculator](/calculators/free-janam-kundali-calculator).',
     ],
   },
@@ -443,15 +444,6 @@ const V6_SECTIONS: V6Section[] = [
 ];
 
 const V6_HUB_READ: V6Link[] = [
-  { href: '/learn/career-prediction-astrology', label: 'Career Prediction Astrology', note: 'Poora sidhant' },
-  { href: '/learn/best-career-birth-chart', label: 'Best career from your chart', note: 'Kaunsa kshetra' },
-  { href: '/learn/career-growth-prediction', label: 'Career growth prediction', note: 'Unnati ka vishleshan' },
-  { href: '/learn/career-astrology-for-startup-founders', label: 'Startup founders', note: 'Apna kaam shuru karna' },
-  { href: '/learn/government-job-chances', label: 'Government Job & UPSC', note: 'Sarkari naukri' },
-  { href: '/learn/vipreet-raj-yoga', label: 'Vipreet Raj Yoga', note: 'Rukavat se unnati' },
-  { href: '/blog/career-prediction-kundli-complete-guide', label: 'Career prediction — full guide', note: '3,400 shabd' },
-  { href: '/blog/career-prediction-kundli-complete-guide-hindi', label: 'करियर भविष्यवाणी — हिंदी', note: 'हिंदी में पूरा' },
-  { href: '/blog/dream-career-profession-astrology', label: 'Dream career aur profession', note: 'Jhukav ka vishleshan' },
 ];
 
 const V6_HUB_CALC: V6Link[] = [
@@ -528,10 +520,12 @@ function V6Content() {
         <h2 className="text-base font-bold m-0 mb-2 text-[#D4AF37]">Career ka poora guide — aur muft jaanch</h2>
         <p className="text-xs leading-relaxed mb-4 text-slate-400">Ye page ek hi sawaal ka hai — badlaav ka daur abhi hai ya nahi. Kshetra, unnati aur sarkari naukri ke poore vishay alag pages par hain, sab free.</p>
         <div className="grid gap-6 md:grid-cols-2">
+          {V6_HUB_READ.length > 0 && (
           <div>
             <h3 className="mb-2 pb-1.5 text-sm font-bold border-b border-[#D4AF37]/25 text-slate-200">Padhne ke liye</h3>
             <V6Hub items={V6_HUB_READ} />
           </div>
+          )}
           <div>
             <h3 className="mb-2 pb-1.5 text-sm font-bold border-b border-[#D4AF37]/25 text-slate-200">Muft calculators</h3>
             <V6Hub items={V6_HUB_CALC} />

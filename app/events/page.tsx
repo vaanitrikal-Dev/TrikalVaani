@@ -1,7 +1,11 @@
 // ════════════════════════════════════════════════════════════════════════════
 // 🔱 TRIKAAL VAANI — CEO PROTECTION HEADER
 // File:    app/events/page.tsx
-// Version: v1.0 (18 Oct 2026) — NEW: Festival Calendar hub (cards grid)
+// Version: v1.1 (12 Dec 2026) — only festivals inside the 92-day window get a card (Rohiit approved
+//          12 Dec 2026): pages further ahead answer 404 since app/events/[slug] v4.7, and the hub
+//          was linking to ~78 of them. Same rule (isFestivalInIndexWindow), so a card appears on its
+//          own when the festival comes within 92 days. Nothing else changed.
+// (previous) Version: v1.0 (18 Oct 2026) — NEW: Festival Calendar hub (cards grid)
 // Owner:   Rohiit Gupta, Chief Vedic Architect
 //
 // WHY: /events had no hub page (it returned 404, noted in next.config.js
@@ -30,6 +34,7 @@ import { createClient } from "@supabase/supabase-js";
 import { normalizeHeroImage, type WikiHeroImage } from "@/lib/wiki";
 import SiteNav from "@/components/layout/SiteNav";
 
+import { isFestivalInIndexWindow } from "@/lib/index-policy"; // v1.1
 export const revalidate = 3600;
 
 const SITE_URL = "https://trikalvaani.com";
@@ -124,6 +129,7 @@ async function getCards(): Promise<Card[]> {
     for (const [base, row] of Array.from(en.entries())) {
       const m = next.get(base);
       if (!m) continue; // no future date in festivals_master -> no working EN URL to link
+      if (!isFestivalInIndexWindow(m.date)) continue; // v1.1 — page beyond 92 days answers 404
       const h = hi.get(base);
       cards.push({
         base,

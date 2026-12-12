@@ -3,7 +3,8 @@
  * 🔱 TRIKAL VAANI — CEO PROTECTION HEADER 🔱
  * ============================================================================
  * File:        components/HomeFAQ.tsx
- * Version:     v3.0 — Brand flip + Q8 global reframe + IR-0 GEO/AEO refresh
+ * Version: v3.1 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+ * (previous) Version:     v3.0 — Brand flip + Q8 global reframe + IR-0 GEO/AEO refresh
  * Date:        2026-05-27
  * Owner:       Rohiit Gupta, Chief Vedic Architect
  *
@@ -116,7 +117,7 @@ const FAQS = [
         these windows historically correlate with promotions, job changes, and
         business launches within 3-7 day precision via Pratyantar Dasha.{" "}
         <Link
-          href="/career"
+          href="/services/career-pivot"
           className="text-[#D4AF37] underline hover:text-[#e8c84a]"
         >
           Get career prediction →
@@ -225,7 +226,7 @@ const FAQS = [
         <strong>true financial destiny</strong> — not just predict short-term
         gains.{" "}
         <Link
-          href="/wealth"
+          href="/services/wealth-reading"
           className="text-[#D4AF37] underline hover:text-[#e8c84a]"
         >
           Wealth reading →

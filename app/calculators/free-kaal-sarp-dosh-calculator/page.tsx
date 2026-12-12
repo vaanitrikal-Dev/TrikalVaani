@@ -2,7 +2,8 @@
 
 // ============================================================
 // File: app/calculators/free-kaal-sarp-dosh-calculator/page.tsx
-// Version: v2.5 (15 Nov 2026) — Radar 14 Nov (report 15): +2 H2 ('puja-benefits', 'puja-at-home' = PUSH kw
+// Version: v2.6 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden; no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
+// (previous) Version: v2.5 (15 Nov 2026) — Radar 14 Nov (report 15): +2 H2 ('puja-benefits', 'puja-at-home' = PUSH kw
 //   'Can Kaal Sarp Dosh Puja be done at home'), +3 FAQ, +2 verses (Phaladipika 26.50, 26.49 — conduct/japa,
 //   not Kaal Sarp itself). Skipped: Trimbakeshwar cost/reviews/best pandit (no sourced fact). Form/API unchanged.
 // (previous) Version: v2.4 (07 Nov 2026) — Radar 31 Oct + 7 Nov: +4 H2, +4 FAQ. PUSH kw 'free kaal sarp dosh
@@ -61,6 +62,7 @@ import Link from 'next/link';
 import SiteNav from '@/components/layout/SiteNav';
 import { buildCalcJsonLd } from '@/lib/seo/calcJsonLd';
 
+import { isPublicBlog } from '@/lib/public-blog'; // 12 Dec 2026 — no links to 404 blog pages
 const GOLD = '#D4AF37';
 const GOLD_RGBA = (a: number) => `rgba(212,175,55,${a})`;
 
@@ -295,8 +297,8 @@ const PILLAR: PillarSection[] = [
     h2: 'सबसे खतरनाक कौन सा कालसर्प दोष होता है?',
     paras: [
       'सीधा जवाब: **कोई भी कालसर्प दोष "सबसे खतरनाक" नहीं होता** — यह सवाल ही डर बेचने वालों का बनाया हुआ है। शास्त्र में बारह प्रकारों की कोई खतरे की सूची नहीं दी गई है। हर प्रकार अलग जीवन-क्षेत्र को छूता है, और जो आपके लिए भारी है वह किसी और के लिए मामूली हो सकता है।',
-      'फिर भी व्यवहार में जो प्रकार सबसे ज्यादा तकलीफ की शिकायत लाते हैं वे हैं [कर्कोटक (अष्टम भाव में राहु)](/blog/karkotak-kaal-sarp-yog-hindi), क्योंकि अष्टम भाव अचानक उतार-चढ़ाव का है; [तक्षक (सप्तम भाव)](/blog/takshak-kaal-sarp-yog-hindi), क्योंकि यह विवाह और साझेदारी पर पड़ता है; और [घातक (दशम भाव)](/blog/ghatak-kaal-sarp-yog-hindi), जो करियर की गति धीमी करता है। नाम "घातक" सुनकर डरने की जरूरत नहीं — यह सिर्फ एक शास्त्रीय नाम है, कोई मृत्यु-सूचक नहीं।',
-      'असली गंभीरता प्रकार से नहीं, तीन चीजों से तय होती है: राहु की **डिग्री-स्थिति**, कुंडली में **भंग (cancellation)** है या नहीं, और इस समय **कौन सी दशा चल रही है**। भंग के पूरे नियम [काल सर्प दोष भंग गाइड](/blog/kaal-sarp-dosh-cancellation-hindi) में हैं, और अपनी चल रही दशा [मुफ्त दशा कैलकुलेटर](/calculators/free-dasha-calculator) से देख लीजिए। जिस व्यक्ति का दोष भंग है, उसके लिए "सबसे खतरनाक" प्रकार भी लगभग निष्क्रिय रहता है।',
+      'फिर भी व्यवहार में जो प्रकार सबसे ज्यादा तकलीफ की शिकायत लाते हैं वे हैं कर्कोटक (अष्टम भाव में राहु), क्योंकि अष्टम भाव अचानक उतार-चढ़ाव का है; तक्षक (सप्तम भाव), क्योंकि यह विवाह और साझेदारी पर पड़ता है; और घातक (दशम भाव), जो करियर की गति धीमी करता है। नाम "घातक" सुनकर डरने की जरूरत नहीं — यह सिर्फ एक शास्त्रीय नाम है, कोई मृत्यु-सूचक नहीं।',
+      'असली गंभीरता प्रकार से नहीं, तीन चीजों से तय होती है: राहु की **डिग्री-स्थिति**, कुंडली में **भंग (cancellation)** है या नहीं, और इस समय **कौन सी दशा चल रही है**। भंग के पूरे नियम काल सर्प दोष भंग गाइड में हैं, और अपनी चल रही दशा [मुफ्त दशा कैलकुलेटर](/calculators/free-dasha-calculator) से देख लीजिए। जिस व्यक्ति का दोष भंग है, उसके लिए "सबसे खतरनाक" प्रकार भी लगभग निष्क्रिय रहता है।',
     ],
   },
   {
@@ -304,8 +306,8 @@ const PILLAR: PillarSection[] = [
     h2: 'महिलाओं में कालसर्प दोष — Kalasarpa Dosha in Females',
     paras: [
       'गणित के स्तर पर **महिलाओं और पुरुषों के कालसर्प दोष में कोई अंतर नहीं है।** नियम एक ही है — सातों मुख्य ग्रह राहु-केतु अक्ष के एक ही तरफ। न कोई अलग गणना, न कोई अलग प्रकार, न कोई अलग गंभीरता। जो भी वेबसाइट "स्त्री कालसर्प" को अलग दोष बताती है, वह शास्त्र नहीं, बाजार बोल रहा है।',
-      'फिर भी यह सवाल इतना खोजा क्यों जाता है? क्योंकि भारत में विवाह-मिलान के समय लड़की की कुंडली ज्यादा कड़ाई से देखी जाती है, और वहीं यह शब्द पहली बार सुनने को मिलता है — अक्सर डर के साथ। सच यह है कि कालसर्प दोष अपने आप विवाह रोकता नहीं, और यह [मंगल दोष](/calculators/free-manglik-dosh-calculator) जैसा मिलान-अवरोध भी नहीं है। पूरी बात [काल सर्प दोष और विवाह](/blog/kaal-sarp-dosh-marriage-hindi) में विस्तार से है।',
-      'व्यावहारिक सलाह: अगर रिश्ते की बात चल रही है तो सिर्फ कालसर्प पर मत अटकिए। [कुंडली मिलान](/kundali-milan) से पूरा 36-गुण अष्टकूट, नाड़ी और मंगल — तीनों एक साथ देखिए, और [मंगल बनाम काल सर्प बनाम पितृ दोष](/blog/mangal-dosh-vs-kaal-sarp-vs-pitra-dosh-hindi) पढ़िए ताकि पता चले कि असल में कौन सा दोष विवाह पर भार डालता है और कौन सा नहीं।',
+      'फिर भी यह सवाल इतना खोजा क्यों जाता है? क्योंकि भारत में विवाह-मिलान के समय लड़की की कुंडली ज्यादा कड़ाई से देखी जाती है, और वहीं यह शब्द पहली बार सुनने को मिलता है — अक्सर डर के साथ। सच यह है कि कालसर्प दोष अपने आप विवाह रोकता नहीं, और यह [मंगल दोष](/calculators/free-manglik-dosh-calculator) जैसा मिलान-अवरोध भी नहीं है। पूरी बात काल सर्प दोष और विवाह में विस्तार से है।',
+      'व्यावहारिक सलाह: अगर रिश्ते की बात चल रही है तो सिर्फ कालसर्प पर मत अटकिए। [कुंडली मिलान](/kundali-milan) से पूरा 36-गुण अष्टकूट, नाड़ी और मंगल — तीनों एक साथ देखिए, और मंगल बनाम काल सर्प बनाम पितृ दोष पढ़िए ताकि पता चले कि असल में कौन सा दोष विवाह पर भार डालता है और कौन सा नहीं।',
     ],
   },
   {
@@ -313,8 +315,8 @@ const PILLAR: PillarSection[] = [
     h2: 'कालसर्प दोष के लक्षण और उपाय',
     paras: [
       'लक्षण पहले, और ईमानदारी से: कालसर्प दोष का कोई **निश्चित शारीरिक लक्षण नहीं** होता। जो पैटर्न बार-बार सामने आते हैं वे हैं — बार-बार सपने में साँप दिखना, काम लगभग पूरा होकर आखिरी क्षण में अटक जाना, मेहनत के अनुपात में फल देर से मिलना, और एक लगातार बनी रहने वाली बेचैनी जिसका कोई साफ कारण न हो।',
-      'लेकिन यहीं सबसे बड़ी गलती होती है। ये तीनों-चारों लक्षण उतनी ही आसानी से [शनि की साढ़े साती](/calculators/free-sade-sati-calculator), [राहु महादशा](/blog/rahu-mahadasha-effects-guide), या साधारण थकान और नींद की कमी से भी आ सकते हैं। लक्षण देखकर खुद पर कालसर्प का लेबल लगा लेना गलत निदान है — इसीलिए ऊपर का कैलकुलेटर चलाना जरूरी है, अंदाजा नहीं। पूरा विश्लेषण [काल सर्प दोष के लक्षण](/blog/kaal-sarp-dosh-signs-symptoms-hindi) में है।',
-      'उपाय तीन स्तर पर काम करते हैं: **मंत्र** (महामृत्युंजय और "ॐ राहवे नमः"), **पूजा** (नाग पंचमी पर नाग-नागिन जोड़े का बहते जल में विसर्जन), और **दान** (शनिवार को नारियल, नीला-काला वस्त्र, उड़द)। कौन सा उपाय किस स्थिति में असल में असर करता है, यह [काल सर्प दोष के उपाय](/blog/kaal-sarp-dosh-remedies-hindi) में बिना अतिशयोक्ति के लिखा है।',
+      'लेकिन यहीं सबसे बड़ी गलती होती है। ये तीनों-चारों लक्षण उतनी ही आसानी से [शनि की साढ़े साती](/calculators/free-sade-sati-calculator), [राहु महादशा](/blog/rahu-mahadasha-effects-guide), या साधारण थकान और नींद की कमी से भी आ सकते हैं। लक्षण देखकर खुद पर कालसर्प का लेबल लगा लेना गलत निदान है — इसीलिए ऊपर का कैलकुलेटर चलाना जरूरी है, अंदाजा नहीं। पूरा विश्लेषण काल सर्प दोष के लक्षण में है।',
+      'उपाय तीन स्तर पर काम करते हैं: **मंत्र** (महामृत्युंजय और "ॐ राहवे नमः"), **पूजा** (नाग पंचमी पर नाग-नागिन जोड़े का बहते जल में विसर्जन), और **दान** (शनिवार को नारियल, नीला-काला वस्त्र, उड़द)। कौन सा उपाय किस स्थिति में असल में असर करता है, यह काल सर्प दोष के उपाय में बिना अतिशयोक्ति के लिखा है।',
     ],
   },
   {
@@ -322,7 +324,7 @@ const PILLAR: PillarSection[] = [
     h2: 'काल सर्प दोष के प्रकार — 12 प्रकार और उनका असर',
     paras: [
       'कालसर्प दोष के **बारह प्रकार होते हैं, और प्रकार तय करता है राहु किस भाव में बैठा है** — केतु की स्थिति से नहीं, राशि से नहीं, सिर्फ राहु के भाव से। यही वजह है कि सही जन्म समय जरूरी है: भाव जन्म समय से बनते हैं, और पंद्रह मिनट का फर्क लग्न बदलकर पूरा प्रकार बदल सकता है।',
-      'नीचे दी गई तालिका में बारहों प्रकार, उनके संस्कृत नाम और प्रभाव-क्षेत्र हैं, और हर नाम अपने विस्तृत लेख से जुड़ा है। एक साथ पूरी सूची पढ़नी हो तो [काल सर्प दोष के 12 प्रकार](/blog/types-of-kaal-sarp-dosh-hindi) देखिए।',
+      'नीचे दी गई तालिका में बारहों प्रकार, उनके संस्कृत नाम और प्रभाव-क्षेत्र हैं, और हर नाम अपने विस्तृत लेख से जुड़ा है। एक साथ पूरी सूची पढ़नी हो तो काल सर्प दोष के 12 प्रकार देखिए।',
       'ध्यान रखने की बात: प्रकार का नाम उसकी गंभीरता नहीं बताता। "महापद्म" सुनने में भारी लगता है पर षष्ठ भाव में राहु अक्सर शत्रु और प्रतिस्पर्धा पर विजय देता है, और "अनंत" सुनने में शुभ लगता है पर लग्न में राहु आत्म-छवि पर लंबा संघर्ष ला सकता है। नाम से नहीं, भाव से पढ़िए।',
     ],
   },
@@ -330,9 +332,9 @@ const PILLAR: PillarSection[] = [
     id: 'anant-se-sheshnag',
     h2: 'Anant Kaal Sarp Dosh से Sheshnag तक — हर प्रकार अलग से',
     paras: [
-      '[अनंत काल सर्प (लग्न में राहु)](/blog/anant-kaal-sarp-yog-hindi) — आत्म-पहचान, आत्मविश्वास और शुरुआती जीवन का संघर्ष। [कुलिक (द्वितीय भाव)](/blog/kulik-kaal-sarp-yog-hindi) — धन-संचय, कुटुंब और वाणी। [वासुकि (तृतीय भाव)](/blog/vasuki-kaal-sarp-yog-hindi) — साहस, भाई-बहन और प्रयासों में रुकावट। [शंखपाल (चतुर्थ भाव)](/blog/shankhpal-kaal-sarp-yog-hindi) — घर, माता, संपत्ति और मानसिक शांति।',
-      '[पद्म (पंचम भाव)](/blog/padma-kaal-sarp-yog-hindi) — संतान, शिक्षा और बुद्धि। [महापद्म (षष्ठ भाव)](/blog/mahapadma-kaal-sarp-yog-hindi) — शत्रु, रोग और ऋण, जो प्रयास से अक्सर सुधरता है। [तक्षक (सप्तम भाव)](/blog/takshak-kaal-sarp-yog-hindi) — विवाह और साझेदारी। [कर्कोटक (अष्टम भाव)](/blog/karkotak-kaal-sarp-yog-hindi) — आकस्मिक घटनाएँ और गहरा रूपांतरण।',
-      '[शंखचूड़ (नवम भाव)](/blog/shankhachood-kaal-sarp-yog-hindi) — भाग्य, पिता और धर्म। [घातक (दशम भाव)](/blog/ghatak-kaal-sarp-yog-hindi) — करियर, पद और अधिकार। [विषधर (एकादश भाव)](/blog/vishdhar-kaal-sarp-yog-hindi) — आय, लाभ और सामाजिक नेटवर्क। [शेषनाग (द्वादश भाव)](/blog/sheshnag-kaal-sarp-yog-hindi) — व्यय, विदेश, नींद और मोक्ष। ऊपर कैलकुलेटर चलाने पर आपका प्रकार अपने आप निकल आएगा, अनुमान लगाने की जरूरत नहीं।',
+      'अनंत काल सर्प (लग्न में राहु) — आत्म-पहचान, आत्मविश्वास और शुरुआती जीवन का संघर्ष। कुलिक (द्वितीय भाव) — धन-संचय, कुटुंब और वाणी। वासुकि (तृतीय भाव) — साहस, भाई-बहन और प्रयासों में रुकावट। शंखपाल (चतुर्थ भाव) — घर, माता, संपत्ति और मानसिक शांति।',
+      'पद्म (पंचम भाव) — संतान, शिक्षा और बुद्धि। महापद्म (षष्ठ भाव) — शत्रु, रोग और ऋण, जो प्रयास से अक्सर सुधरता है। तक्षक (सप्तम भाव) — विवाह और साझेदारी। कर्कोटक (अष्टम भाव) — आकस्मिक घटनाएँ और गहरा रूपांतरण।',
+      'शंखचूड़ (नवम भाव) — भाग्य, पिता और धर्म। घातक (दशम भाव) — करियर, पद और अधिकार। विषधर (एकादश भाव) — आय, लाभ और सामाजिक नेटवर्क। शेषनाग (द्वादश भाव) — व्यय, विदेश, नींद और मोक्ष। ऊपर कैलकुलेटर चलाने पर आपका प्रकार अपने आप निकल आएगा, अनुमान लगाने की जरूरत नहीं।',
     ],
   },
   {
@@ -350,7 +352,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       'अगर सिर्फ **एक** उपाय चुनना हो तो वह है **महामृत्युंजय मंत्र का नियमित जाप, सोमवार को शिव अभिषेक के साथ।** कारण शास्त्रीय है, विज्ञापन नहीं — राहु छाया ग्रह है और उसका शमन किसी रत्न या ग्रह-देवता से नहीं, बल्कि शिव-उपासना से माना जाता है, क्योंकि शिव ही कालातीत हैं और कालसर्प का पूरा नाम ही "काल" से जुड़ा है।',
       'व्यावहारिक विधि: सोमवार से शुरू कीजिए, प्रतिदिन 108 बार महामृत्युंजय, और साथ में "ॐ राहवे नमः" 108 बार। शिवलिंग पर जल या कच्चा दूध चढ़ाइए। इसे कम से कम **चालीस दिन** लगातार कीजिए — बीच में छोड़कर दोबारा शुरू करना असर तोड़ देता है। यही अनुशासन असली उपाय है, मंत्र की संख्या नहीं।',
-      'एक ईमानदार चेतावनी: **किसी भी एक उपाय से कालसर्प "मिट" नहीं जाता।** जो कोई एक पूजा से स्थायी मुक्ति का वादा करे, वह बेच रहा है। उपाय दबाव घटाते हैं, कुंडली नहीं बदलते। बाकी सिद्ध उपाय और उनकी सही विधि [काल सर्प दोष के उपाय](/blog/kaal-sarp-dosh-remedies-hindi) में हैं, और [नाग पंचमी 2026 का विशेष संयोग](/blog/nag-panchami-2026-kaal-sarp-dosh-remedy-hindi) अलग से समझाया गया है।',
+      'एक ईमानदार चेतावनी: **किसी भी एक उपाय से कालसर्प "मिट" नहीं जाता।** जो कोई एक पूजा से स्थायी मुक्ति का वादा करे, वह बेच रहा है। उपाय दबाव घटाते हैं, कुंडली नहीं बदलते। बाकी सिद्ध उपाय और उनकी सही विधि काल सर्प दोष के उपाय में हैं, और नाग पंचमी 2026 का विशेष संयोग अलग से समझाया गया है।',
     ],
   },
   {
@@ -359,7 +361,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       'शंखपाल कालसर्प तब बनता है जब **राहु चतुर्थ भाव में** हो और शेष ग्रह राहु-केतु अक्ष के उसी तरफ। चतुर्थ भाव माता, घर, संपत्ति, वाहन और मन की शांति का है — इसलिए इस प्रकार की शिकायतें अक्सर घर से जुड़ी होती हैं: बार-बार निवास बदलना, अपने मकान में देरी, माता के स्वास्थ्य की चिंता, या घर में रहते हुए भी मन का न लगना।',
       'यह प्रकार इतना खोजा जाता है क्योंकि भारत में मकान खरीदना सबसे बड़ा पारिवारिक निर्णय होता है और लोग खरीद से पहले कुंडली देखना चाहते हैं। अगर यही आपकी स्थिति है तो कालसर्प अकेला मापदंड मत बनाइए — [प्रॉपर्टी योग](/services/property-yog) चतुर्थ भाव, उसके स्वामी और चल रही दशा तीनों को एक साथ पढ़ता है, जो अकेले दोष-जाँच से कहीं ज्यादा उपयोगी है।',
-      'पूरा विश्लेषण — किन दशाओं में यह सक्रिय होता है, कब स्वतः शांत होता है, और कौन से उपाय चतुर्थ भाव पर विशेष रूप से लागू होते हैं — [शंखपाल काल सर्प योग](/blog/shankhpal-kaal-sarp-yog-hindi) में विस्तार से दिया गया है।',
+      'पूरा विश्लेषण — किन दशाओं में यह सक्रिय होता है, कब स्वतः शांत होता है, और कौन से उपाय चतुर्थ भाव पर विशेष रूप से लागू होते हैं — शंखपाल काल सर्प योग में विस्तार से दिया गया है।',
     ],
   },
   {
@@ -385,16 +387,16 @@ const PILLAR: PillarSection[] = [
     h2: 'कालसर्प योग के फायदे — जो कोई नहीं बताता',
     paras: [
       'यह वह पक्ष है जिस पर लगभग कोई नहीं लिखता, क्योंकि डर बेचना आसान है और संतुलन बेचना कठिन। सच यह है कि **कालसर्प योग वाले बहुत से लोग असाधारण रूप से सफल होते हैं** — शास्त्रीय दृष्टि से भी यह योग असामान्य एकाग्रता, गहरी महत्वाकांक्षा और साधारण रास्तों से हटकर सोचने की क्षमता देता है।',
-      'तीन ठोस फायदे जो व्यवहार में दिखते हैं: पहला, **देर से पर टिकाऊ सफलता** — शुरुआती संघर्ष लोगों को अनुशासन सिखा देता है, इसलिए जो मिलता है वह टिकता है। दूसरा, **असाधारण मानसिक दृढ़ता** — जिसने बार-बार आखिरी क्षण की असफलता देखी हो, वह हार से जल्दी नहीं टूटता। तीसरा, **विदेश और अपरंपरागत क्षेत्रों में लाभ**, खासकर [शेषनाग प्रकार](/blog/sheshnag-kaal-sarp-yog-hindi) में, क्योंकि राहु विदेश और नई तकनीक का कारक है — यही कड़ी [राहु-केतु और विदेश बसना](/blog/rahu-ketu-foreign-settlement-astrology-hindi) में खुलती है।',
-      'यह सांत्वना नहीं है। यह वही बात है जो [काल सर्प दोष: 10 मिथक और सच](/blog/kaal-sarp-dosh-myths-facts-hindi) में प्रमाण सहित लिखी गई है — कालसर्प एक कर्मिक पैटर्न है, शाप नहीं, और पैटर्न के साथ काम किया जा सकता है।',
+      'तीन ठोस फायदे जो व्यवहार में दिखते हैं: पहला, **देर से पर टिकाऊ सफलता** — शुरुआती संघर्ष लोगों को अनुशासन सिखा देता है, इसलिए जो मिलता है वह टिकता है। दूसरा, **असाधारण मानसिक दृढ़ता** — जिसने बार-बार आखिरी क्षण की असफलता देखी हो, वह हार से जल्दी नहीं टूटता। तीसरा, **विदेश और अपरंपरागत क्षेत्रों में लाभ**, खासकर शेषनाग प्रकार में, क्योंकि राहु विदेश और नई तकनीक का कारक है — यही कड़ी राहु-केतु और विदेश बसना में खुलती है।',
+      'यह सांत्वना नहीं है। यह वही बात है जो काल सर्प दोष: 10 मिथक और सच में प्रमाण सहित लिखी गई है — कालसर्प एक कर्मिक पैटर्न है, शाप नहीं, और पैटर्न के साथ काम किया जा सकता है।',
     ],
   },
   {
     id: 'nuksan',
     h2: 'काल सर्प दोष के नुकसान — असली और बढ़ा-चढ़ाकर बताए गए',
     paras: [
-      'असली नुकसान जो लगातार दिखते हैं: **परिणाम में देरी** — मेहनत ठीक होती है पर फल देर से आता है; **बार-बार की रुकावट** — काम अंतिम चरण में अटक जाना; **मानसिक अशांति** — बिना कारण की बेचैनी और निर्णय में असमंजस; और **लोगों पर अति-निर्भरता या धोखा**, विशेषकर [कुलिक](/blog/kulik-kaal-sarp-yog-hindi) और [विषधर](/blog/vishdhar-kaal-sarp-yog-hindi) प्रकारों में।',
-      'अब बढ़ा-चढ़ाकर बताई जाने वाली बातें, जिन्हें शास्त्र समर्थन नहीं देता: कालसर्प से "विवाह नहीं होता" — गलत; "संतान नहीं होती" — गलत; "अकाल मृत्यु होती है" — पूरी तरह गलत और यह डर बेचने की सबसे पुरानी तरकीब है। इनका खंडन [काल सर्प दोष: 10 मिथक और सच](/blog/kaal-sarp-dosh-myths-facts-hindi) में एक-एक करके किया गया है।',
+      'असली नुकसान जो लगातार दिखते हैं: **परिणाम में देरी** — मेहनत ठीक होती है पर फल देर से आता है; **बार-बार की रुकावट** — काम अंतिम चरण में अटक जाना; **मानसिक अशांति** — बिना कारण की बेचैनी और निर्णय में असमंजस; और **लोगों पर अति-निर्भरता या धोखा**, विशेषकर कुलिक और विषधर प्रकारों में।',
+      'अब बढ़ा-चढ़ाकर बताई जाने वाली बातें, जिन्हें शास्त्र समर्थन नहीं देता: कालसर्प से "विवाह नहीं होता" — गलत; "संतान नहीं होती" — गलत; "अकाल मृत्यु होती है" — पूरी तरह गलत और यह डर बेचने की सबसे पुरानी तरकीब है। इनका खंडन काल सर्प दोष: 10 मिथक और सच में एक-एक करके किया गया है।',
       'और एक बात जो कोई नहीं कहता: जिन नुकसानों का दोष कालसर्प पर मढ़ा जाता है, उनमें से आधे असल में [शनि की साढ़े साती](/calculators/free-sade-sati-calculator) या कमजोर ग्रह-बल के कारण होते हैं। किसे क्या कहना है, यह [कमजोर ग्रह खोजें](/calculators/free-weak-planet-finder) चलाकर देखिए — सही निदान के बिना उपाय बेकार जाते हैं।',
     ],
   },
@@ -420,9 +422,9 @@ const PILLAR: PillarSection[] = [
     id: 'pareshaniyan',
     h2: 'कालसर्प दोष से क्या परेशानियां होती हैं?',
     paras: [
-      'सबसे आम शिकायत **करियर की धीमी गति** है — योग्यता के बावजूद पदोन्नति में देरी, नौकरी में बार-बार बदलाव, या व्यापार में लगातार अड़चन। यह विशेष रूप से [घातक प्रकार](/blog/ghatak-kaal-sarp-yog-hindi) में उभरता है, और पूरा विश्लेषण [काल सर्प दोष: करियर और व्यापार](/blog/kaal-sarp-dosh-career-business-hindi) में है।',
-      'दूसरी बड़ी श्रेणी **रिश्ते** हैं — विवाह में देरी, वैवाहिक जीवन में तनाव, या साझेदारी में विश्वासघात, खासकर [तक्षक प्रकार](/blog/takshak-kaal-sarp-yog-hindi) में। तीसरी है **आर्थिक अस्थिरता** — पैसा आता है पर टिकता नहीं, अनपेक्षित खर्च बार-बार आते हैं। चौथी है **नींद और मानसिक स्थिति** — बुरे सपने, विशेषकर साँप के सपने, जिनका अर्थ [स्वप्न शास्त्र](/swapna) में अलग से देखा जा सकता है।',
-      'लेकिन सबसे जरूरी बात अंत में: **इनमें से कोई भी परेशानी अकेले कालसर्प का प्रमाण नहीं है।** ये सारे लक्षण साढ़े साती, कमजोर दशा, या [पितृ दोष](/calculators/free-pitra-dosh-calculator) से भी आते हैं। दोनों में फर्क कैसे करें, यह [काल सर्प दोष बनाम पितृ दोष](/blog/kaal-sarp-dosh-vs-pitra-dosh-hindi) में साफ-साफ बताया गया है। गलत निदान पर किया गया उपाय समय और पैसा दोनों बर्बाद करता है।',
+      'सबसे आम शिकायत **करियर की धीमी गति** है — योग्यता के बावजूद पदोन्नति में देरी, नौकरी में बार-बार बदलाव, या व्यापार में लगातार अड़चन। यह विशेष रूप से घातक प्रकार में उभरता है, और पूरा विश्लेषण काल सर्प दोष: करियर और व्यापार में है।',
+      'दूसरी बड़ी श्रेणी **रिश्ते** हैं — विवाह में देरी, वैवाहिक जीवन में तनाव, या साझेदारी में विश्वासघात, खासकर तक्षक प्रकार में। तीसरी है **आर्थिक अस्थिरता** — पैसा आता है पर टिकता नहीं, अनपेक्षित खर्च बार-बार आते हैं। चौथी है **नींद और मानसिक स्थिति** — बुरे सपने, विशेषकर साँप के सपने, जिनका अर्थ [स्वप्न शास्त्र](/swapna) में अलग से देखा जा सकता है।',
+      'लेकिन सबसे जरूरी बात अंत में: **इनमें से कोई भी परेशानी अकेले कालसर्प का प्रमाण नहीं है।** ये सारे लक्षण साढ़े साती, कमजोर दशा, या [पितृ दोष](/calculators/free-pitra-dosh-calculator) से भी आते हैं। दोनों में फर्क कैसे करें, यह काल सर्प दोष बनाम पितृ दोष में साफ-साफ बताया गया है। गलत निदान पर किया गया उपाय समय और पैसा दोनों बर्बाद करता है।',
     ],
   },
   {
@@ -430,7 +432,7 @@ const PILLAR: PillarSection[] = [
     h2: 'Kaal Sarp Dosh Chart Example — एक असली कुंडली से समझिए',
     paras: [
       'मान लीजिए एक कुंडली में **राहु मिथुन राशि में 12° पर, तृतीय भाव में** है। तब केतु स्वतः धनु राशि में 12° पर, नवम भाव में होगा। अब अक्ष बन गया — मिथुन 12° से धनु 12° तक की एक रेखा जो कुंडली को दो हिस्सों में काटती है।',
-      'अब सातों ग्रह देखिए। मान लीजिए सूर्य, बुध और शुक्र वृषभ में हैं; चंद्र और मंगल मेष में; गुरु मीन में; शनि कुंभ में। ये सातों राहु से केतु की ओर **घड़ी की उल्टी दिशा** में एक ही अर्ध-भाग में पड़ रहे हैं — इसलिए कालसर्प **बनता है**, और राहु तृतीय भाव में होने से यह **वासुकि प्रकार** हुआ, जिसका पूरा विवरण [वासुकी काल सर्प योग](/blog/vasuki-kaal-sarp-yog-hindi) में है।',
+      'अब सातों ग्रह देखिए। मान लीजिए सूर्य, बुध और शुक्र वृषभ में हैं; चंद्र और मंगल मेष में; गुरु मीन में; शनि कुंभ में। ये सातों राहु से केतु की ओर **घड़ी की उल्टी दिशा** में एक ही अर्ध-भाग में पड़ रहे हैं — इसलिए कालसर्प **बनता है**, और राहु तृतीय भाव में होने से यह **वासुकि प्रकार** हुआ, जिसका पूरा विवरण वासुकी काल सर्प योग में है।',
       'अब एक छोटा सा बदलाव: यदि शनि कुंभ के बजाय **तुला राशि में** होता, तो वह अक्ष के दूसरी तरफ चला जाता और **कालसर्प टूट जाता** — एक ग्रह की स्थिति से पूरा उत्तर पलट जाता है। यही कारण है कि डिग्री-स्तर की गणना जरूरी है और अंदाजा खतरनाक है। अपनी असली कुंडली इसी तरह भाव और डिग्री सहित देखने के लिए [कुंडली कैलकुलेटर](/calculators/free-janam-kundali-calculator) और [लग्न कैलकुलेटर](/calculators/free-lagna-calculator) चलाइए।',
     ],
   },
@@ -439,7 +441,7 @@ const PILLAR: PillarSection[] = [
     h2: 'क्या कालसर्प दोष हमेशा के लिए दूर हो सकता है?',
     paras: [
       'गणितीय उत्तर: **नहीं।** जन्म कुंडली स्थायी है, इसलिए योग भी स्थायी है। कोई पूजा, कोई रत्न, कोई मंत्र आपकी जन्म-कुंडली की ग्रह-स्थिति नहीं बदल सकता, और जो कोई ऐसा दावा करे उससे दूर रहिए।',
-      'व्यावहारिक उत्तर: **हाँ, इसका असर लगभग समाप्त हो सकता है — और अक्सर होता है।** दो रास्तों से। पहला, **भंग (cancellation)** — यदि कुंडली में शास्त्र-सम्मत भंग की स्थिति मौजूद है, तो दोष जन्म से ही निष्क्रिय है और आपको कुछ करना ही नहीं। पूरे नियम [काल सर्प दोष भंग](/blog/kaal-sarp-dosh-cancellation-hindi) में हैं, और यह लेख सबसे पहले पढ़ने लायक है — बहुत से लोग जिन्हें वर्षों से डराया गया, उनका दोष असल में भंग निकलता है।',
+      'व्यावहारिक उत्तर: **हाँ, इसका असर लगभग समाप्त हो सकता है — और अक्सर होता है।** दो रास्तों से। पहला, **भंग (cancellation)** — यदि कुंडली में शास्त्र-सम्मत भंग की स्थिति मौजूद है, तो दोष जन्म से ही निष्क्रिय है और आपको कुछ करना ही नहीं। पूरे नियम काल सर्प दोष भंग में हैं, और यह लेख सबसे पहले पढ़ने लायक है — बहुत से लोग जिन्हें वर्षों से डराया गया, उनका दोष असल में भंग निकलता है।',
       'दूसरा रास्ता **दशा-परिवर्तन** है। राहु-केतु की दशा बीत जाने पर वही कुंडली स्पष्ट रूप से हल्की महसूस होती है। इसलिए सही रणनीति "दोष मिटाना" नहीं, बल्कि यह जानना है कि दबाव कब तक है और उस अवधि में क्या न करें। यह [दशा कैलकुलेटर](/calculators/free-dasha-calculator) से पता चलता है, और गहरा व्यक्तिगत विश्लेषण चाहिए तो [कार्मिक बैकग्राउंड रीडिंग](/karmic-background-reading) उसी काम के लिए है।',
     ],
   },
@@ -448,7 +450,7 @@ const PILLAR: PillarSection[] = [
     h2: 'कालसर्प दोष वाले व्यक्ति कैसे होते हैं?',
     paras: [
       'व्यवहार में जो व्यक्तित्व-पैटर्न बार-बार दिखता है: **तीव्र महत्वाकांक्षा के साथ भीतर एक बेचैनी।** ये लोग आमतौर पर मेहनती होते हैं, जल्दी हार नहीं मानते, और अक्सर पारंपरिक रास्तों के बजाय अपना रास्ता बनाते हैं। साथ ही इन्हें बार-बार यह अनुभव होता है कि सफलता हाथ के पास आकर फिसल गई — और यही अनुभव इन्हें असामान्य रूप से दृढ़ बना देता है।',
-      'दूसरा सामान्य लक्षण **एकांत-प्रियता और गहरी आंतरिक दुनिया** है। भीड़ में रहते हुए भी अकेलापन, और अध्यात्म, रहस्य या असामान्य विषयों की ओर स्वाभाविक झुकाव — यह [शेषनाग](/blog/sheshnag-kaal-sarp-yog-hindi) और [कर्कोटक](/blog/karkotak-kaal-sarp-yog-hindi) प्रकारों में सबसे स्पष्ट है।',
+      'दूसरा सामान्य लक्षण **एकांत-प्रियता और गहरी आंतरिक दुनिया** है। भीड़ में रहते हुए भी अकेलापन, और अध्यात्म, रहस्य या असामान्य विषयों की ओर स्वाभाविक झुकाव — यह शेषनाग और कर्कोटक प्रकारों में सबसे स्पष्ट है।',
       'पर एक सावधानी जरूरी है, और यह ईमानदारी से कही जा रही है: **यह व्यक्तित्व-विवरण इतना सामान्य है कि लगभग किसी पर भी फिट बैठ जाता है।** ज्योतिष में इसे बार्नम प्रभाव कहते हैं और अधिकांश साइटें इसी का फायदा उठाती हैं। इसीलिए व्यक्तित्व मिलाकर निष्कर्ष मत निकालिए — गणना से जाँचिए। ऊपर का कैलकुलेटर बीस सेकंड लेता है और सटीक उत्तर देता है।',
     ],
   },
@@ -458,7 +460,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       '**मुख्य मंत्र (महामृत्युंजय):** "ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्। उर्वारुकमिव बन्धनान् मृत्योर्मुक्षीय मामृतात्॥" — यह कालसर्प शांति का सबसे प्रामाणिक मंत्र है, क्योंकि यह शिव से जुड़ा है और काल पर शिव का ही अधिकार माना गया है।',
       '**राहु बीज मंत्र:** "ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः" और **केतु बीज मंत्र:** "ॐ स्रां स्रीं स्रौं सः केतवे नमः" — दोनों 108 बार। **सरल विकल्प**, यदि उच्चारण कठिन लगे: "ॐ नमः शिवाय" — यह भी पूर्णतः मान्य है और गलत उच्चारण के जोखिम से बचाता है।',
-      '**विधि:** सोमवार या शनिवार से आरंभ, प्रातः स्नान के बाद, पूर्व या उत्तर दिशा की ओर मुख, रुद्राक्ष माला से 108 बार, लगातार **चालीस दिन**। संख्या से ज्यादा निरंतरता मायने रखती है। किस उपाय की क्या शास्त्रीय पृष्ठभूमि है और कौन सा किस प्रकार के लिए विशेष है, यह [काल सर्प दोष के उपाय](/blog/kaal-sarp-dosh-remedies-hindi) में विस्तार से है। सही मुहूर्त के लिए [पंचांग](/panchang) देख लीजिए, जो प्रतिदिन अपडेट होता है।',
+      '**विधि:** सोमवार या शनिवार से आरंभ, प्रातः स्नान के बाद, पूर्व या उत्तर दिशा की ओर मुख, रुद्राक्ष माला से 108 बार, लगातार **चालीस दिन**। संख्या से ज्यादा निरंतरता मायने रखती है। किस उपाय की क्या शास्त्रीय पृष्ठभूमि है और कौन सा किस प्रकार के लिए विशेष है, यह काल सर्प दोष के उपाय में विस्तार से है। सही मुहूर्त के लिए [पंचांग](/panchang) देख लीजिए, जो प्रतिदिन अपडेट होता है।',
     ],
   },
   {
@@ -466,7 +468,7 @@ const PILLAR: PillarSection[] = [
     h2: "Kaal Sarp Dosh Remedies — English Summary",
     paras: [
       "First check whether the dosha is **cancelled** — many charts carry a classical cancellation, and then nothing needs to be done. If it is active, these two remedies, in the five-part standard. **What:** chant the Maha Mrityunjaya mantra 108 times (about 15 minutes). **When:** Monday morning. **Cost:** free. **How long:** 21 Mondays. **Why for you:** tradition ties the Rahu–Ketu axis to Lord Shiva, and this is the remedy the classical texts reach for first.",
-      "**What:** offer milk and water on a Shivling. **When:** Monday, and on Nag Panchami. **Cost:** ₹20–30. **How long:** 11 Mondays. **Why for you:** it is the simplest home form of Kaal Sarp shanti. A pilgrimage puja (Trimbakeshwar, Ujjain) is a valid option but not compulsory, and no ritual deletes a placement from your chart — what remedies reduce is its effect. More in [Kaal Sarp Dosh Remedies](/blog/kaal-sarp-dosh-remedies-hindi).",
+      "**What:** offer milk and water on a Shivling. **When:** Monday, and on Nag Panchami. **Cost:** ₹20–30. **How long:** 11 Mondays. **Why for you:** it is the simplest home form of Kaal Sarp shanti. A pilgrimage puja (Trimbakeshwar, Ujjain) is a valid option but not compulsory, and no ritual deletes a placement from your chart — what remedies reduce is its effect. More in Kaal Sarp Dosh Remedies.",
     ],
   },
   {
@@ -474,7 +476,7 @@ const PILLAR: PillarSection[] = [
     h2: "Kaal Sarp Dosh Effects on Marriage — Kitna Sach?",
     paras: [
       "Kaal Sarp dosh ko shaadi mein der ya tanaav se joda jaata hai, par shaadi ka asli faisla **saptam bhaav, uske swami, Shukra aur chal rahi dasha** se hota hai — Kaal Sarp akela vivah nahi rokta. Sabse zyada asar tab maana jaata hai jab Rahu ya Ketu khud 1st/7th aksh par ho (Anant ya Takshak prakar).",
-      "Isliye pehle do jaanch: yog bhang hai ya nahi, aur saptam bhaav kitna mazboot hai. Upay wahi saral rahte hain jo [remedies section](#remedies-english) mein hain. Poora vishleshan [Kaal Sarp Dosh aur Shaadi](/blog/kaal-sarp-dosh-marriage-hindi) mein hai.",
+      "Isliye pehle do jaanch: yog bhang hai ya nahi, aur saptam bhaav kitna mazboot hai. Upay wahi saral rahte hain jo [remedies section](#remedies-english) mein hain. Poora vishleshan Kaal Sarp Dosh aur Shaadi mein hai.",
     ],
   },
   {
@@ -489,8 +491,8 @@ const PILLAR: PillarSection[] = [
     id: "most-dangerous",
     h2: "Which Kaal Sarp Dosh Is Most Dangerous?",
     paras: [
-      "**No Kaal Sarp type is \"the most dangerous\" by itself** — the classical texts give no danger ranking of the twelve. Each type is named after the house Rahu occupies, and each touches a different area of life, so the one that feels heaviest depends on what matters most in that person's life. In practice the types that bring the most complaints are [Karkotak](/blog/karkotak-kaal-sarp-yog) (Rahu in the 8th — sudden ups and downs), [Takshak](/blog/takshak-kaal-sarp-yog) (7th — marriage and partnership) and [Ghatak](/blog/ghatak-kaal-sarp-yog) (10th — career pace). \"Ghatak\" is only a classical name; it does not signal death.",
-      "Real severity comes from three things, not the name: **Rahu's exact degree**, whether the chart has a classical **cancellation (bhang)**, and **which dasha is running now**. A cancelled Kaal Sarp of any type is practically inactive. The cancellation rules are in [Kaal Sarp Bhang](/blog/kaal-sarp-dosh-cancellation), and your current dasha is one click away in the [Dasha Calculator](/calculators/free-dasha-calculator).",
+      "**No Kaal Sarp type is \"the most dangerous\" by itself** — the classical texts give no danger ranking of the twelve. Each type is named after the house Rahu occupies, and each touches a different area of life, so the one that feels heaviest depends on what matters most in that person's life. In practice the types that bring the most complaints are Karkotak (Rahu in the 8th — sudden ups and downs), Takshak (7th — marriage and partnership) and Ghatak (10th — career pace). \"Ghatak\" is only a classical name; it does not signal death.",
+      "Real severity comes from three things, not the name: **Rahu's exact degree**, whether the chart has a classical **cancellation (bhang)**, and **which dasha is running now**. A cancelled Kaal Sarp of any type is practically inactive. The cancellation rules are in Kaal Sarp Bhang, and your current dasha is one click away in the [Dasha Calculator](/calculators/free-dasha-calculator).",
     ],
   },
   {
@@ -498,7 +500,7 @@ const PILLAR: PillarSection[] = [
     h2: "Types of Kaal Sarp Dosh — All 12, by Rahu's House",
     paras: [
       "There are **twelve types, and the type is decided only by the house Rahu sits in** — not by Ketu, not by the zodiac sign. Rahu in the 1st is **Anant**, 2nd **Kulik**, 3rd **Vasuki**, 4th **Shankhpal**, 5th **Padma**, 6th **Mahapadma**, 7th **Takshak**, 8th **Karkotak**, 9th **Shankhachur**, 10th **Ghatak**, 11th **Vishdhar** and 12th **Sheshnag**. The Hindi table in the section above links each type to its own guide.",
-      "Because houses come from the birth time, a 15-minute error can change the Lagna and with it the whole type — which is why the calculator asks for an exact time. The name also does not tell you how hard it is: Mahapadma sounds heavy, yet Rahu in the 6th often helps win over competition. The complete English guide is [12 Types of Kaal Sarp Dosh](/blog/types-of-kaal-sarp-dosh).",
+      "Because houses come from the birth time, a 15-minute error can change the Lagna and with it the whole type — which is why the calculator asks for an exact time. The name also does not tell you how hard it is: Mahapadma sounds heavy, yet Rahu in the 6th often helps win over competition. The complete English guide is 12 Types of Kaal Sarp Dosh.",
     ],
   },
   {
@@ -506,7 +508,7 @@ const PILLAR: PillarSection[] = [
     h2: "How to Remove Kaal Sarp Dosh Permanently — Can It Be Fully Removed?",
     paras: [
       "Honest answer first: **no ritual can delete Kaal Sarp from your birth chart**, because the birth chart never changes. Anyone who promises permanent removal through one puja is selling. What can happen — and often does — is that its **effect becomes negligible**, in two ways: the chart already carries a classical **cancellation (bhang)**, in which case nothing needs to be done at all; or the **Rahu–Ketu dasha ends**, after which the same chart clearly feels lighter.",
-      "If it is active, the method that works is consistency, not cost: the Maha Mrityunjaya mantra 108 times with Monday Shiv abhishek for **40 days without a break**, and Nag Panchami puja. The order matters — first confirm the dosha with the calculator above, then check for bhang in [Kaal Sarp Bhang](/blog/kaal-sarp-dosh-cancellation), and only then start remedies from [Remedies that actually work](/blog/kaal-sarp-dosh-effects-remedies).",
+      "If it is active, the method that works is consistency, not cost: the Maha Mrityunjaya mantra 108 times with Monday Shiv abhishek for **40 days without a break**, and Nag Panchami puja. The order matters — first confirm the dosha with the calculator above, then check for bhang in Kaal Sarp Bhang, and only then start remedies from Remedies that actually work.",
     ],
   },
   {
@@ -514,7 +516,7 @@ const PILLAR: PillarSection[] = [
     h2: "Kaal Sarp Dosh Benefits — The Side Nobody Mentions",
     paras: [
       "Fear sells, so the upside rarely gets written. Yet **many people with Kaal Sarp yog are unusually successful**, and the pattern explains why: early struggle builds discipline, repeated last-minute setbacks build resilience, and Rahu — the planet of the unconventional, foreign lands and new technology — pushes people off ordinary paths into fields where they stand out.",
-      "Three benefits show up again and again: **late but lasting success**, because what is earned through struggle tends to stay; **strong mental resilience**; and **gains abroad or in unconventional work**, most clearly in the [Sheshnag type](/blog/sheshnag-kaal-sarp-yog). This is not consolation — it is the evidence-based case made in [Kaal Sarp Dosh: 10 Myths vs Facts](/blog/kaal-sarp-dosh-myths-facts).",
+      "Three benefits show up again and again: **late but lasting success**, because what is earned through struggle tends to stay; **strong mental resilience**; and **gains abroad or in unconventional work**, most clearly in the Sheshnag type. This is not consolation — it is the evidence-based case made in Kaal Sarp Dosh: 10 Myths vs Facts.",
     ],
   },
   {
@@ -530,7 +532,7 @@ const PILLAR: PillarSection[] = [
     h2: "Kaal Sarp Puja Benefits — What the Puja Can and Cannot Do",
     paras: [
       "**The honest benefit of a Kaal Sarp puja is steadiness, not erasure.** A puja does not move Rahu, Ketu or any other graha in your birth chart, and no classical text promises that it removes the yog. What people commonly describe after a sincere puja is less fear about the dosha, a calmer mind, and the resolve to keep the simpler remedies going — which matters most during a Rahu or Ketu dasha, when Kaal Sarp pressure is felt most. And if the calculator above says No, or the chart has a cancellation (bhang), the puja has nothing to fix.",
-      "The classical texts put the weight on conduct rather than on the size of a ritual. Phaladipika (adhyaya 26, shlok 50) says **अहिंसकस्य दान्तस्य धर्मार्जितधनस्य च । सर्वदा नियमस्थस्य सदा सानुग्रहा ग्रहाः** — the grahas are always favourable to one who is non-violent, self-controlled, earns honestly and keeps a steady discipline. The verse is about all grahas, not Kaal Sarp by name, but the lesson fits: a puja helps most as the start of a habit, not as a one-day transaction. Tradition does the shanti puja once in a life ([how often](#puja-kitni-baar)); your running dasha is in the [Dasha Calculator](/calculators/free-dasha-calculator), and the basics are in [Kaal Sarp Dosha explained](/learn/kaal-sarp-dosha).",
+      "The classical texts put the weight on conduct rather than on the size of a ritual. Phaladipika (adhyaya 26, shlok 50) says **अहिंसकस्य दान्तस्य धर्मार्जितधनस्य च । सर्वदा नियमस्थस्य सदा सानुग्रहा ग्रहाः** — the grahas are always favourable to one who is non-violent, self-controlled, earns honestly and keeps a steady discipline. The verse is about all grahas, not Kaal Sarp by name, but the lesson fits: a puja helps most as the start of a habit, not as a one-day transaction. Tradition does the shanti puja once in a life ([how often](#puja-kitni-baar)); your running dasha is in the [Dasha Calculator](/calculators/free-dasha-calculator), and the basics are in Kaal Sarp Dosha explained.",
     ],
   },
   {
@@ -546,7 +548,7 @@ const PILLAR: PillarSection[] = [
     h2: "Can I Marry a Guy With Kaal Sarp Dosh?",
     paras: [
       "**Yes.** Kaal Sarp is not a matching dosha the way Mangal Dosh is, and the classical rules do not forbid marriage with someone who has it. Marriage is judged from the **7th house, its lord, Venus (and Jupiter in a woman's chart) and the running dasha** — Kaal Sarp alone does not decide it. Its weight on marriage is considered higher mainly when Rahu or Ketu sits on the 1st–7th axis (the Anant or Takshak types).",
-      "What to actually check: run a full [Kundali Milan](/kundali-milan) for the Ashtakoot score, Nadi and Mangal Dosh on both sides; see whether his Kaal Sarp is cancelled; and look at the strength of the 7th house in both charts. If those are sound, Kaal Sarp is not a reason to say no. The fuller discussion is in [Kaal Sarp Dosh and Marriage](/blog/kaal-sarp-dosh-marriage).",
+      "What to actually check: run a full [Kundali Milan](/kundali-milan) for the Ashtakoot score, Nadi and Mangal Dosh on both sides; see whether his Kaal Sarp is cancelled; and look at the strength of the 7th house in both charts. If those are sound, Kaal Sarp is not a reason to say no. The fuller discussion is in Kaal Sarp Dosh and Marriage.",
     ],
   },
   {
@@ -554,7 +556,7 @@ const PILLAR: PillarSection[] = [
     h2: "Kaal Sarp Dosh Calculator by Date of Birth — How to Check It in Your Kundli",
     paras: [
       "**To check Kaal Sarp Dosh in your kundli, enter three things in the free calculator above: date of birth, exact time of birth and place of birth.** The date fixes where the grahas stood; the time and place fix your Lagna and the 12 bhaavs (houses = areas of life). The calculator then compares each of the seven planets, Sun to Saturn, with the exact degree of Rahu and Ketu, so the verdict is a clear Yes or No, not a guess. If it is Yes, it also names your type from Rahu's house, Anant to Sheshnag.",
-      "No birth time? Tick \"Unknown time\" — the Yes/No check still runs for that date (noon is used), but the type, which depends on houses, may be off; among the planets only the Moon moves fast enough in one day to change a borderline result. To see the whole chart with houses, make a [free Janam Kundli](/calculators/free-janam-kundali-calculator), and for what the yog means and does not mean read [Kaal Sarp Dosh — what it is, what it isn't](/blog/kaal-sarp-dosh).",
+      "No birth time? Tick \"Unknown time\" — the Yes/No check still runs for that date (noon is used), but the type, which depends on houses, may be off; among the planets only the Moon moves fast enough in one day to change a borderline result. To see the whole chart with houses, make a [free Janam Kundli](/calculators/free-janam-kundali-calculator), and for what the yog means and does not mean read Kaal Sarp Dosh — what it is, what it isn't.",
     ],
   },
   {
@@ -570,7 +572,7 @@ const PILLAR: PillarSection[] = [
     h2: "अनंत कालसर्प दोष — लग्न में राहु, सप्तम में केतु",
     paras: [
       "**अनंत कालसर्प दोष तब बनता है जब राहु लग्न में (पहला भाव = शरीर, स्वभाव और आत्मविश्वास) हो, केतु सप्तम भाव में (शादी और साझेदारी), और सातों ग्रह इन दोनों के बीच एक ही तरफ हों।** इसका असर ज़्यादातर आत्म-छवि पर दिखता है — शुरुआती जीवन में अपनी पहचान बनाने की जद्दोजहद, फ़ैसलों में उलझन, और रिश्तों में ग़लतफ़हमी। पर यही लग्न का राहु व्यक्ति को अलग सोचने वाला, जोखिम उठाने वाला और अपने दम पर आगे बढ़ने वाला भी बनाता है, और कुंडली में भंग हो तो ऊपर लिखे असर लगभग नहीं दिखते।",
-      "असर कितना होगा, यह नाम से नहीं, तीन बातों से तय होता है — राहु की डिग्री, कुंडली में भंग है या नहीं, और अभी कौन सी दशा चल रही है। ऊपर दिए कैलकुलेटर में \"Rahu: House 1\" आए तो आपका प्रकार अनंत है। पूरा विश्लेषण [अनंत काल सर्प योग](/blog/anant-kaal-sarp-yog-hindi) में है, और भंग के नियम [काल सर्प दोष भंग](/blog/kaal-sarp-dosh-cancellation-hindi) में।",
+      "असर कितना होगा, यह नाम से नहीं, तीन बातों से तय होता है — राहु की डिग्री, कुंडली में भंग है या नहीं, और अभी कौन सी दशा चल रही है। ऊपर दिए कैलकुलेटर में \"Rahu: House 1\" आए तो आपका प्रकार अनंत है। पूरा विश्लेषण अनंत काल सर्प योग में है, और भंग के नियम काल सर्प दोष भंग में।",
     ],
   },
   {
@@ -578,7 +580,7 @@ const PILLAR: PillarSection[] = [
     h2: "Kaal Sarp Dosh Symptoms — An Honest English Guide",
     paras: [
       "**Kaal Sarp Dosh has no fixed physical symptom, and no symptom proves it — only the birth chart does.** The patterns people most often report are work that stalls at the last step, results arriving later than the effort deserves, recurring dreams of snakes, and a restless mind without a clear cause. Each of these is mild on its own, and all of them commonly have other reasons. So treat them as a reason to check, not as a diagnosis: the calculator above gives a Yes or No in seconds.",
-      "The same signs often come from [Sade Sati](/calculators/free-sade-sati-calculator), a [Rahu Mahadasha](/blog/rahu-mahadasha-effects-guide) or a weak planet, which the [Weak Planet Finder](/calculators/free-weak-planet-finder) shows. When Kaal Sarp is present, the pressure tends to rise in a Rahu or Ketu dasha and ease after it — your timeline is in the [Dasha Calculator](/calculators/free-dasha-calculator). The full guide is [Kaal Sarp Dosh Signs and Symptoms](/blog/kaal-sarp-dosh-signs-symptoms).",
+      "The same signs often come from [Sade Sati](/calculators/free-sade-sati-calculator), a [Rahu Mahadasha](/blog/rahu-mahadasha-effects-guide) or a weak planet, which the [Weak Planet Finder](/calculators/free-weak-planet-finder) shows. When Kaal Sarp is present, the pressure tends to rise in a Rahu or Ketu dasha and ease after it — your timeline is in the [Dasha Calculator](/calculators/free-dasha-calculator). The full guide is Kaal Sarp Dosh Signs and Symptoms.",
     ],
   },
 ];
@@ -876,15 +878,12 @@ export default function FreeKaalSarpDoshCalculatorPage() {
                     Aapka Rahu <strong style={{ color: GOLD }}>House {rahuHouse}</strong> mein hai, isliye yeh <strong>{sarpType.name}</strong> prakaar ka Kaal Sarp hai. Iska mukhya prabhav-kshetra: <strong style={{ color: GOLD }}>{sarpType.theme}</strong>. Yaad rakhein — yeh shraap nahi, ek karmic pattern hai jo upayon aur discipline se shaant hota hai.
                   </p>
                   <div className="mt-4 flex flex-wrap gap-3">
-                    <Link href={`/blog/${sarpType.slug}`} className="text-sm font-semibold underline underline-offset-2" style={{ color: GOLD }}>
+                    {isPublicBlog(sarpType.slug) && <Link href={`/blog/${sarpType.slug}`} className="text-sm font-semibold underline underline-offset-2" style={{ color: GOLD }}>
                       {sarpType.name} Kaal Sarp — full guide →
-                    </Link>
-                    <Link href={`/blog/${sarpType.slugHi}`} className="text-sm font-semibold underline underline-offset-2" style={{ color: GOLD }}>
+                    </Link>}
+                    {isPublicBlog(sarpType.slugHi) && <Link href={`/blog/${sarpType.slugHi}`} className="text-sm font-semibold underline underline-offset-2" style={{ color: GOLD }}>
                       हिंदी में पढ़ें →
-                    </Link>
-                    <Link href="/blog/kaal-sarp-dosh-cancellation" className="text-sm font-semibold underline underline-offset-2" style={{ color: GOLD }}>
-                      Check if it is cancelled (Bhang) →
-                    </Link>
+                    </Link>}
                   </div>
                 </div>
               )}
@@ -900,9 +899,9 @@ export default function FreeKaalSarpDoshCalculatorPage() {
                   </div>
                   <p className="text-xs text-slate-400 mt-4">
                     Har upay ki poori vidhi aur shastriya aadhaar:{' '}
-                    <Link href="/blog/kaal-sarp-dosh-effects-remedies" className="underline underline-offset-2" style={{ color: GOLD }}>Kaal Sarp remedies guide</Link>
+                    Kaal Sarp remedies guide
                     {' · '}
-                    <Link href="/blog/kaal-sarp-dosh-remedies-hindi" className="underline underline-offset-2" style={{ color: GOLD }}>हिंदी उपाय गाइड</Link>
+                    हिंदी उपाय गाइड
                   </p>
                 </div>
               )}
@@ -998,9 +997,11 @@ export default function FreeKaalSarpDoshCalculatorPage() {
                           <tr key={h} style={{ borderTop: '1px solid rgba(255,255,255,0.08)' }}>
                             <td className="p-3">House {h}</td>
                             <td className="p-3 font-semibold">
-                              <Link href={`/blog/${t.slugHi}`} className="underline underline-offset-2" style={{ color: GOLD }}>
+                              {isPublicBlog(t.slugHi) ? <Link href={`/blog/${t.slugHi}`} className="underline underline-offset-2" style={{ color: GOLD }}>
                                 {t.name} ({t.hi})
-                              </Link>
+                              </Link> : <>
+                                {t.name} ({t.hi})
+                              </>}
                             </td>
                             <td className="p-3">{t.theme}</td>
                           </tr>
@@ -1058,7 +1059,7 @@ export default function FreeKaalSarpDoshCalculatorPage() {
             <h2 className="text-2xl font-serif font-bold mb-4" style={{ color: GOLD }}>Kaal Sarp Par Poora Guide Padhein</h2>
             <p className="text-slate-300 leading-relaxed mb-5">
               Yeh calculator verdict deta hai. Uske peeche ka poora shastra in guides mein hai — sabse pehle{' '}
-              <Link href="/blog/kaal-sarp-dosh-cancellation-hindi" className="underline underline-offset-2 font-semibold" style={{ color: GOLD }}>bhang wala lekh</Link>{' '}
+              bhang wala lekh{' '}
               padhiye, kyunki bahut logon ka dosh asal mein cancel nikalta hai.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -1075,7 +1076,7 @@ export default function FreeKaalSarpDoshCalculatorPage() {
                 { slug: 'kaal-sarp-dosh-vs-pitra-dosh', label: 'Kaal Sarp vs Pitra Dosh — which is it?' },
                 { slug: 'how-to-check-kaal-sarp-dosh', label: 'How to check it yourself, step by step' },
                 { slug: 'nag-panchami-2026-kaal-sarp-dosh-remedy', label: 'Nag Panchami 2026 remedy' },
-              ].map((b) => (
+              ].filter((b) => isPublicBlog(b.slug)).map((b) => (
                 <Link key={b.slug} href={`/blog/${b.slug}`}
                   className="p-3 rounded-xl text-sm transition-all hover:opacity-90"
                   style={{ background: 'rgba(212,175,55,0.06)', border: '1px solid rgba(212,175,55,0.2)', color: '#cbd5e1' }}>
@@ -1120,7 +1121,7 @@ export default function FreeKaalSarpDoshCalculatorPage() {
           <footer className="mt-16 pt-8 text-sm text-slate-400" style={{ borderTop: '1px solid rgba(212,175,55,0.2)' }}>
             <p className="mb-2">
               <em>
-                Reviewed by{' '}
+                Published by{' '}
                 <Link href="/founder" className="underline underline-offset-2" style={{ color: GOLD }}>Rohiit Gupta</Link>,
                 Chief Vedic Architect, Trikaal Vaani · Dwarka, New Delhi · UDYAM-DL-10-0119070
               </em>

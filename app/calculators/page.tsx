@@ -1,7 +1,9 @@
 // ============================================================
 // File: app/calculators/page.tsx
 // Purpose: Calculators Hub — SEO/GEO/AEO landing page
-// Version: v4.7 — Upay Calculator ka card juda (10 Oct 2026)
+// Version: v4.8 (12 Dec 2026) — nine "Should I wear" cards hidden + not counted (pages 410 Gone since
+//   middleware v1.4; Rohiit approved 12 Dec 2026). Title count updates itself. Nothing else changed.
+// (previous) Version: v4.7 — Upay Calculator ka card juda (10 Oct 2026)
 // Version: v4.6 — Vivah card ke naam mein "Shadi Kab Hogi" + title ka count apne aap (4 Oct 2026)
 //   * Card ka naam: 'Free Vivah Yog Calculator' → 'Free Vivah Yog — Shadi Kab Hogi Calculator'.
 //     Rohiit /calculators par "Shadi Kab Hogi" dhoondh rahe the aur heading mein
@@ -143,7 +145,7 @@ type CalcEntry = {
 // ── Single source of truth. Add a calculator = add ONE entry here. ──
 // v3.7 RULE: only FREE tools belong here. Paid products (Hast Rekha ₹51,
 // Karmic ₹251, Kundali Milan) live in SiteNav / Services, never in this hub.
-const CALCULATORS: CalcEntry[] = [
+const ALL_CALCULATORS: CalcEntry[] = [
   {
     slug: 'free-janam-kundali-calculator',
     emoji: '🔮',
@@ -480,6 +482,10 @@ const CALCULATORS: CalcEntry[] = [
     live: true,
   },
 ];
+
+// v4.8 (12 Dec 2026) — the nine free-should-i-wear-* pages answer 410 Gone (middleware v1.4),
+// so the hub no longer shows or counts them. Everything below reads CALCULATORS as before.
+const CALCULATORS: CalcEntry[] = ALL_CALCULATORS.filter((c) => !c.slug.startsWith('free-should-i-wear-'));
 
 // ── Dynamic helpers (auto-update when CALCULATORS changes) ──
 const CALC_COUNT = CALCULATORS.length;

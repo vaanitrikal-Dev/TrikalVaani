@@ -2,7 +2,8 @@
 
 // ============================================================
 // File: app/calculators/free-kundali-strength-calculator/page.tsx
-// Version: 2.2 (19 Oct 2026) — competitor brand names removed from visible copy (Rohiit rule 18 Oct 2026). Content/logic otherwise unchanged.
+// Version: 2.3 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+// (previous) Version: 2.2 (19 Oct 2026) — competitor brand names removed from visible copy (Rohiit rule 18 Oct 2026). Content/logic otherwise unchanged.
 // (previous) Version: 2.1 (1 Oct 2026 — "📜 Granth ke Upay — BPHS 84" dabba (components/calculators/GranthUpayBox); upay heading "(Parashar)" -> "(Parampara)") (05 Sep 2026) — Free Kundali Strength Score Calculator
 // API: /api/calc/kundali (calcType: 'kundali-strength')  [route v1.6+]
 // Logic: overall score from Shadbala ratios + grade + lagna/dasha strength
@@ -337,7 +338,7 @@ const SECTIONS: KsSection[] = [
     paras: [
       'Ye wo hissa hai jo score ko **sthir tathya** se **aaj ki sthiti** mein badal deta hai.',
       'Janm ka bal jeevan bhar wahi rehta hai. Par anubhav badalta hai — aur uski wajah **dasha** hai. Abhi jis graha ki Mahadasha chal rahi hai, uske kshetra saamne hain, aur uska bal aapke aaj ke anubhav par sabse zyada asar dalta hai.',
-      'Isi liye do log jinka janm-bal lagbhag ek jaisa ho, wo bilkul alag daur jee rahe honge — ek balwan graha ki dasha mein, doosra kamzor graha ki. **Score ka ye hissa samay ke saath badalta hai, baaki nahi.** Apni chal rahi dasha [Dasha Calculator](/calculators/free-dasha-calculator) se dekhiye, aur sidhant [Mahadasha explained](/learn/mahadasha-explained) mein hai.',
+      'Isi liye do log jinka janm-bal lagbhag ek jaisa ho, wo bilkul alag daur jee rahe honge — ek balwan graha ki dasha mein, doosra kamzor graha ki. **Score ka ye hissa samay ke saath badalta hai, baaki nahi.** Apni chal rahi dasha [Dasha Calculator](/calculators/free-dasha-calculator) se dekhiye, aur sidhant Mahadasha explained mein hai.',
     ],
   },
   {
@@ -441,7 +442,7 @@ const SECTIONS: KsSection[] = [
       'Ye prashn zaroori hai kyunki dono ek saath dekhe bina nishkarsh adhoora rehta hai.',
       '**Score bal naapta hai; yog sanyog dikhata hai.** Raj Yoga, Dhan Yoga, Gaj Kesari — ye grahon ke aapsi sambandh se bante hain, aur inka hona ya na hona score mein seedha nahi aata.',
       'Rishta ye hai: **yog banane wale grahon ka bal hi tay karta hai ki yog phal dega ya nahi.** Raj Yoga ka hona ek baat hai; use banane wale do graha 0.7 ratio par baithe hon to wo kaagaz par hi rehta hai. Isi liye "meri kundali mein Raj Yoga hai par kuch hota nahi" wali shikayat aam hai — aur uska uttar bal mein hai.',
-      'Isliye kram ye rakhiye: **yog dhoondhiye, phir un grahon ka bal dekhiye.** Yog ke liye [Raj Yoga](/learn/raj-yoga), [Vipreet Raj Yoga](/learn/vipreet-raj-yoga) aur [Neech Bhang Raj Yoga](/learn/neech-bhang-raj-yoga).',
+      'Isliye kram ye rakhiye: **yog dhoondhiye, phir un grahon ka bal dekhiye.** Yog ke liye Raj Yoga, Vipreet Raj Yoga aur Neech Bhang Raj Yoga.',
     ],
   },
   {
@@ -548,7 +549,7 @@ const SECTIONS: KsSection[] = [
       'Log kul score dekh kar career ka nishkarsh nikaal lete hain. Sahi tarika alag hai.',
       '**Career** — dasham bhaav aur uska swami, saath mein shashtham (naukri aur pratiyogita) aur ekadash (laabh). Agar aapka dasham ooncha hai to kul score kam hote hue bhi career ka rasta khula hai.',
       '**Dhan** — dwitiya (sanchit dhan), ekadash (aay) aur navam (bhagya). Teeno ka Bhava Bala ek saath dekhiye; teeno mein se do bhi mazboot hon to sthiti achhi maani jaati hai.',
-      'Aur is sab ke upar **dasha** — kyunki bhaav mazboot hone par bhi phal us bhaav ke swami ki dasha mein khulta hai. Career ka poora vishleshan [Career Prediction Astrology](/learn/career-prediction-astrology) par hai aur samay [Dasha Calculator](/calculators/free-dasha-calculator) par.',
+      'Aur is sab ke upar **dasha** — kyunki bhaav mazboot hone par bhi phal us bhaav ke swami ki dasha mein khulta hai. Career ka poora vishleshan Career Prediction Astrology par hai aur samay [Dasha Calculator](/calculators/free-dasha-calculator) par.',
     ],
   },
   {
@@ -605,7 +606,7 @@ const SECTIONS: KsSection[] = [
     paras: [
       'Score kam hai aur wajah **kisi graha** mein hai — [Weak Planet Finder](/calculators/free-weak-planet-finder) us graha aur uske upay ke liye hai, aur [Graha Bal Calculator](/calculators/free-graha-bal-calculator) poore aankde ke liye.',
       'Wajah **lagna** mein hai — [Lagna Bal Calculator](/calculators/free-lagna-bal-calculator), aur agar lagna hi nahi pata to [Lagna Calculator](/calculators/free-lagna-calculator).',
-      'Wajah **dasha** mein hai — sabse achhi khabar, kyunki dasha badalti hai. [Dasha Calculator](/calculators/free-dasha-calculator) se dekhiye kab badlegi, aur [Mahadasha explained](/learn/mahadasha-explained) se samajhiye kya badlega. Sidhant ke liye [Shadbala](/learn/shadbala-planetary-strength-vedic-astrology) aur [Planets in Astrology](/learn/planets-in-astrology).',
+      'Wajah **dasha** mein hai — sabse achhi khabar, kyunki dasha badalti hai. [Dasha Calculator](/calculators/free-dasha-calculator) se dekhiye kab badlegi, aur Mahadasha explained se samajhiye kya badlega. Sidhant ke liye Shadbala aur Planets in Astrology.',
     ],
   },
 ];
@@ -625,15 +626,6 @@ const HUB_CALC: KsLink[] = [
 ];
 
 const HUB_LEARN: KsLink[] = [
-  { href: '/learn/shadbala-planetary-strength-vedic-astrology', label: 'Shadbala — poora sidhant', note: 'Score ka aadhaar' },
-  { href: '/learn/planets-in-astrology', label: 'Planets in Astrology', note: 'Har graha ka kaarakattva' },
-  { href: '/learn/mahadasha-explained', label: 'Mahadasha explained', note: 'Dasha wala hissa' },
-  { href: '/learn/planetary-dignity-exaltation-debilitation', label: 'Dignity — uchch aur neech', note: 'Bal ka ek hissa' },
-  { href: '/learn/raj-yoga', label: 'Raj Yoga', note: 'Yog aur bal ka rishta' },
-  { href: '/learn/vipreet-raj-yoga', label: 'Vipreet Raj Yoga', note: '6, 8, 12 ka yog' },
-  { href: '/learn/neech-bhang-raj-yoga', label: 'Neech Bhang Raj Yoga', note: 'Neech ka dosh kat jaana' },
-  { href: '/learn/career-prediction-astrology', label: 'Career Prediction', note: 'Dasham bhaav ka prashn' },
-  { href: '/blog/kundali-mein-shadbala-grah-bal-hindi', label: 'षड्बल और ग्रह बल — हिंदी', note: 'Hindi mein poora lekh' },
 ];
 
 function KsRich({ text, k }: { text: string; k: string }) {
@@ -1125,10 +1117,12 @@ export default function FreeKundaliStrengthCalculatorPage() {
                 <h3 className="mb-2 pb-1.5 text-sm font-bold border-b" style={{ color: '#e2e8f0', borderColor: 'rgba(212,175,55,0.25)' }}>Aur bhi free calculators</h3>
                 <KsHub items={HUB_CALC} />
               </div>
+              {HUB_LEARN.length > 0 && (
               <div>
                 <h3 className="mb-2 pb-1.5 text-sm font-bold border-b" style={{ color: '#e2e8f0', borderColor: 'rgba(212,175,55,0.25)' }}>Sidhant samjhiye</h3>
                 <KsHub items={HUB_LEARN} />
               </div>
+              )}
             </div>
           </section>
 

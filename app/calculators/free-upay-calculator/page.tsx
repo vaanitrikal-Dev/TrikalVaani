@@ -2,7 +2,8 @@
 
 // ============================================================
 // File: app/calculators/free-upay-calculator/page.tsx
-// Version: v2.1 — Upay Calculator — 11 Oct 2026
+// Version: v2.2 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+// (previous) Version: v2.1 — Upay Calculator — 11 Oct 2026
 //   v2.1 (11 Oct, UpayCalculator v1.3 + VM v5.1 ke saath):
 //         * Mangal jap 10,000 → 11,000 (Rohiit).
 //         * "10 upay" → "7-12 upay" har jagah (copy, FAQ, JSON-LD).
@@ -100,7 +101,7 @@ const SECTIONS: Section[] = [
     h2: 'सूर्य के उपाय — Surya kamzor ho to kya karein',
     paras: [
       'Surya aatma, pita, sarkar aur maan-samman ka karak hai. Kamzor Surya mein aatmavishwas ghatna, pita se doori ya sarkari kaam mein rukawat jaise anubhav log batate hain. BPHS ka mantra: **«ॐ सूर्याय नमः»**, Ravivaar ko, aak (arka) ki samidha se chhota havan ya ghee ka diya.',
-      'Sabse saral upay: roz subah ugte Surya ko ek lota jal aur 11 baar mantra. Daan: gud-gehun, ya gaushala mein chaara. Phaladeepika (12.20) santan ke prasang mein Surya ke liye Shiv aaradhana aur pitron ka smaran bhi batata hai. Surya ka ratna Manik hai, par pehle [Manik pehnein ya nahi](/calculators/free-should-i-wear-manik) zaroor jaanchein.',
+      'Sabse saral upay: roz subah ugte Surya ko ek lota jal aur 11 baar mantra. Daan: gud-gehun, ya gaushala mein chaara. Phaladeepika (12.20) santan ke prasang mein Surya ke liye Shiv aaradhana aur pitron ka smaran bhi batata hai. Surya ka ratna Manik hai, par pehle Manik pehnein ya nahi zaroor jaanchein.',
     ],
   },
   {
@@ -108,7 +109,7 @@ const SECTIONS: Section[] = [
     h2: 'चंद्र के उपाय — Chandra kamzor ho to mann aur maata',
     paras: [
       'Chandra mann, maata, neend aur bhavnaon ka karak hai. Kamzor Chandra mein bechaini, neend na aana ya jaldi ghabra jaana aam shikayat hai. BPHS ka mantra **«ॐ सोमाय नमः»** — Somvaar ko, palash ki samidha se havan ya diya.',
-      'Daan bahut sasta hai: chaawal, doodh ya safed vastra. Phaladeepika (12.20) Chandra ke liye Devi aaradhana batata hai. Ketu mahadasha mein Chandra antardasha ho to BPHS 59.35-36 alag Chandra-shanti kehta hai — calculator ye apne aap jodta hai. Chandra ka ratna Moti hai; [Moti pehnein ya nahi](/calculators/free-should-i-wear-moti) pehle dekhein.',
+      'Daan bahut sasta hai: chaawal, doodh ya safed vastra. Phaladeepika (12.20) Chandra ke liye Devi aaradhana batata hai. Ketu mahadasha mein Chandra antardasha ho to BPHS 59.35-36 alag Chandra-shanti kehta hai — calculator ye apne aap jodta hai. Chandra ka ratna Moti hai; Moti pehnein ya nahi pehle dekhein.',
     ],
   },
   {
@@ -116,7 +117,7 @@ const SECTIONS: Section[] = [
     h2: 'मंगल के उपाय — Mangal ke upay aur chaturth bhaav ka Mangal',
     paras: [
       'Mangal saahas, bhai, zameen aur khoon ka karak hai. BPHS mantra **«ॐ भौमाय नमः»**, Mangalvaar ko, khair (khadira) ki samidha. Daan: laal masoor daal ya gud. Phaladeepika (12.20) Mangal ke liye gram-devta aur Kartikeya ki pooja batata hai.',
-      'Bahut log poochte hain **"chaturth bhaav mein Mangal ke upay"** — chautha ghar sukh, maata aur ghar ka hai. Yahan bhi upay wahi BPHS wala hai; fark ye hai ki Mangal 6, 8 ya 12 ghar mein ho to BPHS ki shanti zyada zaroori maani jaati hai. Mangal ka ratna Moonga hai — [Moonga pehnein ya nahi](/calculators/free-should-i-wear-moonga) yahan jaanchein.',
+      'Bahut log poochte hain **"chaturth bhaav mein Mangal ke upay"** — chautha ghar sukh, maata aur ghar ka hai. Yahan bhi upay wahi BPHS wala hai; fark ye hai ki Mangal 6, 8 ya 12 ghar mein ho to BPHS ki shanti zyada zaroori maani jaati hai. Mangal ka ratna Moonga hai — Moonga pehnein ya nahi yahan jaanchein.',
     ],
   },
   {
@@ -124,7 +125,7 @@ const SECTIONS: Section[] = [
     h2: 'बुध के उपाय — Budh, buddhi aur vyapar',
     paras: [
       'Budh buddhi, vaani, hisaab-kitaab aur vyapar ka karak hai. BPHS mantra **«ॐ बुधाय नमः»**, Budhvaar ko, apamarg (chirchita) ki samidha. Daan: hara moong ya hari sabzi — sabse sasta upay.',
-      'Phaladeepika (12.20) Budh ke liye Vishnu aaradhana kehta hai, aur BPHS bhi Rahu ya Shani mahadasha mein Budh antardasha ho to Vishnu mantra **«इदं विष्णुर् वि चक्रमे»** batata hai (BPHS 55.39, 57.15). Padhai ya exam ki chinta ho to neeche "padhai ke upay" bhi padhein. Budh ka ratna Panna hai — [Panna pehnein ya nahi](/calculators/free-should-i-wear-panna).',
+      'Phaladeepika (12.20) Budh ke liye Vishnu aaradhana kehta hai, aur BPHS bhi Rahu ya Shani mahadasha mein Budh antardasha ho to Vishnu mantra **«इदं विष्णुर् वि चक्रमे»** batata hai (BPHS 55.39, 57.15). Padhai ya exam ki chinta ho to neeche "padhai ke upay" bhi padhein. Budh ka ratna Panna hai — Panna pehnein ya nahi.',
     ],
   },
   {
@@ -132,7 +133,7 @@ const SECTIONS: Section[] = [
     h2: 'गुरु (बृहस्पति) के उपाय — Guru, gyaan aur santan',
     paras: [
       'Guru gyaan, dharm, santan aur stree ki kundali mein pati ka karak hai. BPHS mantra **«ॐ बृहस्पतये नमः»**, Guruvaar ko, peepal ki samidha. Daan: peela vastra, chane ki daal ya haldi.',
-      'Phaladeepika (12.21) Guru ke liye ped lagaana batata hai — ye sabse sundar upay hai: ek paudha lagaayein aur use paani dein. Jataka Parijata (13.2) Guru ke liye Shiv aaradhana kehta hai. Vivah mein deri ho aur Guru kamzor ho, to ye upay khaas taur par dekhe jaate hain. Guru ka ratna Pukhraj — [Pukhraj pehnein ya nahi](/calculators/free-should-i-wear-pukhraj).',
+      'Phaladeepika (12.21) Guru ke liye ped lagaana batata hai — ye sabse sundar upay hai: ek paudha lagaayein aur use paani dein. Jataka Parijata (13.2) Guru ke liye Shiv aaradhana kehta hai. Vivah mein deri ho aur Guru kamzor ho, to ye upay khaas taur par dekhe jaate hain. Guru ka ratna Pukhraj — Pukhraj pehnein ya nahi.',
     ],
   },
   {
@@ -140,7 +141,7 @@ const SECTIONS: Section[] = [
     h2: 'शुक्र के उपाय — Shukra, vivah aur sukh',
     paras: [
       'Shukra vivah, prem, sukh-suvidha aur kala ka karak hai. BPHS mantra **«ॐ शुक्राय नमः»**, Shukravaar ko, gular (udumbara) ki samidha. Daan: safed mithai, chaawal ya safed vastra.',
-      'Phaladeepika (12.21) Shukra ke liye gau-seva aur phool ka paudha lagaana batata hai; Jataka Parijata (13.2) Gauri aaradhana. Rahu, Shani ya Ketu ki mahadasha mein Shukra antardasha ho to BPHS Durga mantra **«जातवेदसे सुनवाम सोमम्»** kehta hai (55.59, 57.35, 59.15). Shukra ka ratna Heera — [Heera pehnein ya nahi](/calculators/free-should-i-wear-heera).',
+      'Phaladeepika (12.21) Shukra ke liye gau-seva aur phool ka paudha lagaana batata hai; Jataka Parijata (13.2) Gauri aaradhana. Rahu, Shani ya Ketu ki mahadasha mein Shukra antardasha ho to BPHS Durga mantra **«जातवेदसे सुनवाम सोमम्»** kehta hai (55.59, 57.35, 59.15). Shukra ka ratna Heera — Heera pehnein ya nahi.',
     ],
   },
   {
@@ -148,7 +149,7 @@ const SECTIONS: Section[] = [
     h2: 'शनि के उपाय — Shani dev ko prasann karne ke upay',
     paras: [
       '"Shani dev ko khush karne ke upay" sabse zyada khoje jaate hain. BPHS ka mantra **«ॐ शनैश्चराय नमः»** hai — Shanivaar ko, shami ki samidha se havan ya sarson ke tel ka diya. Granth ne Shani ke liye sabse lambi ginti di hai: 23,000 jap.',
-      'Daan: kaale til, sarson ka tel ya kaala kambal. Phaladeepika (12.21) Shani ke liye **peepal ki seva** kehta hai — peepal ko jal dena. Ye sab sasta hai aur roz ho sakta hai. Shani ka ratna Neelam sabse tez maana jaata hai; bina jaanch pehnna theek nahi — [Neelam pehnein ya nahi](/calculators/free-should-i-wear-neelam) pehle dekhein.',
+      'Daan: kaale til, sarson ka tel ya kaala kambal. Phaladeepika (12.21) Shani ke liye **peepal ki seva** kehta hai — peepal ko jal dena. Ye sab sasta hai aur roz ho sakta hai. Shani ka ratna Neelam sabse tez maana jaata hai; bina jaanch pehnna theek nahi — Neelam pehnein ya nahi pehle dekhein.',
     ],
   },
   {
@@ -156,7 +157,7 @@ const SECTIONS: Section[] = [
     h2: 'राहु के उपाय — Rahu ke granth upay',
     paras: [
       'Rahu chaaya grah hai — bhram, achanak badlav, videsh aur nashe jaisi pravritti se joda jaata hai. BPHS mantra **«ॐ राहवे नमः»**, Shanivaar ko, doob (durva) ki samidha. Daan: loha (kil, chimta) ya kaale til.',
-      'Phaladeepika (12.22) santan ke prasang mein Rahu ke liye naag-devta ki pooja batata hai. Rahu ka Shadbala nahi hota, isliye calculator Rahu ke upay tab deta hai jab Rahu ki mahadasha/antardasha chal rahi ho, ya aap 9 grah mein se Rahu chunein. Rahu ka ratna Gomed — [Gomed pehnein ya nahi](/calculators/free-should-i-wear-gomed).',
+      'Phaladeepika (12.22) santan ke prasang mein Rahu ke liye naag-devta ki pooja batata hai. Rahu ka Shadbala nahi hota, isliye calculator Rahu ke upay tab deta hai jab Rahu ki mahadasha/antardasha chal rahi ho, ya aap 9 grah mein se Rahu chunein. Rahu ka ratna Gomed — Gomed pehnein ya nahi.',
     ],
   },
   {
@@ -164,7 +165,7 @@ const SECTIONS: Section[] = [
     h2: 'केतु के उपाय — Ketu kya hai aur iske upay',
     paras: [
       '**Ketu kya hai?** Rahu ki tarah Ketu bhi chaaya grah hai — Chandra ke path ka dakshini sira (south node). Iska koi pind nahi, isliye ise moksha, vairagya aur achanak ghatnaon se joda jaata hai. BPHS mantra **«ॐ केतवे नमः»**, kusha ki samidha.',
-      'Daan: kambal ya til-gud. Granth Ketu ke kai prasang mein pashu-daan kehta hai; hum uski jagah pashu-seva ya gaushala mein chaara ka vikalp dete hain. Phaladeepika (12.22) Ketu ke liye vidwan ka samman aur daan batata hai. Ketu ka ratna Lehsuniya — [Cat\'s Eye pehnein ya nahi](/calculators/free-should-i-wear-cats-eye).',
+      'Daan: kambal ya til-gud. Granth Ketu ke kai prasang mein pashu-daan kehta hai; hum uski jagah pashu-seva ya gaushala mein chaara ka vikalp dete hain. Phaladeepika (12.22) Ketu ke liye vidwan ka samman aur daan batata hai. Ketu ka ratna Lehsuniya — Cat\'s Eye pehnein ya nahi.',
     ],
   },
   {

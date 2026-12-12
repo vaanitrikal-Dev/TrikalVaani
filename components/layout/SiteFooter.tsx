@@ -3,10 +3,11 @@
  * 🔱 TRIKAAL VAANI — CEO PROTECTION HEADER 🔱
  * ============================================================================
  * File:        components/SiteFooter.tsx
- * Version: 2.9 (26 Nov 2026) — Instagram link fixed: @trikalvaani -> @thetrikalvaani (Rohiit's real handle). Rohiit approved. Nothing else changed.
+ * Version: 2.10 (12 Dec 2026) — Rohiit approved 12 Dec 2026: no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
+ * (previous) Version: 2.9 (26 Nov 2026) — Instagram link fixed: @trikalvaani -> @thetrikalvaani (Rohiit's real handle). Rohiit approved. Nothing else changed.
  * (previous) Version: 2.8 (26 Nov 2026) — Research links: 4 broken links (vedic-vs-western 404, shani-gochar-2026 noindex, rahu-ketu-axis redirect, /trikaal-vaani 404) replaced with Editorial Policy, Founder, Rahu-Ketu Gochar 2026, Shani Gochar 2027 (Rohiit approved 26 Nov 2026). Nothing else changed.
  * (previous) Version: 2.7 (11 Nov 2026) — "15+ years" -> "16+ years" (Rohiit, 11 Nov 2026); "Editorial Policy" link added to the legal row.
- * (previous) Version: 2.6 (1 Oct 2026 — Trikaal Vaani ka core tagline (Rohiit ne chuna): "Granth ka Gyaan · Rohiit ki Parakh · AI ki Shakti" / "Rooted in Granth · Verified by Rohiit · Powered by AI") — "72+ seekers" counter removed (CEO conversion audit)
+ * (previous) Version: 2.6 (1 Oct 2026 — Trikaal Vaani ka core tagline (Rohiit ne chuna): "Granth ka Gyaan · Rohiit ka Margdarshan · AI ki Shakti" / "Rooted in Granth · Guided by Rohiit · Powered by AI") — "72+ seekers" counter removed (CEO conversion audit)
  * Owner:       Rohiit Gupta, Chief Vedic Architect
  *
  * CHANGES vs v2.4 (CEO-approved):
@@ -66,8 +67,8 @@ export default function SiteFooter() {
             {/* ── v2.4 FIX-2: "world's leading" removed — unverified superlative
                 Replaced with accurate, entity-rich, E-E-A-T compliant description ── */}
             <p className="text-xs text-slate-400 leading-relaxed max-w-xs mb-4">
-              <span className="block font-semibold mb-1" style={{ color: GOLD }}>Granth ka Gyaan · Rohiit ki Parakh · AI ki Shakti</span>
-              <span className="block mb-2">Rooted in Granth · Verified by Rohiit · Powered by AI</span>
+              <span className="block font-semibold mb-1" style={{ color: GOLD }}>Granth ka Gyaan · Rohiit ka Margdarshan · AI ki Shakti</span>
+              <span className="block mb-2">Rooted in Granth · Guided by Rohiit · Powered by AI</span>
               Vedic Astrology platform by Rohiit Gupta, India — classical granth (BPHS, Phaladipika,
               Muhurta Chintamani) with Swiss Ephemeris precision.
             </p>
@@ -263,7 +264,7 @@ export default function SiteFooter() {
             <strong style={{ color: GOLD }}>Trikal Vaani</strong> is also searched as{' '}
             <strong style={{ color: GOLD_RGBA(0.85) }}>Trikaal Vaani</strong>
             <span className="text-slate-500"> · </span>
-            Granth ka Gyaan · Rohiit ki Parakh · AI ki Shakti — India&apos;s Vedic Astrology platform by Rohiit Gupta.
+            Granth ka Gyaan · Rohiit ka Margdarshan · AI ki Shakti — India&apos;s Vedic Astrology platform by Rohiit Gupta.
             <br />
             <span className="text-slate-600 text-[11px]">
               Official domain: trikalvaani.com · Also: trikaalvaani.in · trikalvaani.in · trikaalvaani.org

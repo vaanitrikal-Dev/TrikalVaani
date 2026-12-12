@@ -2,7 +2,8 @@
  * TRIKAAL VAANI — trikalvaani.com
  * Chief Vedic Architect: Rohiit Gupta
  * FILE TO PASTE → app/services/toxic-boss-radar/page.tsx
- * Version: 5.1 (11 Oct 2026) — PLAY STORE APP: Maa Shakti dakshina section app mein HIDE.
+ * Version: 5.2 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+ * (previous) Version: 5.1 (11 Oct 2026) — PLAY STORE APP: Maa Shakti dakshina section app mein HIDE.
  *   Rohiit ka faisla #4 (11 Oct 2026): Google Play app ke andar WhatsApp par dakshina
  *   (Arzi / Dhanyewaad amount chips + pay links) wala section NAHI dikhega — Google
  *   bahar ke payment ki taraf bhejna mana karta hai. Sirf us section ko
@@ -153,7 +154,7 @@ const V6_SECTIONS: TbSection[] = [
     paras: [
       'Kaam se juda har prashn **dasham bhaav** se shuru hota hai. Shastra mein ise **karm bhaav** kaha gaya hai — pesha, pad, samaj mein sthaan, aur **adhikari** bhi.',
       'Dekha kya jaata hai: **dasham ka swami kahan baitha hai** (kendra ya trikona mein ho to sthiti mazboot; chhathe, aathve ya barahve mein ho to sangharsh), **uska bal**, aur **dasham par kiski drishti hai** — Guru ki drishti raksha deti hai, Shani aur Mangal ki dabav.',
-      'Ek zaroori antar: **dasham "naukri milegi ya nahi" nahi batata** — wo batata hai ki kaam ke kshetra mein aapki sthiti kaisi rahegi. Naukri milne ka prashn chhathe bhaav (sewa) aur dasha se juda hai. Career ka poora vishleshan [Career Prediction Astrology](/learn/career-prediction-astrology) par hai.',
+      'Ek zaroori antar: **dasham "naukri milegi ya nahi" nahi batata** — wo batata hai ki kaam ke kshetra mein aapki sthiti kaisi rahegi. Naukri milne ka prashn chhathe bhaav (sewa) aur dasha se juda hai. Career ka poora vishleshan Career Prediction Astrology par hai.',
     ],
   },
   {
@@ -224,7 +225,7 @@ const V6_SECTIONS: TbSection[] = [
       'Ye sabse kaam ka hissa hai, kyunki adhikansh log yahi jaanne aate hain.',
       'Samay **dasha** se aata hai, janm-chart se nahi. Dekha jaata hai: kya abhi **Shani ki Mahadasha ya Antardasha** chal rahi hai, kya **chhathe bhaav ke swami** ka daur hai, aur **gochar** mein Shani kis bhaav se guzar raha hai.',
       'Mote sanket: Shani ka kisi bhaav par gochar lagbhag **dhai saal** ka hota hai. Antardasha mahinon se le kar do-teen saal tak. Isliye uttar prayah "agle itne mahine" ke roop mein aata hai, ek tareekh ke roop mein nahi — aur jo koi sateek tareekh de, wo shastra se nahi bol raha.',
-      'Apni chal rahi dasha [Dasha Calculator](/calculators/free-dasha-calculator) par free dikh jaati hai, aur transfer tatha takrav ke samay ka vistaar [Dasha timing — transfer aur conflict](/blog/dasha-timing-transfer-conflict-peak-astrology) mein hai.',
+      'Apni chal rahi dasha [Dasha Calculator](/calculators/free-dasha-calculator) par free dikh jaati hai, aur transfer tatha takrav ke samay ka vistaar Dasha timing — transfer aur conflict mein hai.',
     ],
   },
   {
@@ -304,7 +305,7 @@ const V6_SECTIONS: TbSection[] = [
       'Ye shastra ka wo hissa hai jo is page ke reader ke liye sabse zyada raahat dene wala hai, aur sabse kam bataya jaata hai.',
       '**Vipreet Raj Yoga** tab banta hai jab chhathe, aathve ya barahve bhaav ke swami aapas mein sambandh banayein — yaani teen "kathin" bhaav mil kar ek shubh yog bana dete hain. Shastra kehta hai aisa vyakti **kathinai ke raste se hi ooncha uthta hai.**',
       'Kaam ke sandarbh mein iska arth seedha hai: **jo takrav aaj bhaari lag raha hai, wahi aage chal kar aapki sabse badi taakat ban sakta hai.** Bahut se log jinhone mushkil boss ke saath kaam kiya, wahi baad mein khud achhe netritva dene wale nikle.',
-      'Ye yog aam hai aur reading mein alag se dikhta hai. Poora vishay [Vipreet Raj Yoga](/learn/vipreet-raj-yoga) mein hai.',
+      'Ye yog aam hai aur reading mein alag se dikhta hai. Poora vishay Vipreet Raj Yoga mein hai.',
     ],
   },
   {
@@ -470,9 +471,9 @@ const V6_SECTIONS: TbSection[] = [
     id: 'aage-kya',
     h2: 'Reading ke baad — aage kya padhein',
     paras: [
-      '**Career ka poora sidhant** — [Career Prediction Astrology](/learn/career-prediction-astrology), [Best career from your birth chart](/learn/best-career-birth-chart), aur Hindi mein [करियर भविष्यवाणी — पूरी गाइड](/blog/career-prediction-kundli-complete-guide-hindi).',
-      '**Samay aur badlaav** — [Dasha timing: transfer aur conflict](/blog/dasha-timing-transfer-conflict-peak-astrology), Hindi mein [दशा और तबादला](/blog/dasha-timing-transfer-conflict-peak-astrology-hindi), aur [Dasha Calculator](/calculators/free-dasha-calculator).',
-      '**Muft jaanch** — [Sade Sati Calculator](/calculators/free-sade-sati-calculator), [Graha Bal Calculator](/calculators/free-graha-bal-calculator), [Kundali Strength Calculator](/calculators/free-kundali-strength-calculator), [Kundali Calculator](/calculators/free-janam-kundali-calculator). Sarkari naukri ka alag prashn ho to [Government Job & UPSC](/learn/government-job-chances).',
+      '**Career ka poora sidhant** — Career Prediction Astrology, Best career from your birth chart, aur Hindi mein करियर भविष्यवाणी — पूरी गाइड.',
+      '**Samay aur badlaav** — Dasha timing: transfer aur conflict, Hindi mein दशा और तबादला, aur [Dasha Calculator](/calculators/free-dasha-calculator).',
+      '**Muft jaanch** — [Sade Sati Calculator](/calculators/free-sade-sati-calculator), [Graha Bal Calculator](/calculators/free-graha-bal-calculator), [Kundali Strength Calculator](/calculators/free-kundali-strength-calculator), [Kundali Calculator](/calculators/free-janam-kundali-calculator). Sarkari naukri ka alag prashn ho to Government Job & UPSC.',
     ],
   },
 ];
@@ -480,15 +481,9 @@ const V6_SECTIONS: TbSection[] = [
 type TbLink = { href: string; label: string; note: string };
 
 const V6_HUB_LEARN: TbLink[] = [
-  { href: '/learn/career-prediction-astrology', label: 'Career Prediction Astrology', note: 'Poora sidhant' },
-  { href: '/learn/best-career-birth-chart', label: 'Best career from your chart', note: 'Kaunsa kshetra' },
-  { href: '/blog/career-prediction-kundli-complete-guide', label: 'Career prediction — full guide', note: '3,400 shabd' },
-  { href: '/blog/career-prediction-kundli-complete-guide-hindi', label: 'करियर भविष्यवाणी — हिंदी', note: 'हिंदी में पूरा' },
-  { href: '/blog/dasha-timing-transfer-conflict-peak-astrology', label: 'Dasha: transfer aur conflict', note: 'Samay ka vishleshan' },
   { href: '/blog/shani-mahadasha-effects-guide', label: 'Shani Mahadasha', note: 'Karm ka kaarak' },
   { href: '/blog/rahu-mahadasha-effects-guide', label: 'Rahu Mahadasha', note: 'Office politics' },
   { href: '/blog/guru-mahadasha-wisdom-growth', label: 'Guru Mahadasha', note: 'Raahat ka daur' },
-  { href: '/learn/vipreet-raj-yoga', label: 'Vipreet Raj Yoga', note: 'Kathinai se unnati' },
 ];
 
 const V6_HUB_CALC: TbLink[] = [
@@ -499,7 +494,6 @@ const V6_HUB_CALC: TbLink[] = [
   { href: '/calculators/free-janam-kundali-calculator', label: 'Kundali Calculator', note: 'Poori kundali free' },
   { href: '/calculators/free-lagna-calculator', label: 'Lagna Calculator', note: 'Dasham lagna se banta hai' },
   { href: '/calculators/free-weak-planet-finder', label: 'Weak Planet Finder', note: 'Kaunsa graha peeche' },
-  { href: '/learn/government-job-chances', label: 'Government Job & UPSC', note: 'Sarkari naukri ka prashn' },
   { href: '/panchang', label: 'Panchang', note: 'Interview ka din' },
 ];
 

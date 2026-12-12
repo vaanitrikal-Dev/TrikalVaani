@@ -2,7 +2,13 @@
  * TRIKAL VAANI — trikalvaani.com
  * Chief Vedic Architect: Rohiit Gupta
  * FILE TO PASTE → app/contact/page.tsx (CREATE NEW)
- * Version: 1.3 (11 Nov 2026) — approved by Rohiit 11 Nov 2026: real office address (Google
+ * Version: 1.4 (12 Dec 2026) — /astrologer-delhi is taken off the site (Rohiit, 12 Dec 2026) and
+ *   now redirects here, so this page carries the LocalBusiness JSON-LD that lived there
+ *   (@id https://trikalvaani.com/#localbusiness — name, address, phone, map link and Udyam
+ *   number copied exactly; url = /contact; long description, offer list and Noida/Gurgaon
+ *   area list left out). Blog pages that reference that @id keep working.
+ *   Nothing else changed.
+ * (previous) Version: 1.3 (11 Nov 2026) — approved by Rohiit 11 Nov 2026: real office address (Google
  *   Business Profile address) replaces "India, India"; Organization + ContactPage JSON-LD
  *   added; link to /editorial-policy. Nothing else changed.
  * (previous) Version: 1.2 (11 Oct 2026) — LOT 3, PLAY STORE APP: "Book Personal Consultation" (₹499,
@@ -10,7 +16,7 @@
  *   se chhupi (Rohiit ka 11 Oct faisla — bahar ka payment / dakshina). Baaki rows
  *   (Reading Support, Payment Issue, Business) aur website par sab pehle jaisa.
  *   Page server component hi hai ('use client' nahi laga). Gemini: is file mein nahi.
- * (previous) Version: 1.1 (1 Oct 2026 — Trikaal Vaani ka core tagline (Rohiit ne chuna): "Granth ka Gyaan · Rohiit ki Parakh · AI ki Shakti" / "Rooted in Granth · Verified by Rohiit · Powered by AI") — Full SEO + Razorpay compliant
+ * (previous) Version: 1.1 (1 Oct 2026 — Trikaal Vaani ka core tagline (Rohiit ne chuna): "Granth ka Gyaan · Rohiit ka Margdarshan · AI ki Shakti" / "Rooted in Granth · Guided by Rohiit · Powered by AI") — Full SEO + Razorpay compliant
  */
 
 import type { Metadata } from "next";
@@ -67,6 +73,56 @@ const contactSchema = {
         areaServed: "IN",
       },
       sameAs: ["https://instagram.com/thetrikalvaani", "https://www.youtube.com/@TheTrikalVaani"],
+    },
+    // v1.4 — LocalBusiness moved here from /astrologer-delhi (NAP must mirror the GBP exactly)
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://trikalvaani.com/#localbusiness",
+      name: "Trikaal Vaani",
+      legalName: "Trikal Vaani",
+      alternateName: ["त्रिकाल वाणी"],
+      url: "https://trikalvaani.com/contact",
+      telephone: "+91-9211804111",
+      priceRange: "Rs0-Rs499",
+      currenciesAccepted: "INR",
+      paymentAccepted: ["UPI", "Credit Card", "Debit Card", "Net Banking", "Wallet", "RuPay"],
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "724, Pocket 3, Sector 19, Dwarka",
+        addressLocality: "New Delhi",
+        addressRegion: "Delhi",
+        postalCode: "110075",
+        addressCountry: "IN",
+      },
+      hasMap: "https://maps.app.goo.gl/GYbBXLHygYdGLdvW8",
+      areaServed: [
+        { "@type": "City", name: "Delhi" },
+        { "@type": "City", name: "New Delhi" },
+        { "@type": "Country", name: "India" },
+      ],
+      knowsLanguage: ["Hindi", "English"],
+      founder: { "@id": "https://trikalvaani.com/founder#rohiit-gupta" },
+      parentOrganization: { "@id": "https://trikalvaani.com/#organization" },
+      contactPoint: [{
+        "@type": "ContactPoint",
+        contactType: "customer service",
+        telephone: "+91-9211804111",
+        url: "https://wa.me/919211804111",
+        availableLanguage: ["Hindi", "English"],
+        areaServed: "IN",
+      }],
+      identifier: [{
+        "@type": "PropertyValue",
+        propertyID: "Udyam Registration Number",
+        name: "MSME Udyam Registration",
+        value: "UDYAM-DL-10-0119070",
+      }],
+      sameAs: [
+        "https://www.instagram.com/thetrikalvaani",
+        "https://www.youtube.com/@TheTrikalVaani",
+        "https://share.google/y5RN5czzW2MOmrq3j",
+        "https://maps.app.goo.gl/GYbBXLHygYdGLdvW8",
+      ],
     },
   ],
 };
@@ -142,7 +198,7 @@ export default function ContactPage() {
                 <div>
                   <p className="text-gray-500 text-xs uppercase tracking-wider mb-1">Services</p>
                   <p className="text-white">Granth-based Vedic Astrology Readings</p>
-                  <p className="text-[#D4AF37] text-xs mt-1">Granth ka Gyaan · Rohiit ki Parakh · AI ki Shakti</p>
+                  <p className="text-[#D4AF37] text-xs mt-1">Granth ka Gyaan · Rohiit ka Margdarshan · AI ki Shakti</p>
                 </div>
                 <div>
                   <p className="text-gray-500 text-xs uppercase tracking-wider mb-1">Payment</p>

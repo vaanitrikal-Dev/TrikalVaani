@@ -2,7 +2,8 @@
 
 // ============================================================
 // File: app/calculators/free-lucky-day-calculator/page.tsx
-// Version: 2.2 (19 Oct 2026) — competitor brand names removed from visible copy (Rohiit rule 18 Oct 2026). Content/logic otherwise unchanged.
+// Version: 2.3 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+// (previous) Version: 2.2 (19 Oct 2026) — competitor brand names removed from visible copy (Rohiit rule 18 Oct 2026). Content/logic otherwise unchanged.
 // (previous) Version: 2.1 (1 Oct 2026 — "📜 Granth ke Upay — BPHS 84" dabba (components/calculators/GranthUpayBox); upay heading "(Parashar)" -> "(Parampara)") (05 Sep 2026) — Free Lucky Day Calculator
 // API: /api/calc/kundali (calcType: 'lucky-day')
 // Logic: strongest planet (Shadbala) → lucky day/color/number/metal/direction
@@ -392,7 +393,7 @@ const SECTIONS: LdSection[] = [
       'Ye PASF mein aata hai — "Lucky Year calculator by date of birth" — aur uska uttar dono paddhatiyon mein alag hai.',
       '**Numerology ka uttar** personal year hai — janm tareekh, mahina aur chalta saal jod kar ek ank. Wo saral hai par ek hi din paida hue sab logon ka ek hoga.',
       '**Jyotish ka uttar zyada gehra hai — dasha.** Aapke jeevan ka har daur kisi graha ki Mahadasha mein chalta hai, aur wo daur saalon lamba hota hai. Jo saal aapke **balwan graha ki dasha** mein aate hain, wahi asli anukool saal hain — aur wo har vyakti ke alag hain, kyunki dasha janm nakshatra se shuru hoti hai.',
-      'Isliye "lucky year" ka sahi uttar is page par nahi, [Dasha Calculator](/calculators/free-dasha-calculator) par hai — aur wo bhi free hai. Sidhant [Mahadasha explained](/learn/mahadasha-explained) mein.',
+      'Isliye "lucky year" ka sahi uttar is page par nahi, [Dasha Calculator](/calculators/free-dasha-calculator) par hai — aur wo bhi free hai. Sidhant Mahadasha explained mein.',
     ],
   },
   {
@@ -442,7 +443,7 @@ const SECTIONS: LdSection[] = [
       'Agar aapka lucky day pata chal gaya hai, to agla kaam ka prashn ye hai ki **us din kya karein.** Graha ke swabhav se chuniye.',
       '**Surya (Ravivar)** — sarkari kaam, adhikariyon se milna, pehchan aur pad se jude prayaas. **Chandra (Somwar)** — ghar, parivaar, maa se jude kaam, aur wo baatcheet jisme bhavna shaamil hai. **Mangal (Mangalwar)** — sampatti, muqabla, sharirik mehnat, saahas maangne wale kaam.',
       '**Budh (Budhwar)** — likhat-padhat, contract, vyapaar, ganana, sanvaad aur padhai. **Guru (Guruwar)** — salah lena ya dena, shiksha, dhan se jude faisle, aur koi bhi shubh aarambh.',
-      '**Shukra (Shukrawar)** — sambandh, kala, saundarya, kharidari aur samajhauta. **Shani (Shanivar)** — lambe kaam, sewa, anushasan aur wo kaam jinme dheeraj chahiye. Har graha ka poora kaarakattva [Planets in Astrology](/learn/planets-in-astrology) mein hai.',
+      '**Shukra (Shukrawar)** — sambandh, kala, saundarya, kharidari aur samajhauta. **Shani (Shanivar)** — lambe kaam, sewa, anushasan aur wo kaam jinme dheeraj chahiye. Har graha ka poora kaarakattva Planets in Astrology mein hai.',
     ],
   },
   {
@@ -608,7 +609,7 @@ const SECTIONS: LdSection[] = [
     id: 'aage-kya',
     h2: 'Din ke baad — kahan jaayein',
     paras: [
-      'Agar prashn **samay** ka hai — kab hoga, kaunsa saal anukool hai — to uska asli uttar dasha mein hai: [Dasha Calculator](/calculators/free-dasha-calculator) aur [Mahadasha explained](/learn/mahadasha-explained).',
+      'Agar prashn **samay** ka hai — kab hoga, kaunsa saal anukool hai — to uska asli uttar dasha mein hai: [Dasha Calculator](/calculators/free-dasha-calculator) aur Mahadasha explained.',
       'Agar prashn **kisi khaas kaam ke muhurat** ka hai — shaadi, griha pravesh, delivery — to [Panchang](/panchang) aur [Child Birth Muhurat Calculator](/calculators/free-child-birth-muhurat-calculator) us kaam ke liye bane hain.',
       'Agar aap **apna balwan aur kamzor graha** gehrai se dekhna chahte hain — [Graha Bal Calculator](/calculators/free-graha-bal-calculator), [Weak Planet Finder](/calculators/free-weak-planet-finder) aur [Kundali Strength Calculator](/calculators/free-kundali-strength-calculator). Aur ank wali paddhati ke liye [Numerology Calculator](/calculators/free-numerology-calculator).',
     ],
@@ -630,14 +631,6 @@ const HUB_CALC: LdLink[] = [
 ];
 
 const HUB_LEARN: LdLink[] = [
-  { href: '/learn/planets-in-astrology', label: 'Planets in Astrology', note: 'Har graha ka swabhav' },
-  { href: '/learn/shadbala-planetary-strength-vedic-astrology', label: 'Shadbala', note: 'Bal kaise naapa jaata hai' },
-  { href: '/learn/mahadasha-explained', label: 'Mahadasha explained', note: 'Samay ka asli paimana' },
-  { href: '/learn/planetary-dignity-exaltation-debilitation', label: 'Dignity — uchch aur neech', note: 'Graha ki sthiti' },
-  { href: '/learn/nakshatra-guide', label: 'Nakshatra Guide', note: 'Panchang ka aadhaar' },
-  { href: '/learn/raj-yoga', label: 'Raj Yoga', note: 'Yog ka sidhant' },
-  { href: '/learn/gemstone-astrology-vedic', label: 'Gemstone Astrology', note: 'Rang se aage' },
-  { href: '/learn/how-to-wear-gemstone-vedic', label: 'Ratna pehanne ki vidhi', note: 'Faisle ke baad' },
   { href: '/panchang', label: 'Panchang', note: 'Roz ka tithi aur hora' },
 ];
 

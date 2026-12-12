@@ -2,7 +2,8 @@
 
 // ============================================================
 // File: app/calculators/free-love-or-arranged-marriage-calculator/page.tsx
-// Version: v1.2 (19 Oct 2026) — competitor brand names removed from visible copy (Rohiit rule 18 Oct 2026). Content/logic otherwise unchanged.
+// Version: v1.3 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+// (previous) Version: v1.2 (19 Oct 2026) — competitor brand names removed from visible copy (Rohiit rule 18 Oct 2026). Content/logic otherwise unchanged.
 // (previous) Version: v1.1 — seema 20/35 (Rohiit), button "Love ya Arranged", meter — 22 Sep 2026
 // Version: v1.0 — Love or Arranged Marriage Prediction — 22 Sep 2026
 // CEO: Rohiit Gupta | Chief Vedic Architect | Trikaal Vaani
@@ -113,7 +114,7 @@ const PILLAR: PillarSection[] = [
     h2: "Love marriage yog in kundli — 10 parampara sanket",
     paras: [
       "Calculator ye 10 sanket dekhta hai: **5ve-7ve swami ka sambandh (25), Rahu ka 5/7 se judna (15), Shukra-Mangal (10), 11ve mein 5L/7L (10), Navamsa mein 5-7 (10), 5ve swami lagna mein (10)**, aur 5-5 ank ke — Chandra-Shukra, Shukra 5/7 mein, 7ve swami 3re mein, Shukra lagna mein.",
-      "Ye ank shuruaati hain. Jaise-jaise shaadi-shuda log apna jawab dete hain, hum dekhte hain kaunsa sanket sach mein farak karta hai, aur ank usi hisaab se badalte hain. Is vishay ki poori jaankari [Love Marriage vs Arranged Marriage](/learn/love-marriage-vs-arranged-marriage) mein hai.",
+      "Ye ank shuruaati hain. Jaise-jaise shaadi-shuda log apna jawab dete hain, hum dekhte hain kaunsa sanket sach mein farak karta hai, aur ank usi hisaab se badalte hain. Is vishay ki poori jaankari Love Marriage vs Arranged Marriage mein hai.",
       "Har sanket ke aage '(parampara)' likha aata hai taaki aap jaanein ki ye granth ka niyam nahi. Result mein dikhta hai ki kaunse sanket aapki kundali mein mile aur kaunse nahi — aur har ek ka asli kaaran, jaise '5ve swami Budh 9ve ghar mein, 7ve swami Surya 8ve ghar mein — sambandh nahi'.",
     ],
   },
@@ -122,7 +123,7 @@ const PILLAR: PillarSection[] = [
     h2: "5th aur 7th lord ka sambandh — sabse bada sanket",
     paras: [
       "5va ghar prem aur manchaahi cheezon ka hai, 7va vivah ka. Parampara kehti hai ki jab in dono ke swami **saath baithein, ghar badlein (parivartan), ek-doosre ke ghar mein hon ya ek-doosre ko dekhein**, to prem aur vivah jud jaate hain.",
-      "Calculator ise sabse zyada — 25 ank — deta hai: saath ya parivartan par poore 25, ek-doosre ke ghar mein 20, aapsi drishti 15, ek taraf ki drishti 10. Vivah ke yog ki granth wali tasveer ke liye [Kundali mein vivah yog](/blog/kundali-mein-vivah-yog) padhiye.",
+      "Calculator ise sabse zyada — 25 ank — deta hai: saath ya parivartan par poore 25, ek-doosre ke ghar mein 20, aapsi drishti 15, ek taraf ki drishti 10. Vivah ke yog ki granth wali tasveer ke liye Kundali mein vivah yog padhiye.",
       "Drishti ke liye saamanya niyam liya gaya hai: har grah saatvi drishti se dekhta hai, Mangal chauthi aur aathvi, Guru paanchvi aur naumi, Shani teesri aur dasvi bhi. Parivartan ka matlab hai 5va swami 7ve ghar mein aur 7va swami 5ve ghar mein — ek-doosre ke ghar ki adla-badli.",
     ],
   },
@@ -140,7 +141,7 @@ const PILLAR: PillarSection[] = [
     h2: "Shukra–Mangal — aakarshan ka jod",
     paras: [
       "Shukra prem hai aur Mangal josh. Dono saath hon to parampara ise tez aakarshan maanti hai — calculator 10 ank deta hai; ek-doosre ko dekhein to 7.",
-      "Mangal 7ve ghar se juda ho to manglik ka sawaal bhi uthta hai — uski jaanch [Manglik Dosh Calculator](/calculators/free-manglik-dosh-calculator) se kijiye aur [Mangal 7ve ghar mein](/blog/mangal-dosh-7th-house-effects) padhiye.",
+      "Mangal 7ve ghar se juda ho to manglik ka sawaal bhi uthta hai — uski jaanch [Manglik Dosh Calculator](/calculators/free-manglik-dosh-calculator) se kijiye aur Mangal 7ve ghar mein padhiye.",
     ],
   },
   {
@@ -148,7 +149,7 @@ const PILLAR: PillarSection[] = [
     h2: "Rahu aur prem vivah — parampara kya kehti hai",
     paras: [
       "Rahu parampara todne wala grah maana jaata hai. Wo 5ve ya 7ve ghar mein ho to 15 ank, 5ve ya 7ve swami ke saath ho to 12 — parampara ise apni pasand ya alag tarah ke vivah ki or maanti hai.",
-      "Rahu ka aakarshan kabhi-kabhi jaldbaazi bhi hota hai — pyaar aur aakarshan ka farak [Rahu–Guru: obsession ya asli pyaar](/blog/rahu-jupiter-obsession-or-real-love-astrology) mein samjhaya gaya hai.",
+      "Rahu ka aakarshan kabhi-kabhi jaldbaazi bhi hota hai — pyaar aur aakarshan ka farak Rahu–Guru: obsession ya asli pyaar mein samjhaya gaya hai.",
       "2026 ke Rahu-Ketu gochar ka rishton par asar [Rahu-Ketu transit 2026 aur love relationships](/blog/rahu-ketu-transit-2026-effect-on-love-relationships) mein padhiye — par yaad rahe, gochar akela ghatna nahi deta; dasha ke saath hi asar dikhata hai.",
     ],
   },
@@ -173,7 +174,7 @@ const PILLAR: PillarSection[] = [
     h2: "Navamsa kundali se prem vivah (D-9)",
     paras: [
       "Navamsa vivah ki kundali maani jaati hai. Agar D-9 mein bhi 5ve aur 7ve swami jude hon — saath, ya ek-doosre ke ghar mein — to parampara use sanket ki pushti maanti hai. Calculator 10 ank deta hai.",
-      "Navamsa aur 7ve ghar ki granth wali baatein [Vivah yog in kundli](/blog/vivah-yog-in-kundli-marriage-combinations) mein hain.",
+      "Navamsa aur 7ve ghar ki granth wali baatein Vivah yog in kundli mein hain.",
       "Navamsa lagna janm-lagna ke ansh se nikalta hai, isliye ismein janm-samay aur bhi zyada maayne rakhta hai — 13-14 minute ka farak bhi Navamsa badal sakta hai. Samay pakka na ho to is sanket ko kam bharose se lijiye.",
     ],
   },
@@ -182,7 +183,7 @@ const PILLAR: PillarSection[] = [
     h2: "Shukra 5ve ya 7ve ghar mein",
     paras: [
       "Prem ka karak khud prem (5) ya vivah (7) ke ghar mein ho to parampara ise romantic jhukaav maanti hai — 5 ank.",
-      "7ve ghar mein Shukra jeevansaathi ke liye bhi shubh maana jaata hai — [7ve swami aur Shukra](/blog/seventh-lord-venus-reunion-astrology) padhiye.",
+      "7ve ghar mein Shukra jeevansaathi ke liye bhi shubh maana jaata hai — 7ve swami aur Shukra padhiye.",
     ],
   },
   {
@@ -206,7 +207,7 @@ const PILLAR: PillarSection[] = [
     h2: "Shukra lagna mein",
     paras: [
       "Shukra lagna mein ho to vyaktitva mein aakarshan aur prem ki pravritti maani jaati hai — 5 ank.",
-      "Shukra ka ratna Heera hai, par pehle jaanch zaroori — [Should I Wear Heera](/calculators/free-should-i-wear-heera).",
+      "Shukra ka ratna Heera hai, par pehle jaanch zaroori — Should I Wear Heera.",
     ],
   },
   {
@@ -214,7 +215,7 @@ const PILLAR: PillarSection[] = [
     h2: "Love marriage hone ke sanket kya hain?",
     paras: [
       "Upar ke 10 sanketon mein se jitne zyada ek saath milein, jhukaav utna love ki or. Kisi ek sanket se kuch tay nahi hota — parampara bhi kai sanketon ka mel dekhti hai.",
-      "Is sawaal ka jaankari-roop jawab [Will I have love marriage?](/learn/will-i-have-love-marriage) mein hai.",
+      "Is sawaal ka jaankari-roop jawab Will I have love marriage? mein hai.",
     ],
   },
   {
@@ -230,7 +231,7 @@ const PILLAR: PillarSection[] = [
     h2: "Love-cum-arranged — Bharat ka sabse badhta roop",
     paras: [
       "Pasand ladke-ladki ki, aur raazi-khushi parivaar ki — ye aaj ke Bharat ka sabse badhta roop hai. Kuch sanket hon par bahut nahi, to calculator 'Dono ka mel' kehta hai.",
-      "Is roop mein kundali milan bhi aksar hota hai — [Love marriage mein kundali milan](/blog/love-marriage-kundali-matching) padhiye.",
+      "Is roop mein kundali milan bhi aksar hota hai — Love marriage mein kundali milan padhiye.",
       "Aksar aisa hota hai ki do log ek-doosre ko pasand karte hain, phir parivaar milte hain, kundali milti hai aur shaadi 'arranged' tareeke se hoti hai. Shaadi-shuda log feedback mein ise 'Love-cum-arranged' chun sakte hain — ye alag jawab isliye rakha gaya hai kyunki Bharat mein ye bahut aam hai.",
     ],
   },
@@ -256,7 +257,7 @@ const PILLAR: PillarSection[] = [
     h2: "7va ghar kamzor ho to",
     paras: [
       "7va ghar kamzor ho to vivah mein der ya adchan ka sanket maana jaata hai — ye love ya arranged se alag sawaal hai. Kaaran [7va ghar kamzor — shaadi mein der](/blog/7th-house-weak-marriage-delay-reasons) mein hain.",
-      "Der ka poora vishleshan [Why is my marriage delayed?](/learn/why-is-my-marriage-delayed) mein padhiye.",
+      "Der ka poora vishleshan Why is my marriage delayed? mein padhiye.",
     ],
   },
   {
@@ -264,16 +265,16 @@ const PILLAR: PillarSection[] = [
     h2: "Love marriage mein kundali milan zaroori hai?",
     paras: [
       "Pyaar ho to bhi kai parivaar milan dekhte hain. 36 guna ka milan Muhurta Chintamani ki paddhati hai — [36 guna milan kya hai](/blog/36-guna-milan-explained). Milan karne ke liye [Kundali Milan](/kundali-milan) muft hai.",
-      "Sirf naam se milan ki seema [Naam se kundali milan](/blog/naam-se-kundali-milan) mein samjhayi gayi hai.",
-      "Milan se pehle dono ki kundali mein manglik dosh ki jaanch bhi zaroori maani jaati hai. Aur agar milan mein guna kam aayein, to iska arth rishta tootna nahi — [Manglik aur vivah ke myths](/blog/manglik-myths) bhi padhiye.",
+      "Sirf naam se milan ki seema Naam se kundali milan mein samjhayi gayi hai.",
+      "Milan se pehle dono ki kundali mein manglik dosh ki jaanch bhi zaroori maani jaati hai. Aur agar milan mein guna kam aayein, to iska arth rishta tootna nahi — Manglik aur vivah ke myths bhi padhiye.",
     ],
   },
   {
     id: "manglik-aur-love-marriage",
     h2: "Manglik aur love marriage",
     paras: [
-      "Love marriage mein manglik ka dar sabse aam hai. [Manglik aur non-manglik vivah](/blog/manglik-non-manglik-marriage) aur [Mangal dosh aur milan](/blog/mangal-dosh-marriage-compatibility) padhiye.",
-      "Manglik hain to ghabraiye nahi — [Main manglik hoon, kya karoon?](/blog/i-am-manglik-what-to-do).",
+      "Love marriage mein manglik ka dar sabse aam hai. Manglik aur non-manglik vivah aur [Mangal dosh aur milan](/blog/mangal-dosh-marriage-compatibility) padhiye.",
+      "Manglik hain to ghabraiye nahi — Main manglik hoon, kya karoon?.",
     ],
   },
   {
@@ -306,7 +307,7 @@ const PILLAR: PillarSection[] = [
     id: "prem-aur-vivah-ke-liye-ratna",
     h2: "Prem aur vivah ke liye ratna — pehle jaanch",
     paras: [
-      "Shukra ke liye Heera, Guru ke liye Pukhraj — par galat grah ka ratna nuksaan bhi kar sakta hai. Pehle jaanchiye: [Should I Wear Pukhraj](/calculators/free-should-i-wear-pukhraj) aur [Gemstone Calculator](/calculators/free-gemstone-calculator).",
+      "Shukra ke liye Heera, Guru ke liye Pukhraj — par galat grah ka ratna nuksaan bhi kar sakta hai. Pehle jaanchiye: Should I Wear Pukhraj aur [Gemstone Calculator](/calculators/free-gemstone-calculator).",
       "Ratna vivah 'nahi dilata' — ye sirf kamzor grah ko sahara deta hai.",
     ],
   },
@@ -314,7 +315,7 @@ const PILLAR: PillarSection[] = [
     id: "love-marriage-yog-in-palmistry",
     h2: "Love marriage yog in palmistry — vivah rekha",
     paras: [
-      "Haath ki vivah rekha par bhi log love marriage dhoondhte hain — [Vivah rekha ka arth](/blog/marriage-line-vivah-rekha-meaning) aur [Vivah rekha matlab](/blog/vivah-rekha-marriage-line-matlab) padhiye.",
+      "Haath ki vivah rekha par bhi log love marriage dhoondhte hain — Vivah rekha ka arth aur Vivah rekha matlab padhiye.",
       "Hast rekha aur kundali alag vidya hain; yahan hum sirf kundali dekhte hain.",
     ],
   },
@@ -322,8 +323,8 @@ const PILLAR: PillarSection[] = [
     id: "gen-z-aur-rishte",
     h2: "Gen Z aur rishte",
     paras: [
-      "Aaj ki peedhi ke rishton ke sawaal alag hain — [Gen Z love aur commitment](/blog/gen-z-love-commitment-relationship-issues-astrology) mein vistaar se.",
-      "Rishta toot gaya ho aur wapas chahiye, to wo alag vishay hai — [Ex back aur jyotish](/blog/ex-back-reunion-astrology).",
+      "Aaj ki peedhi ke rishton ke sawaal alag hain — Gen Z love aur commitment mein vistaar se.",
+      "Rishta toot gaya ho aur wapas chahiye, to wo alag vishay hai — Ex back aur jyotish.",
     ],
   },
   {
@@ -338,7 +339,7 @@ const PILLAR: PillarSection[] = [
     id: "videshi-jeevansaathi",
     h2: "Videshi jeevansaathi",
     paras: [
-      "Jeevansaathi videsh se ya videsh mein basne ka yog alag sawaal hai — [Foreign Spouse Calculator](/calculators/free-foreign-spouse-calculator) aur [Videshi jeevansaathi aur basna](/blog/foreign-spouse-marriage-settlement-astrology).",
+      "Jeevansaathi videsh se ya videsh mein basne ka yog alag sawaal hai — [Foreign Spouse Calculator](/calculators/free-foreign-spouse-calculator) aur Videshi jeevansaathi aur basna.",
       "Love marriage aur videsh ka koi seedha granth-niyam nahi.",
     ],
   },
@@ -346,7 +347,7 @@ const PILLAR: PillarSection[] = [
     id: "purush-aur-stree-ke-liye-alag",
     h2: "Purush aur stree ke liye alag kyun? (Shukra / Guru)",
     paras: [
-      "Kalatra karak purush ke liye Shukra aur stree ke liye Guru hai — isliye ling bharna zaroori hai. [Venus aur Jupiter — ling ka farak](/blog/gender-differences-reunion-astrology-venus-jupiter) padhiye.",
+      "Kalatra karak purush ke liye Shukra aur stree ke liye Guru hai — isliye ling bharna zaroori hai. Venus aur Jupiter — ling ka farak padhiye.",
       "10 parampara-sanket dono ke liye ek hain; karak aur vivah ka samay ling ke hisaab se dekhe jaate hain.",
     ],
   },
@@ -380,9 +381,9 @@ const PILLAR: PillarSection[] = [
     id: "kab-jyotishi-se-baat-karein",
     h2: "Kab jyotishi se baat karein",
     paras: [
-      "Vivah mein lambi der, rishte mein uljhan ya parivaar se takraav ho, to kundali ko vistaar se dikhana upyogi hai. [Marriage astrologer online](/blog/marriage-astrologer-near-me-online) aur Rohiit Gupta ke baare mein [yahan](/founder).",
+      "Vivah mein lambi der, rishte mein uljhan ya parivaar se takraav ho, to kundali ko vistaar se dikhana upyogi hai. Marriage astrologer online aur Rohiit Gupta ke baare mein [yahan](/founder).",
       "Aur yaad rahe — kundali raasta dikhati hai, faisle aap lete hain.",
-      "Pitra dosh ko vivah mein der se joda jaata hai — [Pitra dosh aur vivah mein der](/blog/pitra-dosh-marriage-delay) padhiye; aur Kaal Sarp ka vivah par asar [yahan](/blog/kaal-sarp-dosh-marriage). Jaanch ke liye [Pitra Dosh Calculator](/calculators/free-pitra-dosh-calculator) muft hai.",
+      "Pitra dosh ko vivah mein der se joda jaata hai — Pitra dosh aur vivah mein der padhiye; aur Kaal Sarp ka vivah par asar yahan. Jaanch ke liye [Pitra Dosh Calculator](/calculators/free-pitra-dosh-calculator) muft hai.",
     ],
   },
   {
@@ -465,11 +466,7 @@ const COMPARE = [
   { f: "Poora muft", tv: "Haan", as: "Kabhi-kabhi", at: "Aksar nahi" },
 ];
 
-const READ_MORE = [
-  { href: "/learn/love-marriage-vs-arranged-marriage", t: "Love vs Arranged — poori jaankari" },
-  { href: "/learn/will-i-have-love-marriage", t: "Kya meri love marriage hogi?" },
-  { href: "/blog/kundali-mein-vivah-yog", t: "कुंडली में विवाह योग" },
-  { href: "/blog/love-marriage-kundali-matching", t: "Love marriage mein kundali milan" },
+const READ_MORE: { href: string; t: string }[] = [
 ];
 
 const MORE_CALC = [
@@ -665,6 +662,7 @@ export default function FreeLoveOrArrangedMarriageCalculatorPage() {
           </section>
 
           {/* ── Related reading ──────────────────────────────────────── */}
+          {READ_MORE.length > 0 && (
           <section className="rounded-2xl p-5 mb-6"
             style={{ background: '#0B0F1A', border: '1px solid rgba(255,255,255,0.07)' }}>
             <h2 className="text-2xl font-serif font-bold mb-4" style={{ color: GOLD }}>
@@ -678,6 +676,7 @@ export default function FreeLoveOrArrangedMarriageCalculatorPage() {
               ))}
             </ul>
           </section>
+          )}
 
           {/* ── Other calculators ────────────────────────────────────── */}
           <section className="rounded-2xl p-5"

@@ -1,8 +1,9 @@
-// (1 Oct 2026 — Trikaal Vaani ka core tagline (Rohiit ne chuna): "Granth ka Gyaan · Rohiit ki Parakh · AI ki Shakti" / "Rooted in Granth · Verified by Rohiit · Powered by AI")
+// (1 Oct 2026 — Trikaal Vaani ka core tagline (Rohiit ne chuna): "Granth ka Gyaan · Rohiit ka Margdarshan · AI ki Shakti" / "Rooted in Granth · Guided by Rohiit · Powered by AI")
 /**
  * ============================================================
  * TRIKAAL VAANI — BirthForm
- * v11.3 (24 Nov 2026) — WEBSITE SE "VOICE ₹11" CARD HATAYA (Rohiit: option A).
+ * v11.4 (12 Dec 2026) — Rohiit approved 12 Dec 2026: no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by") — slogan now "Rooted in Granth · Guided by Rohiit · Powered by AI". Nothing else changed.
+ * (previous) v11.3 (24 Nov 2026) — WEBSITE SE "VOICE ₹11" CARD HATAYA (Rohiit: option A).
  *   Website par Voice tier ka Razorpay/PayPal payment lene ke baad /voice?…
  *   par bhejta tha — wo page repo mein hai hi nahi (404): grahak ka paisa
  *   kat-ta, jawab nahi milta. Ab website par sirf Free + Deep Reading cards
@@ -768,7 +769,7 @@ const SERVICE_OFFER_SCHEMA = {
   brand: {
     '@type': 'Brand',
     name: 'Trikaal Vaani',
-    slogan: 'Rooted in Granth · Verified by Rohiit · Powered by AI',
+    slogan: 'Rooted in Granth · Guided by Rohiit · Powered by AI',
   },
 }
 

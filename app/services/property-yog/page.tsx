@@ -2,7 +2,8 @@
  * TRIKAAL VAANI — trikalvaani.com
  * Chief Vedic Architect: Rohiit Gupta
  * FILE TO PASTE → app/services/property-yog/page.tsx
- * Version: 6.2 (8 Nov 2026) — Radar weekly job cycle 2026-11-07: +5 H2 (house prediction, when will I buy a house / this year, which planet gives property, मकान टोटके, मकान खरीदने का महीना) +4 FAQ
+ * Version: 6.3 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+ * (previous) Version: 6.2 (8 Nov 2026) — Radar weekly job cycle 2026-11-07: +5 H2 (house prediction, when will I buy a house / this year, which planet gives property, मकान टोटके, मकान खरीदने का महीना) +4 FAQ
  * (previous) Version: 6.1 (11 Oct 2026) — PLAY STORE APP: Maa Shakti dakshina section app mein HIDE.
  *   Rohiit ka faisla #4 (11 Oct 2026): Google Play app ke andar WhatsApp par dakshina
  *   (Arzi / Dhanyewaad amount chips + pay links) wala section NAHI dikhega — Google
@@ -196,7 +197,7 @@ const V6_SECTIONS: V6Section[] = [
     h2: 'House Prediction in Astrology — own house and house purchase, read from the chart',
     paras: [
       '**House prediction in astrology reads three things together: the 4th house (ghar, maata, sukh, immovable property), its lord, and Mars (Mangal, the karaka of land).** A strong 4th lord placed in a kendra or trikona, a well-placed Mars, and a link between the 4th house and the 11th house (labh, gains) are the classic signs of owning a house. The birth chart shows how strong that promise is; the running Mahadasha and the gochar (transit) show when it opens. Astrology for house purchase is therefore a timing question, not a plain yes-or-no.',
-      'The form above reads all three from your own birth details. The full theory of houses, lords and yogas is on [Property Prediction Astrology](/learn/property-prediction-astrology), and the plain ownership question is answered on [Will I Own a House](/learn/will-i-own-a-house).',
+      'The form above reads all three from your own birth details. The full theory of houses, lords and yogas is on Property Prediction Astrology, and the plain ownership question is answered on Will I Own a House.',
     ],
   },
   {
@@ -224,7 +225,7 @@ const V6_SECTIONS: V6Section[] = [
       'Ye page kisi sampatti ko "achhi" ya "buri" nahi batata. Wo kaam property consultant ka hai, jyotishi ka nahi.',
       'Jo ye batata hai: **aapke apne chart mein wo daur abhi anukool hai ya nahi.** Teen sthitiyaan aati hain — **anukool** (dasha aur gochar dono saath), **madhyam** (ek saath, ek nahi), aur **rukne layak** (dono prati­kool, ya chauthe bhaav par bhaari peeda).',
       'Vyavharik roop se ye faisla is tarah aasan karta hai: agar aap do sauda ke beech jhool rahe hain ya "abhi ya chhe mahine baad" tay nahi kar pa rahe, to ye ek aur aankda de deta hai. **Ye aakhri faisla nahi hai — ye ek aur nazariya hai**, aur usi roop mein ise lena chahiye.',
-      'Property ke mole-taul par poora vishleshan [Best time to buy property](/learn/best-time-to-buy-property) par hai.',
+      'Property ke mole-taul par poora vishleshan Best time to buy property par hai.',
     ],
   },
   {
@@ -242,7 +243,7 @@ const V6_SECTIONS: V6Section[] = [
     paras: [
       'Shastra mein **chautha bhaav** sukh, maa, ghar, vaahan aur achal sampatti ka bhaav hai. Isi liye property ka har prashn wahin se shuru hota hai.',
       'Iske saath do aur bhaav jude hain: **doosra bhaav** (sanchit dhan — kharid ki kshamata) aur **gyarahvaan** (aay aur poorti). Kai baar **aathvaan** bhi dekha jaata hai, kyunki viraasat aur saanjhi sampatti uska vishay hai.',
-      'Poora sidhant is page par dohraaya nahi gaya kyunki uske liye alag aur vistrit page hain — [Property Prediction Astrology](/learn/property-prediction-astrology) aur Hindi mein [संपत्ति भविष्यवाणी ज्योतिष](/blog/property-prediction-astrology-hindi). Yahan sirf wo hissa hai jo **aaj ke faisle** se juda hai.',
+      'Poora sidhant is page par dohraaya nahi gaya kyunki uske liye alag aur vistrit page hain — Property Prediction Astrology aur Hindi mein संपत्ति भविष्यवाणी ज्योतिष. Yahan sirf wo hissa hai jo **aaj ke faisle** se juda hai.',
     ],
   },
   {
@@ -251,7 +252,7 @@ const V6_SECTIONS: V6Section[] = [
     paras: [
       'Chauthe bhaav ke baad sabse zyada vazan **Mangal** par hai, kyunki shastra mein wahi **bhoomi ka kaarak** hai — zameen, nirmaan aur achal sampatti.',
       'Reading mein Mangal ke teen pahlu dekhe jaate hain: **uska bal** (Shadbala se), **uski sthiti** (kaunsi rashi, kaunsa bhaav), aur **uski dasha** chal rahi hai ya nahi. Balwan Mangal ke daur mein sauda tez chalta hai; kamzor Mangal mein kaagaz aur nirmaan dono dheeme padte hain.',
-      'Ek vyavharik sanket jo aksar sach nikalta hai: **Mangal ki dasha ya antardasha mein sampatti se juda koi na koi kaam saamne aata hai** — kharid, bikri, vivad, ya marammat. Poora vishay [Mars bhoomi karaka](/blog/mars-bhoomi-karaka-property-astrology) aur Hindi mein [मंगल भूमि कारक](/blog/mars-bhoomi-karaka-property-astrology-hindi) par hai.',
+      'Ek vyavharik sanket jo aksar sach nikalta hai: **Mangal ki dasha ya antardasha mein sampatti se juda koi na koi kaam saamne aata hai** — kharid, bikri, vivad, ya marammat. Poora vishay Mars bhoomi karaka aur Hindi mein मंगल भूमि कारक par hai.',
     ],
   },
   {
@@ -259,7 +260,7 @@ const V6_SECTIONS: V6Section[] = [
     h2: 'Which planet gives property?',
     paras: [
       '**Mars (Mangal) is the main planet for property — it is the karaka of land (bhoomi), plots and construction.** It does not work alone. The 4th house lord decides whether a house comes into focus at all, Saturn (Shani) decides how long the property stays and holds value, Jupiter (Guru) widens the 4th house through its aspect, and Venus (Shukra) adds comfort and furnishing. The Moon is also a karaka of the 4th house, which is why peace at home is read from it. In practice, the planet among these whose dasha is running is the one to watch.',
-      'Each of these planets is explained in [Planets in Astrology](/learn/planets-in-astrology), and the real strength of your own Mars shows in the free reading above.',
+      'Each of these planets is explained in Planets in Astrology, and the real strength of your own Mars shows in the free reading above.',
     ],
   },
   {
@@ -289,7 +290,7 @@ const V6_SECTIONS: V6Section[] = [
       'Ye antar kam batayi jaati hai par vyavharik roop se bada hai.',
       '**Pehla ghar** prayah chauthe bhaav aur uske swami se padha jaata hai — wo sukh aur sthirta ka prashn hai. **Nivesh ke liye doosri ya teesri property** ka vishleshan alag hai; wahan ekadash bhaav (laabh), doosra bhaav (sanchay) aur aathvaan (saanjha dhan) bhi jud jaate hain.',
       'Isliye ek hi kundali "pehle ghar" ke liye anukool aur "nivesh" ke liye saamanya ho sakti hai — aur ye virodh nahi hai.',
-      'Nivesh ka poora vishleshan [Property Investment Prediction](/learn/property-investment-prediction) par hai, aur ek se zyada sampatti ka yog [कई संपत्तियों का योग](/blog/kai-sampattiyon-ka-yog) mein.',
+      'Nivesh ka poora vishleshan Property Investment Prediction par hai, aur ek se zyada sampatti ka yog कई संपत्तियों का योग mein.',
     ],
   },
   {
@@ -299,7 +300,7 @@ const V6_SECTIONS: V6Section[] = [
       'Bahut se log ye reading is umeed se lete hain ki paitrik sampatti ka uttar mil jaayega. Antar jaan lena zaroori hai.',
       '**Kharidi hui sampatti chauthe bhaav se** padhi jaati hai. **Viraasat aathve bhaav se** — kyunki aathvaan doosron ke dhan, saanjhi sampatti aur uttaradhikaar ka bhaav hai. Iske saath navam (pita) aur chautha (maa) bhi jud jaate hain, is baat par ki sampatti kis taraf se aa rahi hai.',
       'Yaani ye do alag ganana hain, aur ek hi reading mein dono ka uttar maan lena galat nishkarsh deta hai.',
-      'Viraasat ka poora vishay [पैतृक संपत्ति योग](/blog/paitrik-sampatti-yog-jyotish) par hai, aur uttaradhikaar ka vishleshan [Inheritance Wealth Prediction](/learn/inheritance-wealth-prediction) par.',
+      'Viraasat ka poora vishay पैतृक संपत्ति योग par hai, aur uttaradhikaar ka vishleshan Inheritance Wealth Prediction par.',
     ],
   },
   {
@@ -309,7 +310,7 @@ const V6_SECTIONS: V6Section[] = [
       'Ye ek gambhir prashn hai aur iska uttar dono taraf saaf hona chahiye.',
       'Jo shastra kehta hai: **chhathaa bhaav** vivad aur mukadme ka bhaav hai. Agar chauthe bhaav ka swami chhathe se juda ho, ya chauthe par kroor grahon ki bhaari drishti ho, to sampatti se jude vivad ka sanket maana jaata hai. **Rahu** ka chauthe bhaav se sambandh bhi dastaavez aur dhokhe ki taraf ishara karta hai.',
       'Jo saaf kehna chahiye: **ye kanooni salah nahi hai, aur na hi iska matlab hai ki vivad hoga hi.** Ek sanket ka matlab itna hai ki **kaagaz zyada dhyan se dekhiye** — title, mutation, encumbrance certificate, aur wakeel se jaanch.',
-      'Aur sabse zaroori: **kisi bhi jyotishiya sanket ke aadhaar par kanooni jaanch mat chhodiye.** Ye vishay [Property Dispute Prediction](/learn/property-dispute-prediction) par vistaar se hai.',
+      'Aur sabse zaroori: **kisi bhi jyotishiya sanket ke aadhaar par kanooni jaanch mat chhodiye.** Ye vishay Property Dispute Prediction par vistaar se hai.',
     ],
   },
   {
@@ -329,7 +330,7 @@ const V6_SECTIONS: V6Section[] = [
       'Ye prashn is page par bar-bar aata hai kyunki **chautha bhaav vaahan ka bhi bhaav hai** — ghar aur gaadi dono usi ke antargat aate hain.',
       'Antar itna hai ki vaahan ke liye **Shukra** ka vazan zyada hota hai (sukh-sadhan ka kaarak), jabki achal sampatti mein **Mangal** ka (bhoomi ka kaarak). Dono ke saath chauthe bhaav ka swami aur uski dasha dekhi jaati hai.',
       'Vyavharik sanket: **Shukra ki dasha ya antardasha vaahan kharid ke liye anukool maani jaati hai**, aur Mangal ki bhoomi ke liye. Agar dono ek saath chal rahe hon to wo daur dono ke liye khula rehta hai.',
-      'Gaadi ka poora vishleshan [Vehicle Purchase Prediction](/learn/vehicle-purchase-prediction) par hai aur Hindi mein [वाहन खरीद भविष्यवाणी](/blog/vahan-kharid-bhavishyavani).',
+      'Gaadi ka poora vishleshan Vehicle Purchase Prediction par hai aur Hindi mein वाहन खरीद भविष्यवाणी.',
     ],
   },
   {
@@ -339,7 +340,7 @@ const V6_SECTIONS: V6Section[] = [
       'NRI aur videsh mein bas chuke logon ka prashn alag hai, aur uska bhaav bhi alag.',
       'Videsh se juda bhaav **baarahvaan** hai (door ka sthaan, videsh, vyay) aur **navam** (lambi yatra). Videsh mein sampatti ka prashn in dono ko chauthe bhaav ke saath jod kar padha jaata hai — sirf chautha kaafi nahi.',
       'Iske saath **Rahu** ka bhi vazan hai, kyunki wo videsh aur asaamanya raston ka kaarak maana jaata hai.',
-      'Agar aapka prashn videsh mein ghar ka hai, to ye reading uska aadha hissa hi degi. Poora vishay [Foreign Property Prediction](/learn/foreign-property-prediction) par hai, aur videsh mein basne ka prashn [Foreign Settlement Calculator](/calculators/free-foreign-settlement-calculator) par — wo bhi free.',
+      'Agar aapka prashn videsh mein ghar ka hai, to ye reading uska aadha hissa hi degi. Poora vishay Foreign Property Prediction par hai, aur videsh mein basne ka prashn [Foreign Settlement Calculator](/calculators/free-foreign-settlement-calculator) par — wo bhi free.',
     ],
   },
   {
@@ -505,8 +506,8 @@ const V6_SECTIONS: V6Section[] = [
     id: 'aage-kya',
     h2: 'Reading ke baad — aage kya padhein',
     paras: [
-      '**Sidhant samajhna ho** — [Property Prediction Astrology](/learn/property-prediction-astrology), [Best time to buy property](/learn/best-time-to-buy-property), aur Hindi mein [संपत्ति भविष्यवाणी](/blog/property-prediction-astrology-hindi) tatha [क्या मेरा घर होगा](/blog/kya-mera-ghar-hoga).',
-      '**Koi khaas prashn ho** — nivesh ke liye [Property Investment Prediction](/learn/property-investment-prediction), vivad ke liye [Property Dispute Prediction](/learn/property-dispute-prediction), viraasat ke liye [Inheritance Wealth Prediction](/learn/inheritance-wealth-prediction), gaadi ke liye [Vehicle Purchase Prediction](/learn/vehicle-purchase-prediction), aur videsh ke liye [Foreign Property Prediction](/learn/foreign-property-prediction).',
+      '**Sidhant samajhna ho** — Property Prediction Astrology, Best time to buy property, aur Hindi mein संपत्ति भविष्यवाणी tatha क्या मेरा घर होगा.',
+      '**Koi khaas prashn ho** — nivesh ke liye Property Investment Prediction, vivad ke liye Property Dispute Prediction, viraasat ke liye Inheritance Wealth Prediction, gaadi ke liye Vehicle Purchase Prediction, aur videsh ke liye Foreign Property Prediction.',
       '**Muft jaanch** — [Sade Sati Calculator](/calculators/free-sade-sati-calculator), [Dasha Calculator](/calculators/free-dasha-calculator), [Graha Bal Calculator](/calculators/free-graha-bal-calculator), [Kundali Calculator](/calculators/free-janam-kundali-calculator) aur registry ke muhurat ke liye [Panchang](/panchang).',
     ],
   },
@@ -515,15 +516,6 @@ const V6_SECTIONS: V6Section[] = [
 type V6Link = { href: string; label: string; note: string };
 
 const V6_HUB_LEARN: V6Link[] = [
-  { href: '/learn/property-prediction-astrology', label: 'Property Prediction Astrology', note: 'Poora sidhant' },
-  { href: '/learn/best-time-to-buy-property', label: 'Best time to buy property', note: 'Samay ka vishleshan' },
-  { href: '/learn/property-investment-prediction', label: 'Property Investment Prediction', note: 'Nivesh ka prashn' },
-  { href: '/learn/property-dispute-prediction', label: 'Property Dispute Prediction', note: 'Vivad ke sanket' },
-  { href: '/learn/inheritance-wealth-prediction', label: 'Inheritance Wealth Prediction', note: 'Viraasat — aathvaan bhaav' },
-  { href: '/learn/vehicle-purchase-prediction', label: 'Vehicle Purchase Prediction', note: 'Vahan yog' },
-  { href: '/learn/foreign-property-prediction', label: 'Foreign Property Prediction', note: 'Videsh mein sampatti' },
-  { href: '/blog/kya-mera-ghar-hoga', label: 'क्या मेरा घर होगा', note: 'हिंदी में पूरा लेख' },
-  { href: '/blog/paitrik-sampatti-yog-jyotish', label: 'पैतृक संपत्ति योग', note: 'विरासत का योग' },
 ];
 
 const V6_HUB_CALC: V6Link[] = [
@@ -608,10 +600,12 @@ function V6Content() {
           Ye page faisle ka hai — abhi anukool hai ya nahi. Sidhant, vivad, viraasat aur nivesh ke liye alag vistrit pages hain, aur jaanch ke liye muft calculators.
         </p>
         <div className="grid gap-6 md:grid-cols-2">
+          {V6_HUB_LEARN.length > 0 && (
           <div>
             <h3 className="mb-2 pb-1.5 text-sm font-bold border-b border-[#D4AF37]/25 text-slate-200">Padhne ke liye</h3>
             <V6Hub items={V6_HUB_LEARN} />
           </div>
+          )}
           <div>
             <h3 className="mb-2 pb-1.5 text-sm font-bold border-b border-[#D4AF37]/25 text-slate-200">Muft calculators</h3>
             <V6Hub items={V6_HUB_CALC} />
@@ -729,21 +723,9 @@ export default function PropertyYogPage() {
 type PyLink = { href: string; label: string; note: string };
 
 const PY_HUB_HI: PyLink[] = [
-  { href: '/blog/property-yog-real-estate-astrology-hindi', label: 'प्रॉपर्टी योग — पूरी गाइड', note: 'यहाँ से शुरू करें' },
-  { href: '/blog/property-yogas-raj-jupiter-mars-dhana-astrology-hindi', label: 'संपत्ति योग समझें', note: 'राज योग, बृहस्पति-मंगल, धन योग' },
-  { href: '/blog/mars-bhoomi-karaka-property-astrology-hindi', label: 'मंगल — भूमि कारक', note: 'ज़मीन का असली कारक ग्रह' },
-  { href: '/blog/dasha-timing-property-buy-window-astrology-hindi', label: 'दशा और खरीद-विंडो', note: 'कब खरीदें, कब रुकें' },
-  { href: '/blog/mangal-dosh-4th-house-effects-hindi', label: 'चौथे भाव में मंगल दोष', note: 'घर, माता और उपाय' },
-  { href: '/blog/pitra-dosh-in-4th-house-hindi', label: 'चतुर्थ भाव में पितृ दोष', note: 'पैतृक संपत्ति के विवाद' },
 ];
 
 const PY_HUB_EN: PyLink[] = [
-  { href: '/blog/property-yog-real-estate-astrology', label: 'Property Yog — complete guide', note: 'The pillar' },
-  { href: '/blog/property-yogas-raj-jupiter-mars-dhana-astrology', label: 'Property Yogas explained', note: 'Raj, Jupiter-Mars, Dhana' },
-  { href: '/blog/mars-bhoomi-karaka-property-astrology', label: 'Mars as Bhoomi Karaka', note: 'The land significator' },
-  { href: '/blog/dasha-timing-property-buy-window-astrology', label: 'Dasha and your buy window', note: 'When to move, when to wait' },
-  { href: '/learn/property-prediction-astrology', label: 'Property prediction — reference', note: 'Houses, lords, yogas' },
-  { href: '/learn/vehicle-purchase-prediction', label: 'Vehicle purchase timing', note: '4th house, the other asset' },
 ];
 
 const PY_SECTIONS: { id: string; h2: string; paras: string[] }[] = [
@@ -752,7 +734,7 @@ const PY_SECTIONS: { id: string; h2: string; paras: string[] }[] = [
     h2: 'संपत्ति योग ज्योतिष — कुंडली में प्रॉपर्टी योग क्या होता है',
     paras: [
       '**संपत्ति योग वह ग्रह-संयोजन है जो अचल संपत्ति के स्वामित्व का संकेत देता है।** यह किसी एक ग्रह से नहीं बनता — यह **चतुर्थ भाव**, उसके **स्वामी**, और **मंगल** के आपसी सम्बन्ध से बनता है। चतुर्थ भाव घर, भूमि, माता और सुख का भाव है; मंगल भूमि का कारक है; और शनि उस संपत्ति के दीर्घकालिक मूल्य को तय करते हैं।',
-      'शास्त्र में जो संयोजन सबसे प्रबल माने जाते हैं वे तीन हैं। **चतुर्थेश का एकादश भाव से सम्बन्ध** — यानी घर का भाव लाभ के भाव से जुड़ जाए; यही सबसे स्पष्ट संपत्ति योग है। **गुरु की चतुर्थ भाव पर दृष्टि** — विस्तार और शुभता। और **बलवान मंगल**, विशेषकर जब वे चतुर्थ या दशम से सम्बन्धित हों। इन तीनों का शास्त्रीय विवरण [संपत्ति योग समझें — राज योग, बृहस्पति-मंगल और धन योग](/blog/property-yogas-raj-jupiter-mars-dhana-astrology-hindi) में है।',
+      'शास्त्र में जो संयोजन सबसे प्रबल माने जाते हैं वे तीन हैं। **चतुर्थेश का एकादश भाव से सम्बन्ध** — यानी घर का भाव लाभ के भाव से जुड़ जाए; यही सबसे स्पष्ट संपत्ति योग है। **गुरु की चतुर्थ भाव पर दृष्टि** — विस्तार और शुभता। और **बलवान मंगल**, विशेषकर जब वे चतुर्थ या दशम से सम्बन्धित हों। इन तीनों का शास्त्रीय विवरण संपत्ति योग समझें — राज योग, बृहस्पति-मंगल और धन योग में है।',
       'पर योग का होना अकेला काफी नहीं है, और यही वह बात है जो सबसे कम बताई जाती है: **योग को सक्रिय करने के लिए सही दशा चाहिए।** जिस कुंडली में प्रबल संपत्ति योग है पर चतुर्थेश की दशा अभी दूर है, वहाँ खरीद टल सकती है या भारी पड़ सकती है। अपनी चल रही दशा [मुफ्त दशा कैलकुलेटर](/calculators/free-dasha-calculator) से देख लीजिए — यह बीस सेकंड का काम है और खरीद के फैसले पर सीधा असर डालता है।',
     ],
   },
@@ -761,7 +743,7 @@ const PY_SECTIONS: { id: string; h2: string; paras: string[] }[] = [
     h2: 'घर खरीदने का शुभ समय — कुंडली से कैसे तय करें',
     paras: [
       'यह सवाल दो हिस्सों में बँटता है, और लोग अक्सर दूसरे हिस्से पर अटक जाते हैं। **पहला: क्या आपकी कुंडली में संपत्ति योग है?** दूसरा: **क्या अभी उसका समय है?** पहला जन्म कुंडली से तय होता है और जीवन भर एक ही रहता है; दूसरा दशा और गोचर से बदलता रहता है।',
-      'समय तय करने के लिए तीन चीजें एक साथ देखी जाती हैं। **चल रही महादशा और अंतर्दशा** — क्या चतुर्थेश, मंगल या गुरु की अवधि सक्रिय है; यह [दशा और खरीद-विंडो](/blog/dasha-timing-property-buy-window-astrology-hindi) में विस्तार से है। **शनि का गोचर** — [साढ़े साती](/calculators/free-sade-sati-calculator) के शिखर चरण में की गई बड़ी खरीद अक्सर विलंब, विवाद या मूल्य-ह्रास लाती है। और **चतुर्थ भाव की वर्तमान स्थिति** — कोई पाप ग्रह वहाँ बैठा या दृष्टि डाल रहा हो तो सावधानी।',
+      'समय तय करने के लिए तीन चीजें एक साथ देखी जाती हैं। **चल रही महादशा और अंतर्दशा** — क्या चतुर्थेश, मंगल या गुरु की अवधि सक्रिय है; यह दशा और खरीद-विंडो में विस्तार से है। **शनि का गोचर** — [साढ़े साती](/calculators/free-sade-sati-calculator) के शिखर चरण में की गई बड़ी खरीद अक्सर विलंब, विवाद या मूल्य-ह्रास लाती है। और **चतुर्थ भाव की वर्तमान स्थिति** — कोई पाप ग्रह वहाँ बैठा या दृष्टि डाल रहा हो तो सावधानी।',
       'रजिस्ट्री या गृह प्रवेश की तिथि के लिए **मुहूर्त** अलग विषय है और वह पंचांग से निकलता है, कुंडली से नहीं — शुभ तिथियाँ [पंचांग](/panchang) पर प्रतिदिन अपडेट होती हैं। पर एक बात साफ रखिए: **अच्छा मुहूर्त गलत दशा को ठीक नहीं करता।** पहले दशा देखिए, फिर मुहूर्त।',
     ],
   },
@@ -769,9 +751,9 @@ const PY_SECTIONS: { id: string; h2: string; paras: string[] }[] = [
     id: 'kaun-se-grah',
     h2: 'संपत्ति के लिए कौन से ग्रह जिम्मेदार होते हैं',
     paras: [
-      '**मंगल — भूमि कारक।** शास्त्र में भूमि का सीधा कारक मंगल हैं, और यही कारण है कि प्रॉपर्टी की हर गंभीर रीडिंग मंगल से शुरू होती है। बलवान मंगल संपत्ति देते हैं; पीड़ित मंगल संपत्ति में विवाद, सीमा-झगड़ा या जल्दबाजी का सौदा। पूरा विश्लेषण [मंगल — भूमि कारक](/blog/mars-bhoomi-karaka-property-astrology-hindi) में है।',
+      '**मंगल — भूमि कारक।** शास्त्र में भूमि का सीधा कारक मंगल हैं, और यही कारण है कि प्रॉपर्टी की हर गंभीर रीडिंग मंगल से शुरू होती है। बलवान मंगल संपत्ति देते हैं; पीड़ित मंगल संपत्ति में विवाद, सीमा-झगड़ा या जल्दबाजी का सौदा। पूरा विश्लेषण मंगल — भूमि कारक में है।',
       '**शनि — स्थायित्व और मूल्य।** शनि तय करते हैं कि संपत्ति टिकेगी और बढ़ेगी या बोझ बनेगी। **गुरु — विस्तार।** चतुर्थ भाव पर गुरु की दृष्टि बड़ा और शुभ घर देती है। **चंद्र — मानसिक सुख**, क्योंकि चतुर्थ भाव का कारक चंद्रमा भी है; इसीलिए कुछ लोगों को बड़ा घर मिलकर भी सुख नहीं मिलता।',
-      'और एक चेतावनी जो पैसे बचाती है: **पैतृक संपत्ति के विवाद अक्सर चतुर्थ भाव के पितृ दोष से जुड़े मिलते हैं** — यह [चतुर्थ भाव में पितृ दोष](/blog/pitra-dosh-in-4th-house-hindi) में खोला गया है, और उसे [मुफ्त पितृ दोष कैलकुलेटर](/calculators/free-pitra-dosh-calculator) से जाँचा जा सकता है। इसी तरह [चौथे भाव में मंगल दोष](/blog/mangal-dosh-4th-house-effects-hindi) घर की शांति पर असर डालता है — वह [मांगलिक कैलकुलेटर](/calculators/free-manglik-dosh-calculator) से मुफ्त जाँच लीजिए।',
+      'और एक चेतावनी जो पैसे बचाती है: **पैतृक संपत्ति के विवाद अक्सर चतुर्थ भाव के पितृ दोष से जुड़े मिलते हैं** — यह चतुर्थ भाव में पितृ दोष में खोला गया है, और उसे [मुफ्त पितृ दोष कैलकुलेटर](/calculators/free-pitra-dosh-calculator) से जाँचा जा सकता है। इसी तरह चौथे भाव में मंगल दोष घर की शांति पर असर डालता है — वह [मांगलिक कैलकुलेटर](/calculators/free-manglik-dosh-calculator) से मुफ्त जाँच लीजिए।',
     ],
   },
   {
@@ -788,7 +770,7 @@ const PY_SECTIONS: { id: string; h2: string; paras: string[] }[] = [
     paras: [
       'त्रिकाल वाणी **द्वारका, नई दिल्ली** से चलता है, और स्वाभाविक रूप से सबसे ज्यादा प्रॉपर्टी सवाल **दिल्ली NCR** से ही आते हैं — नोएडा एक्सटेंशन और ग्रेटर नोएडा वेस्ट के फ्लैट, गुड़गांव के नए सेक्टर, गाजियाबाद में इंदिरापुरम और राज नगर एक्सटेंशन, और दिल्ली में पैतृक मकान का बँटवारा।',
       'पर रीडिंग शहर से नहीं बदलती, और यह साफ कह देना ईमानदारी है: **कुंडली वही रहती है चाहे आप द्वारका में हों या दुबई में।** चतुर्थ भाव, मंगल और दशा — तीनों जन्म विवरण से निकलते हैं, संपत्ति के पते से नहीं। दिल्ली NCR के ग्राहक ज्यादा इसलिए हैं क्योंकि प्रैक्टिस यहीं है, इसलिए नहीं कि यहाँ की रीडिंग अलग होती है।',
-      'स्थानीय संदर्भ चाहिए तो [दिल्ली में ज्योतिषी](/astrologer-delhi) पेज पर पूरा पता, फोन और फीस है। और कीमत हर जगह एक जैसी है — **₹51**, चाहे संपत्ति दस लाख की हो या दस करोड़ की।',
+      'स्थानीय संदर्भ चाहिए तो दिल्ली में ज्योतिषी पेज पर पूरा पता, फोन और फीस है। और कीमत हर जगह एक जैसी है — **₹51**, चाहे संपत्ति दस लाख की हो या दस करोड़ की।',
     ],
   },
 ];
@@ -854,10 +836,11 @@ function PropertyHindiBlock() {
             {'मुहूर्त चिन्तामणि, अध्याय 13, श्लोक 1\nसौम्यायने ज्येष्ठतपोऽन्त्यमाधवे यात्रानिवृत्तौ नृपतेर्नवे गृहे ।\nस्यात्प्रवेशनं द्वारभमृदुध्रुवोडुभिर्जन्मर्क्षलग्नोपचयोदये स्थिरे ॥ १ ॥'}
           </p>
           <p className="text-gray-300 leading-relaxed mb-4">
-            <PyRich text="इसलिए क्रम यह रखिए: पहले ऊपर के फ़ॉर्म से अपना अनुकूल दौर देखिए, फिर रजिस्ट्री का दिन [शुभ मुहूर्त कैलकुलेटर](/calculators/free-shubh-muhurat-calculator) से चुनिए, और गृह प्रवेश के लिए ऊपर बताए महीनों को प्राथमिकता दीजिए। खरीद के समय पर पूरा लेख [Best time to buy property](/learn/best-time-to-buy-property) पर है।" k="makaan-mahina-1" />
+            <PyRich text="इसलिए क्रम यह रखिए: पहले ऊपर के फ़ॉर्म से अपना अनुकूल दौर देखिए, फिर रजिस्ट्री का दिन [शुभ मुहूर्त कैलकुलेटर](/calculators/free-shubh-muhurat-calculator) से चुनिए, और गृह प्रवेश के लिए ऊपर बताए महीनों को प्राथमिकता दीजिए। खरीद के समय पर पूरा लेख Best time to buy property पर है।" k="makaan-mahina-1" />
           </p>
         </div>
 
+        {(PY_HUB_HI.length > 0 || PY_HUB_EN.length > 0) && (<>
         <h2 className="font-serif text-2xl md:text-3xl font-bold mb-3 mt-14 text-[#D4AF37]">
           प्रॉपर्टी ज्योतिष — पूरा गाइड पढ़ें
         </h2>
@@ -875,6 +858,7 @@ function PropertyHindiBlock() {
             <PyHub items={PY_HUB_EN} />
           </div>
         </div>
+        </>)}
 
         <div className="mt-12 rounded-2xl border border-[#D4AF37]/30 bg-[#D4AF37]/5 p-6">
           <h2 className="font-serif text-xl font-bold mb-3 text-[#D4AF37]">खरीदने से पहले ये तीन मुफ्त जाँच कर लीजिए</h2>

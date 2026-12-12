@@ -1,6 +1,7 @@
 /* ═══════════════════════════════════════════════════════════════════════════
    app/services/page.tsx — the /services index
-   Version: 2.1 (19 Oct 2026) — competitor brand names removed from visible copy and FAQ schema
+   Version: 2.2 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden; "Last reviewed: May 2026" stamp removed (he never reviewed it then). Nothing else changed.
+   (previous) Version: 2.1 (19 Oct 2026) — competitor brand names removed from visible copy and FAQ schema
    (Rohiit rule 18 Oct 2026): comparison section/table now names categories, not brands.
    (previous) Version: 2.0 (06 Sep 2026)
 
@@ -600,14 +601,6 @@ const V6_HUB_CALC: SvcLink[] = [
 ];
 
 const V6_HUB_LEARN: SvcLink[] = [
-  { href: '/learn/planets-in-astrology', label: 'Planets in Astrology', note: 'Nau graha ka parichay' },
-  { href: '/learn/nakshatra-guide', label: 'Nakshatra Guide', note: 'Sattais nakshatra' },
-  { href: '/learn/mahadasha-explained', label: 'Mahadasha explained', note: 'Samay ka sidhant' },
-  { href: '/learn/shadbala-planetary-strength-vedic-astrology', label: 'Shadbala', note: 'Bal kaise naapa jaata hai' },
-  { href: '/learn/planetary-dignity-exaltation-debilitation', label: 'Uchch aur neech', note: 'Graha ki sthiti' },
-  { href: '/learn/raj-yoga', label: 'Raj Yoga', note: 'Yog ka sidhant' },
-  { href: '/learn/career-prediction-astrology', label: 'Career Prediction', note: 'Dasham bhaav' },
-  { href: '/blog/ex-back-reunion-astrology', label: 'Ex back reunion astrology', note: 'Poora vishay' },
   { href: '/founder', label: 'Rohiit Gupta ke baare mein', note: 'Framework kisne banaya' },
 ];
 
@@ -845,7 +838,7 @@ export default function ServicesPage() {
                 <span className="text-gray-400">— Chief Vedic Architect</span>
               </p>
               <p className="text-xs text-gray-500 mt-1">
-                15+ Years Vedic Study · Parashara BPHS Tradition · Last reviewed: May 2026
+                15+ Years Vedic Study · Parashara BPHS Tradition
               </p>
             </div>
             <a

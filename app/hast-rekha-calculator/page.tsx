@@ -1,7 +1,8 @@
 // ═══════════════════════════════════════════════════════════════
 // app/hast-rekha-calculator/page.tsx
 // AI HAST REKHA CALCULATOR — money page (server component)
-// Version: v3.7 (15 Nov 2026) — Radar weekly job cycle 2026-11-14 (report #15): PUSH "ai palm reading online
+// Version: v3.8 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+// (previous) Version: v3.7 (15 Nov 2026) — Radar weekly job cycle 2026-11-14 (report #15): PUSH "ai palm reading online
 //   free" and "ai se hath ki rekha kaise dekhe" already had H2s (ai-palm-reading-online, ai-palm-reading-free,
 //   ai-se-kaise-dekhe) — no new H2. +1 Hinglish FAQ (AI se haath ki rekha kaise dekhein), feeds FAQPage
 //   JSON-LD and the client accordion via FAQS. No new citation.
@@ -362,28 +363,13 @@ const FAQS = [
 type HubItem = { href: string; label: string; note: string };
 
 const HUB_LINES: HubItem[] = [
-  { href: '/blog/life-line-jeevan-rekha-meaning', label: 'Jeevan Rekha — Life Line', note: 'It is not your lifespan' },
-  { href: '/blog/fate-line-bhagya-rekha-meaning', label: 'Bhagya Rekha — Fate Line', note: 'No fate line = self-made' },
-  { href: '/blog/heart-line-hriday-rekha-meaning', label: 'Hriday Rekha — Heart Line', note: 'How you attach' },
-  { href: '/blog/head-line-mastishk-rekha-meaning', label: 'Mastishk Rekha — Head Line', note: 'Why your job may not fit' },
-  { href: '/blog/marriage-line-vivah-rekha-meaning', label: 'Vivah Rekha — Marriage Line', note: 'Two lines ≠ two marriages' },
-  { href: '/blog/sun-line-surya-rekha-meaning', label: 'Surya Rekha — Sun Line', note: 'The invisible workhorse' },
 ];
 
 const HUB_SIGNS: HubItem[] = [
-  { href: '/blog/fish-sign-machli-on-palm-meaning', label: 'Machli — Fish Sign', note: 'Most people have an island' },
-  { href: '/blog/m-sign-on-palm-meaning', label: 'The M Sign', note: 'It is not rare' },
-  { href: '/blog/trishul-sign-on-palm-meaning', label: 'Trishul Sign', note: 'An amplifier, not a promise' },
   { href: '/blog/star-triangle-square-on-palm-meaning', label: 'Star, Triangle, Square', note: 'A square forms over damage' },
-  { href: '/blog/island-cross-grille-on-palm-meaning', label: 'Island, Cross, Grille', note: 'The marks you are sold fear about' },
-  { href: '/blog/rare-auspicious-signs-on-palm', label: 'Swastik, Shankh, Chakra', note: 'The rarity paradox' },
 ];
 
 const HUB_STRUCTURE: HubItem[] = [
-  { href: '/blog/hast-rekha-gyan-samudrika-shastra-guide', label: 'The Complete Hast Rekha Guide', note: 'Start here — the pillar' },
-  { href: '/blog/mounts-on-palm-parvat-meaning', label: 'The Seven Mounts (Parvat)', note: 'Lines are verbs, mounts are nouns' },
-  { href: '/blog/which-hand-to-read-palmistry-hand-shapes', label: 'Which Hand? Hand Shapes', note: 'The reading is the difference' },
-  { href: '/blog/is-palm-reading-accurate-ai-palmistry', label: 'Is Palm Reading Accurate?', note: 'The honest answer' },
   { href: '/blog/ai-palm-reading-online-hast-rekha', label: 'How the AI Reads a Palm', note: 'What the machine actually sees' },
 ];
 
@@ -394,30 +380,14 @@ const HUB_STRUCTURE: HubItem[] = [
 // 17-19 while the English side of the same hub does fine. The Hindi content
 // was never weak — it was orphaned from the money page.
 const HUB_HINDI_LINES: HubItem[] = [
-  { href: '/blog/jeevan-rekha-life-line-matlab', label: 'जीवन रेखा', note: 'यह आपकी उम्र नहीं बताती' },
-  { href: '/blog/bhagya-rekha-fate-line-matlab', label: 'भाग्य रेखा', note: 'न होना भाग्यहीन होना नहीं' },
-  { href: '/blog/hriday-rekha-heart-line-matlab', label: 'हृदय रेखा', note: 'आप जुड़ते कैसे हैं' },
-  { href: '/blog/mastishk-rekha-head-line-matlab', label: 'मस्तिष्क रेखा', note: 'कितने नहीं, किस तरह के बुद्धिमान' },
-  { href: '/blog/vivah-rekha-marriage-line-matlab', label: 'विवाह रेखा', note: 'दो रेखाएँ दो शादियाँ नहीं' },
-  { href: '/blog/surya-rekha-sun-line-matlab', label: 'सूर्य रेखा', note: 'प्रतिभा नहीं, पहचान' },
 ];
 
 const HUB_HINDI_SIGNS: HubItem[] = [
-  { href: '/blog/hatheli-mein-machli-fish-sign-matlab', label: 'हथेली में मछली', note: 'ज़्यादातर वह द्वीप होता है' },
-  { href: '/blog/hatheli-mein-m-nishan-matlab', label: 'हथेली में M का निशान', note: 'यह दुर्लभ नहीं है' },
-  { href: '/blog/hatheli-mein-trishul-matlab', label: 'हथेली में त्रिशूल', note: 'वादा नहीं, प्रवर्धक' },
   { href: '/blog/tara-tribhuj-chaturbhuj-palm-matlab', label: 'तारा, त्रिभुज, चतुर्भुज', note: 'चतुर्भुज क्षति के ऊपर बनता है' },
-  { href: '/blog/dweep-cross-grille-palm-matlab', label: 'द्वीप, क्रॉस, जाल', note: 'जिनसे आपको डराया जाता है' },
-  { href: '/blog/hatheli-ke-durlabh-shubh-chihn-matlab', label: 'स्वस्तिक, शंख, चक्र', note: 'दुर्लभता का विरोधाभास' },
 ];
 
 const HUB_HINDI_STRUCTURE: HubItem[] = [
-  { href: '/blog/hast-rekha-gyan-samudrik-shastra-margdarshika', label: 'संपूर्ण हस्त रेखा ज्ञान', note: 'यहाँ से शुरू करें — पिलर' },
-  { href: '/blog/hatheli-ke-saat-parvat-matlab', label: 'हथेली के सात पर्वत', note: 'पर्वत तय करते हैं रेखाएँ क्या कर सकती हैं' },
-  { href: '/blog/kaun-sa-haath-dekhein-palmistry', label: 'कौन सा हाथ देखें?', note: 'असली रीडिंग अंतर में है' },
-  { href: '/blog/kya-hast-rekha-sach-hai', label: 'क्या हस्त रेखा सच होती है?', note: 'ईमानदार जवाब' },
   { href: '/blog/ai-hast-rekha-reading-online', label: 'AI हस्त रेखा रीडिंग ऑनलाइन', note: 'मशीन असल में क्या देखती है' },
-  { href: '/blog/hast-rekha-near-me-online-hindi', label: 'हस्त रेखा मेरे पास', note: 'ऑनलाइन पाल्मिस्ट्री' },
 ];
 
 // ── v2.0 Hindi content sections ────────────────────────────────────
@@ -433,8 +403,8 @@ const HINDI_SECTIONS: HiSection[] = [
     h2: 'हाथ की रेखा कैसे देखें — चरण दर चरण',
     paras: [
       'हाथ पढ़ना सीखने के लिए किसी गुरु की जरूरत नहीं — क्रम की जरूरत है। यही क्रम गलत होने से ज्यादातर लोग गलत नतीजे पर पहुँचते हैं।',
-      '**पहला कदम:** प्राकृतिक रोशनी में बैठिए, दोनों हथेलियाँ खोलिए, हल्का सा मोड़ रखिए — पूरी तरह तानिए मत, वरना छोटी रेखाएँ खिंचकर गायब हो जाती हैं। **दूसरा:** पहले अपना **निष्क्रिय हाथ** देखिए (जिससे आप नहीं लिखते) — यह जन्मजात प्रवृत्ति दिखाता है। **तीसरा:** अब **सक्रिय हाथ** देखिए और अंतर नोट कीजिए; [असली रीडिंग दोनों के अंतर में है](/blog/kaun-sa-haath-dekhein-palmistry), किसी एक हाथ में नहीं।',
-      '**चौथा:** छह मुख्य रेखाएँ पहचानिए — [जीवन](/blog/jeevan-rekha-life-line-matlab), [मस्तिष्क](/blog/mastishk-rekha-head-line-matlab), [हृदय](/blog/hriday-rekha-heart-line-matlab), [भाग्य](/blog/bhagya-rekha-fate-line-matlab), [सूर्य](/blog/surya-rekha-sun-line-matlab) और [विवाह रेखा](/blog/vivah-rekha-marriage-line-matlab)। **पाँचवाँ:** हाथ मोड़कर [सात पर्वतों](/blog/hatheli-ke-saat-parvat-matlab) के उभार देखिए। **छठा, और सबसे जरूरी:** रेखा और पर्वत **साथ** पढ़िए — अकेली रेखा अधूरी जानकारी है।',
+      '**पहला कदम:** प्राकृतिक रोशनी में बैठिए, दोनों हथेलियाँ खोलिए, हल्का सा मोड़ रखिए — पूरी तरह तानिए मत, वरना छोटी रेखाएँ खिंचकर गायब हो जाती हैं। **दूसरा:** पहले अपना **निष्क्रिय हाथ** देखिए (जिससे आप नहीं लिखते) — यह जन्मजात प्रवृत्ति दिखाता है। **तीसरा:** अब **सक्रिय हाथ** देखिए और अंतर नोट कीजिए; असली रीडिंग दोनों के अंतर में है, किसी एक हाथ में नहीं।',
+      '**चौथा:** छह मुख्य रेखाएँ पहचानिए — जीवन, मस्तिष्क, हृदय, भाग्य, सूर्य और विवाह रेखा। **पाँचवाँ:** हाथ मोड़कर सात पर्वतों के उभार देखिए। **छठा, और सबसे जरूरी:** रेखा और पर्वत **साथ** पढ़िए — अकेली रेखा अधूरी जानकारी है।',
     ],
   },
   {
@@ -479,7 +449,7 @@ const HINDI_SECTIONS: HiSection[] = [
     paras: [
       'हमने पूरी **संपूर्ण हस्त रेखा ज्ञान** मार्गदर्शिका एक PDF में रख दी है — मुफ्त, बिना ईमेल माँगे, बिना साइनअप। इसमें दो चित्र हैं (छह रेखाएँ और सात पर्वत, हिंदी में लेबल किए हुए), हर रेखा का ईमानदार अर्थ, चिह्नों की तालिका जिसमें "प्रचलित डर" और "ईमानदार अर्थ" अलग-अलग कॉलम में हैं, हाथ पढ़ने की छह-चरण विधि, और वह सूची जो हस्त रेखा **नहीं** बता सकती।',
       '**यह PDF क्यों बनाई गई:** इंटरनेट पर "हस्त रेखा PDF" खोजने पर जो मिलता है वह ज्यादातर बीस साल पुरानी स्कैन की हुई किताबें हैं, जिनमें आधी बातें डर बेचने वाली हैं और कोई नहीं बताता कि हथेली क्या नहीं बता सकती। यह मार्गदर्शिका वही अंतर भरती है — और यह **निःशुल्क है, साझा की जा सकती है, बेचने के लिए नहीं।**',
-      'पूरा हस्त रेखा ज्ञान लेख के रूप में पढ़ना हो तो [संपूर्ण हस्त रेखा ज्ञान — समुद्रिक शास्त्र की मार्गदर्शिका](/blog/hast-rekha-gyan-samudrik-shastra-margdarshika) पर है, और अंग्रेज़ी में [The Complete Hast Rekha Guide](/blog/hast-rekha-gyan-samudrika-shastra-guide) पर।',
+      'पूरा हस्त रेखा ज्ञान लेख के रूप में पढ़ना हो तो संपूर्ण हस्त रेखा ज्ञान — समुद्रिक शास्त्र की मार्गदर्शिका पर है, और अंग्रेज़ी में The Complete Hast Rekha Guide पर।',
     ],
   },
   {
@@ -488,7 +458,7 @@ const HINDI_SECTIONS: HiSection[] = [
     paras: [
       'पहले वह बात जो इस सवाल का असली जवाब है: **कोई एक "भाग्यशाली रेखा" नहीं होती।** शुभता किसी एक रेखा के होने से नहीं, बल्कि **रेखा और पर्वत के मेल** से बनती है — और यही वजह है कि दो लोगों की एक जैसी दिखने वाली रेखा का अर्थ अलग हो सकता है।',
       'फिर भी परंपरा में जिन संयोजनों को शुभ माना जाता है वे ये हैं: **स्पष्ट और अटूट भाग्य रेखा** के साथ उभरा हुआ शनि पर्वत — दिशा जल्दी तय होना; **मजबूत सूर्य रेखा** के साथ उभरा सूर्य पर्वत — काम को पहचान मिलना; **गहरी जीवन रेखा** के साथ भरा हुआ शुक्र पर्वत — स्थिर ऊर्जा और सहनशक्ति; और [चतुर्भुज या त्रिभुज का चिह्न](/blog/tara-tribhuj-chaturbhuj-palm-matlab), जिनमें चतुर्भुज विशेष रूप से रक्षा-चिह्न माना जाता है।',
-      'और सबसे बड़ी गलतफहमी: **मछली का निशान।** यह सबसे ज्यादा खोजा जाने वाला "शुभ चिह्न" है, पर व्यवहार में जिसे लोग मछली समझते हैं वह अक्सर **द्वीप** होता है — और उसका अर्थ लगभग उल्टा है। फर्क कैसे पहचानें, यह [हथेली में मछली का निशान](/blog/hatheli-mein-machli-fish-sign-matlab) में साफ किया गया है।',
+      'और सबसे बड़ी गलतफहमी: **मछली का निशान।** यह सबसे ज्यादा खोजा जाने वाला "शुभ चिह्न" है, पर व्यवहार में जिसे लोग मछली समझते हैं वह अक्सर **द्वीप** होता है — और उसका अर्थ लगभग उल्टा है। फर्क कैसे पहचानें, यह हथेली में मछली का निशान में साफ किया गया है।',
     ],
   },
   {
@@ -496,8 +466,8 @@ const HINDI_SECTIONS: HiSection[] = [
     h2: 'गरीबी हस्त रेखा — कौन सी रेखा बुरा संकेत मानी जाती है',
     paras: [
       'यह सवाल बहुत खोजा जाता है, और इसका ईमानदार जवाब असहज करने वाला है: **हथेली पर "गरीबी रेखा" नाम की कोई रेखा नहीं होती।** न शास्त्र में, न व्यवहार में। यह शब्द इंटरनेट पर बना है और लगभग हमेशा किसी उपाय, रत्न या पूजा बेचने से ठीक पहले इस्तेमाल होता है।',
-      'जो चीजें परंपरा में **आर्थिक अस्थिरता** से जोड़ी जाती हैं वे रेखाएँ नहीं, स्थितियाँ हैं: **भाग्य रेखा का बार-बार टूटना** — करियर में बदलाव और आय की अनियमितता; **सपाट शुक्र और बुध पर्वत** — ऊर्जा और व्यापार-बुद्धि दोनों कमजोर; और [जाल (grille) का चिह्न](/blog/dweep-cross-grille-palm-matlab) जब वह धन से जुड़े पर्वत पर हो। पर ध्यान दीजिए — **इनमें से कोई भी गरीबी की भविष्यवाणी नहीं है।** ये प्रवृत्ति के संकेत हैं, नतीजे के नहीं।',
-      'और वह बात जो इस पूरे डर को खत्म कर देती है: **भाग्य रेखा का न होना गरीबी का चिह्न नहीं है** — यह अक्सर **स्वनिर्मित व्यक्ति** का चिह्न होता है, जिसे रास्ता बना-बनाया नहीं मिला। बहुत से अत्यंत सफल लोगों की भाग्य रेखा नहीं होती। पूरा तर्क [भाग्य रेखा का मतलब](/blog/bhagya-rekha-fate-line-matlab) में है, और यह सवाल कि यह सब सच भी है या नहीं, [क्या हस्त रेखा सच होती है?](/blog/kya-hast-rekha-sach-hai) में ईमानदारी से लिया गया है।',
+      'जो चीजें परंपरा में **आर्थिक अस्थिरता** से जोड़ी जाती हैं वे रेखाएँ नहीं, स्थितियाँ हैं: **भाग्य रेखा का बार-बार टूटना** — करियर में बदलाव और आय की अनियमितता; **सपाट शुक्र और बुध पर्वत** — ऊर्जा और व्यापार-बुद्धि दोनों कमजोर; और जाल (grille) का चिह्न जब वह धन से जुड़े पर्वत पर हो। पर ध्यान दीजिए — **इनमें से कोई भी गरीबी की भविष्यवाणी नहीं है।** ये प्रवृत्ति के संकेत हैं, नतीजे के नहीं।',
+      'और वह बात जो इस पूरे डर को खत्म कर देती है: **भाग्य रेखा का न होना गरीबी का चिह्न नहीं है** — यह अक्सर **स्वनिर्मित व्यक्ति** का चिह्न होता है, जिसे रास्ता बना-बनाया नहीं मिला। बहुत से अत्यंत सफल लोगों की भाग्य रेखा नहीं होती। पूरा तर्क भाग्य रेखा का मतलब में है, और यह सवाल कि यह सब सच भी है या नहीं, क्या हस्त रेखा सच होती है? में ईमानदारी से लिया गया है।',
     ],
   },
 
@@ -521,7 +491,7 @@ const HINDI_SECTIONS: HiSection[] = [
       'सीधा नियम — **पुरुष का दायाँ, स्त्री का बायाँ**, यही परंपरा में मुख्य हाथ माना गया है।',
       'शास्त्रीय आधार ग्रंथ हस्तसंजीवनम् का श्लोक है — *वामभागे तु नारीणां दक्षिणे पुरुषस्य च* (३.१.६): स्त्री का बायाँ, पुरुष का दायाँ। हमारी रिपोर्ट इसी नियम से मुख्य हाथ चुनती है।',
       'दोनों हाथ भेज सकते हैं तो और अच्छा — तुलना से यह पता चलता है कि जन्म की स्थिति और आज की स्थिति में कितना फ़र्क़ आया है।',
-      'यह विषय पूरा [कौन सा हाथ देखें](/blog/kaun-sa-haath-dekhein-palmistry) और [Which hand to read](/blog/which-hand-to-read-palmistry-hand-shapes) में खोला गया है।',
+      'यह विषय पूरा कौन सा हाथ देखें और Which hand to read में खोला गया है।',
     ],
   },
   {
@@ -671,7 +641,7 @@ const HINDI_SECTIONS: HiSection[] = [
       'यह बताना ज़रूरी है, क्योंकि इसी से पता चलता है कि यह अनुमान है या परंपरा।',
       '**सामुद्रिक शास्त्र** भारतीय परंपरा का वह अंग है जो शरीर के चिह्नों से स्वभाव और जीवन-दिशा पढ़ता है — हथेली उसका सबसे विस्तृत हिस्सा है। इसमें छह मुख्य रेखाएँ, सात पर्वत, और उन पर पड़ने वाले चिह्न आते हैं।',
       'हर पर्वत एक ग्रह से जुड़ा है — गुरु से ज्ञान और नेतृत्व, शनि से अनुशासन, सूर्य से यश, बुध से बुद्धि और व्यापार, मंगल से साहस, शुक्र से प्रेम, चंद्र से कल्पना। **यही जोड़ हस्तरेखा को ज्योतिष से जोड़ता है।**',
-      'पूरा शास्त्रीय आधार [हस्त रेखा ज्ञान — सामुद्रिक शास्त्र मार्गदर्शिका](/blog/hast-rekha-gyan-samudrik-shastra-margdarshika) में है और अंग्रेज़ी में [Samudrika Shastra guide](/blog/hast-rekha-gyan-samudrika-shastra-guide) पर।',
+      'पूरा शास्त्रीय आधार हस्त रेखा ज्ञान — सामुद्रिक शास्त्र मार्गदर्शिका में है और अंग्रेज़ी में Samudrika Shastra guide पर।',
     ],
   },
   {
@@ -681,7 +651,7 @@ const HINDI_SECTIONS: HiSection[] = [
       'यह प्रश्न जायज़ है और इसका उत्तर टालना नहीं चाहिए।',
       'जो परंपरा कहती है: हथेली की रेखाएँ **स्वभाव और प्रवृत्ति** दिखाती हैं — आप दबाव में कैसे चलते हैं, निर्णय कैसे लेते हैं, ऊर्जा किस तरफ़ जाती है। इस स्तर पर लोग प्रायः अपने आप को पहचान लेते हैं, और यही इसकी असली उपयोगिता है।',
       'जो इससे आगे का दावा है वह टिकता नहीं: कोई निश्चित घटना, कोई तारीख़, कोई ऐसा उत्तर जिसे बदला न जा सके।',
-      'और एक बात जो परंपरा स्वयं कहती है — **रेखाएँ बदलती हैं।** यदि सब कुछ तय होता तो वे बदलतीं क्यों? पूरा विषय [क्या हस्त रेखा सच है](/blog/kya-hast-rekha-sach-hai) और [Is palm reading accurate](/blog/is-palm-reading-accurate-ai-palmistry) पर है।',
+      'और एक बात जो परंपरा स्वयं कहती है — **रेखाएँ बदलती हैं।** यदि सब कुछ तय होता तो वे बदलतीं क्यों? पूरा विषय क्या हस्त रेखा सच है और Is palm reading accurate पर है।',
     ],
   },
   {
@@ -713,7 +683,7 @@ const HINDI_SECTIONS: HiSection[] = [
       'यहाँ भी नियम वही हैं, पर कुछ व्यावहारिक बातें अलग हैं।',
       '**मुख्य हाथ दायाँ** माना जाता है परंपरा में। और पुरुषों की हथेली प्रायः सख़्त होती है, इसलिए रेखाएँ गहरी पर कम संख्या में दिखती हैं।',
       'काम की वजह से घिसी हथेली में मुख्य रेखाएँ तो दिखती हैं पर बारीक चिह्न दब जाते हैं। ऐसे में ऊपर दिया गया तरीक़ा — हाथ धोकर, थोड़ी नमी के साथ, आराम की स्थिति में — फ़र्क़ डालता है।',
-      'ध्यान देने योग्य पर्वत: **मंगल** (साहस और प्रतिस्पर्धा), **गुरु** (नेतृत्व) और **सूर्य** (यश)। इनका उभार करियर से जुड़े प्रश्नों में सबसे ज़्यादा बोलता है। पर्वतों का पूरा विषय [हथेली के पर्वत](/blog/mounts-on-palm-parvat-meaning) में है।',
+      'ध्यान देने योग्य पर्वत: **मंगल** (साहस और प्रतिस्पर्धा), **गुरु** (नेतृत्व) और **सूर्य** (यश)। इनका उभार करियर से जुड़े प्रश्नों में सबसे ज़्यादा बोलता है। पर्वतों का पूरा विषय हथेली के पर्वत में है।',
     ],
   },
 
@@ -725,7 +695,7 @@ const HINDI_SECTIONS: HiSection[] = [
       'यह सबसे ज़्यादा खोजे जाने वाले प्रश्नों में है, और शास्त्र में इसका उत्तर एक रेखा में नहीं — तीन जगह मिलकर है।',
       '**सूर्य रेखा** — यश, पहचान और उससे आने वाला धन। गहरी और सीधी सूर्य रेखा को धन के लिए सबसे शुभ माना गया है। **भाग्य रेखा** — जीवन की स्थिरता और कर्म से आने वाला फल।',
       '**बुध पर्वत** — व्यापार, गणना और सौदे की क्षमता। उभरा हुआ बुध पर्वत व्यापार से धन का संकेत माना जाता है। साथ में कनिष्ठा उँगली के नीचे की छोटी खड़ी रेखाएँ, जिन्हें कुछ परंपराएँ धन-रेखा कहती हैं।',
-      'और एक ज़रूरी सुधार: **कोई एक "धन रेखा" नहीं होती जिसके होने भर से पैसा आ जाए।** जो साइट एक रेखा दिखाकर करोड़पति बता दे, वह चलन बेच रही है। विस्तार से [सूर्य रेखा का मतलब](/blog/surya-rekha-sun-line-matlab) और [भाग्य रेखा](/blog/bhagya-rekha-fate-line-matlab) में।',
+      'और एक ज़रूरी सुधार: **कोई एक "धन रेखा" नहीं होती जिसके होने भर से पैसा आ जाए।** जो साइट एक रेखा दिखाकर करोड़पति बता दे, वह चलन बेच रही है। विस्तार से सूर्य रेखा का मतलब और भाग्य रेखा में।',
     ],
   },
   {
@@ -735,7 +705,7 @@ const HINDI_SECTIONS: HiSection[] = [
       '"Free online palm reading for marriage" बहुत खोजा जाता है, इसलिए यह बताना ज़रूरी है कि हथेली इसमें कितना देती है।',
       '**विवाह रेखा** कनिष्ठा उँगली के नीचे, हृदय रेखा के ऊपर की छोटी आड़ी रेखा है। उसकी लंबाई, गहराई और उसका सिरा — तीनों देखे जाते हैं। साथ में **शुक्र पर्वत**, जो प्रेम और आकर्षण का पर्वत है।',
       'जो हथेली देती है: रिश्तों में आपका **स्वभाव** — आप जल्दी जुड़ते हैं या समय लेते हैं, टकराव में क्या करते हैं, और साथ निभाने की प्रवृत्ति कैसी है।',
-      'जो हथेली **नहीं** देती: शादी कब होगी। **समय का प्रश्न कुंडली का है, हथेली का नहीं** — और उसके लिए जन्म समय चाहिए। वह जाँच [शादी कब होगी](/calculators/free-shadi-kab-hogi-calculator) पर मुफ़्त है। रेखा का पूरा विषय [विवाह रेखा](/blog/vivah-rekha-marriage-line-matlab) में।',
+      'जो हथेली **नहीं** देती: शादी कब होगी। **समय का प्रश्न कुंडली का है, हथेली का नहीं** — और उसके लिए जन्म समय चाहिए। वह जाँच [शादी कब होगी](/calculators/free-shadi-kab-hogi-calculator) पर मुफ़्त है। रेखा का पूरा विषय विवाह रेखा में।',
       'ग्रंथ हस्तसंजीवनम् का नियम भी जान लीजिए: **स्त्री-रेखा बाएँ हाथ में** देखी जाती है (३.६.१९), और आयु रेखा व कनिष्ठा के बीच किनारे से आती जितनी रेखाएँ, उतने जीवनसाथी का योग (३.६.२०)। ₹51 की रिपोर्ट यह गिनने का तरीका और हर गिनती का फल देती है; जन्म समय दें तो उसी रिपोर्ट में शादी का समय भी — कुंडली से।',
     ],
   },
@@ -757,7 +727,7 @@ const HINDI_SECTIONS: HiSection[] = [
       '**संतान** — विवाह रेखा से ऊपर उठने वाली बारीक खड़ी रेखाएँ परंपरा में संतान से जोड़ी जाती हैं। पर यह हस्तरेखा का सबसे विवादित हिस्सा है और अलग-अलग परंपराएँ अलग कहती हैं। **इसे संकेत मानिए, गिनती नहीं।**',
       'हमारी रिपोर्ट जिस ग्रंथ पर चलती है, उस **हस्तसंजीवनम्** का नियम अलग है: **अँगूठे की जड़ से कलाई (मणिबंध) की ओर** जितनी रेखाएँ, उतनी संतान का योग (३.६.४)। रिपोर्ट यही नियम, गिनने का तरीका और श्लोक देती है — और साफ लिखती है कि यह गर्भ में लिंग बताना नहीं है (PC-PNDT Act 1994)। **विद्या** पर ग्रंथ कहता है: लंबी अनामिका वाला विद्या-भोगी (३.२.९)।',
       '**विद्या** — मस्तिष्क रेखा सबसे ज़्यादा बोलती है। लंबी और सीधी मस्तिष्क रेखा विश्लेषण और गणित की ओर, झुकी हुई कल्पना और कला की ओर। साथ में **बुध पर्वत** और गुरु पर्वत।',
-      'दोनों प्रश्नों के लिए कुंडली अधिक स्पष्ट उत्तर देती है — संतान के लिए [Santan Yog Calculator](/calculators/free-santan-yog-calculator), और शिक्षा के लिए [Education Prediction](/learn/education-prediction-astrology). दोनों मुफ़्त।',
+      'दोनों प्रश्नों के लिए कुंडली अधिक स्पष्ट उत्तर देती है — संतान के लिए [Santan Yog Calculator](/calculators/free-santan-yog-calculator), और शिक्षा के लिए Education Prediction. दोनों मुफ़्त।',
     ],
   },
   {
@@ -767,7 +737,7 @@ const HINDI_SECTIONS: HiSection[] = [
       'हथेली में करियर का प्रश्न मुख्यतः दो जगह से पढ़ा जाता है।',
       '**भाग्य रेखा** — हथेली के बीच से ऊपर जाने वाली रेखा। उसका आरंभ बिंदु बहुत कुछ बताता है: जीवन रेखा से निकले तो अपने प्रयास से बना करियर, चंद्र पर्वत से निकले तो दूसरों के सहयोग और सार्वजनिक कार्य से।',
       '**गुरु और मंगल पर्वत** — नेतृत्व और प्रतिस्पर्धा। उभरा गुरु पर्वत प्रबंधन और मार्गदर्शन की ओर, उभरा मंगल तकनीकी और प्रतिस्पर्धी क्षेत्रों की ओर।',
-      'और यहाँ भी वही सीमा: **कौन सी नौकरी और कब — यह हथेली नहीं बताती।** वह दशम भाव और दशा का प्रश्न है। [Career Prediction Astrology](/learn/career-prediction-astrology) पर पूरा विषय है।',
+      'और यहाँ भी वही सीमा: **कौन सी नौकरी और कब — यह हथेली नहीं बताती।** वह दशम भाव और दशा का प्रश्न है। Career Prediction Astrology पर पूरा विषय है।',
     ],
   },
   {
@@ -881,7 +851,7 @@ const HINDI_SECTIONS: HiSection[] = [
       '"हस्तरेखाविद near me" और "Best palmist in Noida" जैसी खोजें बहुत होती हैं, इसलिए इस पर ईमानदार होना चाहिए।',
       '**घर बैठे, बिना अपॉइंटमेंट** — त्रिकाल वाणी की रीडिंग वही शास्त्रीय हस्तसंजीवनम् है, चाहे आप द्वारका में हों या नोएडा, गुड़गांव, गाज़ियाबाद में। और आमने-सामने बात करनी हो तो रोहित गुप्ता से व्यक्तिगत परामर्श भी।',
       'जो यह देता है: **कहीं से भी, ₹51 में, और हर निष्कर्ष के साथ उसका आधार लिखा हुआ** — घर, नौकरी-बिज़नेस, पढ़ाई, विवाह-योग, संतान-योग और आने वाले शुभ वर्ष।',
-      'और यदि किसी के पास जा रहे हैं तो एक सलाह: **जो आयु या मृत्यु बताए, या डर दिखाकर महँगा उपाय बेचे — वहाँ से उठ जाइए।** यह विषय [हस्त रेखा near me](/blog/hast-rekha-near-me-online) पर विस्तार से है।',
+      'और यदि किसी के पास जा रहे हैं तो एक सलाह: **जो आयु या मृत्यु बताए, या डर दिखाकर महँगा उपाय बेचे — वहाँ से उठ जाइए।** यह विषय हस्त रेखा near me पर विस्तार से है।',
     ],
   },
   {
@@ -908,8 +878,8 @@ const HINDI_SECTIONS: HiSection[] = [
     id: 'aage-kya',
     h2: 'आगे क्या पढ़ें',
     paras: [
-      '**अंग्रेज़ी में हर रेखा** — [Life line](/blog/life-line-jeevan-rekha-meaning), [Head line](/blog/head-line-mastishk-rekha-meaning), [Heart line](/blog/heart-line-hriday-rekha-meaning), [Fate line](/blog/fate-line-bhagya-rekha-meaning), [Sun line](/blog/sun-line-surya-rekha-meaning), [Marriage line](/blog/marriage-line-vivah-rekha-meaning)।',
-      '**चिह्न और पर्वत** — [मछली का चिह्न](/blog/fish-sign-machli-on-palm-meaning), [M का निशान](/blog/m-sign-on-palm-meaning), [त्रिशूल](/blog/trishul-sign-on-palm-meaning), [तारा, त्रिभुज, चतुर्भुज](/blog/tara-tribhuj-chaturbhuj-palm-matlab), [द्वीप, क्रॉस, ग्रिल](/blog/dweep-cross-grille-palm-matlab), [हथेली के पर्वत](/blog/mounts-on-palm-parvat-meaning)।',
+      '**अंग्रेज़ी में हर रेखा** — Life line, Head line, Heart line, Fate line, Sun line, Marriage line।',
+      '**चिह्न और पर्वत** — मछली का चिह्न, M का निशान, त्रिशूल, [तारा, त्रिभुज, चतुर्भुज](/blog/tara-tribhuj-chaturbhuj-palm-matlab), द्वीप, क्रॉस, ग्रिल, हथेली के पर्वत।',
       '**मुफ़्त जाँच** — [Kundali Calculator](/calculators/free-janam-kundali-calculator), [Dasha Calculator](/calculators/free-dasha-calculator), [शादी कब होगी](/calculators/free-shadi-kab-hogi-calculator), [Santan Yog](/calculators/free-santan-yog-calculator), और [Swapna Shastra](/swapna) — सपनों का विश्लेषण।',
     ],
   },
@@ -934,7 +904,7 @@ const HINDI_SECTIONS: HiSection[] = [
     h2: "Indian Palm Reading Free — Samudrik Shastra, Not Western Palmistry",
     paras: [
       "**Indian palm reading is Samudrik Shastra** — the classical Indian tradition that reads the hand through six lines and seven mounts, each mount tied to a graha (Guru, Shani, Surya, Budh, Shukra, Mangal, Chandra). That planetary link is what separates it from Western palmistry, which grew from Greek and European sources and does not connect the hand to Jyotish. It is also why an Indian reading can be cross-checked against the birth chart.",
-      "What is free here: every line-by-line and sign-by-sign guide on this page and in the hub below, in Hindi and English, plus the downloadable PDF guide. What costs ₹51 is the personal reading of **your** photo — four main lines read by Hastasanjeevanam, the 7 planet seats, remedies and a PDF. The classical basis is set out in the [Samudrika Shastra guide](/blog/hast-rekha-gyan-samudrika-shastra-guide).",
+      "What is free here: every line-by-line and sign-by-sign guide on this page and in the hub below, in Hindi and English, plus the downloadable PDF guide. What costs ₹51 is the personal reading of **your** photo — four main lines read by Hastasanjeevanam, the 7 planet seats, remedies and a PDF. The classical basis is set out in the Samudrika Shastra guide.",
     ],
   },
   {
@@ -958,7 +928,7 @@ const HINDI_SECTIONS: HiSection[] = [
     h2: "AI Palm Reading Free — Can a General AI Chatbot Read Your Palm Instead?",
     paras: [
       "A general AI chatbot will look at a palm photo you upload and talk about it for free, and it writes fluently. What it does not have is a fixed classical rulebook: it blends Samudrik Shastra, Western palmistry and guesswork, so the same photo sent twice can come back with two different readings. This page works the other way — every line in your photo is **measured**, matched to a numbered shloka of Hastasanjeevanam, and the same hand always gets the same report.",
-      "What is free here, honestly: the photo guide, every line-by-line and sign-by-sign article and the PDF guide. The personal reading of **your** photo — four main lines, the 7 planet seats (graha-sthaan), 3 BPHS remedies and a PDF — is ₹51. Take the photo with the guided camera above, or pick one from your gallery if the camera will not open. What the engine can and cannot see is in [How the AI reads a palm](/blog/ai-palm-reading-online-hast-rekha) and [Is palm reading accurate?](/blog/is-palm-reading-accurate-ai-palmistry)",
+      "What is free here, honestly: the photo guide, every line-by-line and sign-by-sign article and the PDF guide. The personal reading of **your** photo — four main lines, the 7 planet seats (graha-sthaan), 3 BPHS remedies and a PDF — is ₹51. Take the photo with the guided camera above, or pick one from your gallery if the camera will not open. What the engine can and cannot see is in [How the AI reads a palm](/blog/ai-palm-reading-online-hast-rekha) and Is palm reading accurate?",
     ],
   },
   {
@@ -966,7 +936,7 @@ const HINDI_SECTIONS: HiSection[] = [
     h2: "Free Online Palm Reading for Marriage — What the Palm Shows and What It Cannot",
     paras: [
       "The palm can show **marriage yoga**, not a wedding date. The short lines that enter from the edge of the hand below the little finger are read as the yoga of a life partner, and the ₹51 report reads them from your photo with the verse beside them. **When** you will marry is a timing question for the birth chart: the 7th house (spouse and partnership), Shukra, Guru and your running Vimshottari dasha. That timing check is free, and it needs your birth time, not your palm.",
-      "Use the free [Shaadi Kab Hogi calculator](/calculators/free-shadi-kab-hogi-calculator) for timing, the [Love or Arranged Marriage Calculator](/calculators/free-love-or-arranged-marriage-calculator) for the kind of match, and [Kundali Milan](/kundali-milan) when there is a specific proposal — a palm reads one hand and cannot compare two people. Add birth time and place in the form above and the ₹51 report puts both together: marriage yoga from the hand, marriage timing from your Kundali, each clearly labelled. The line itself is explained in [Marriage line meaning](/blog/marriage-line-vivah-rekha-meaning).",
+      "Use the free [Shaadi Kab Hogi calculator](/calculators/free-shadi-kab-hogi-calculator) for timing, the [Love or Arranged Marriage Calculator](/calculators/free-love-or-arranged-marriage-calculator) for the kind of match, and [Kundali Milan](/kundali-milan) when there is a specific proposal — a palm reads one hand and cannot compare two people. Add birth time and place in the form above and the ₹51 report puts both together: marriage yoga from the hand, marriage timing from your Kundali, each clearly labelled. The line itself is explained in Marriage line meaning.",
     ],
   },
   {
@@ -975,7 +945,7 @@ const HINDI_SECTIONS: HiSection[] = [
     paras: [
       "Varahamihira’s Brihat Samhita gives the body-signs of men in adhyaya 67 (purush lakshan) and of women in adhyaya 69 (kanya lakshan), yet for one rising line it names both. Verse 69.12 says a line that rises from the wrist (manibandh) to the middle finger on a woman’s palm — or a line rising upward on the sole of the foot — or the same on a man, is for **rajya-sukh** — comfort and standing. So for this line the reading is the same for female and male; only the leading hand differs.",
       "बृहत्संहिता, अध्याय 69, श्लोक 12 — मध्यांगुलिं या मणिबन्धनोत्था रेखा गता पाणितले अंगनायाः । ऊर्ध्वस्थिता पादतलेऽथवा या पुंसोऽथवा राज्यसुखाय सा स्यात् ।",
-      "For a female palm send the left hand, for a male palm the right — both if you can — in the camera box above. A woman’s hand is not read only for marriage here: home, work, studies and the 7 planet seats are read the same for everyone. More in [Which hand to read](/blog/which-hand-to-read-palmistry-hand-shapes) and [Fate line meaning](/blog/fate-line-bhagya-rekha-meaning).",
+      "For a female palm send the left hand, for a male palm the right — both if you can — in the camera box above. A woman’s hand is not read only for marriage here: home, work, studies and the 7 planet seats are read the same for everyone. More in Which hand to read and Fate line meaning.",
     ],
   },
 ];
@@ -1467,6 +1437,7 @@ export default function HastRekhaPage() {
         </p>
 
         <div className="grid gap-8 md:grid-cols-3">
+          {HUB_LINES.length > 0 && (
           <div>
             <h3
               className="mb-3 border-b pb-2 font-serif text-base font-bold text-slate-200"
@@ -1476,6 +1447,7 @@ export default function HastRekhaPage() {
             </h3>
             <HubList items={HUB_LINES} />
           </div>
+          )}
           <div>
             <h3
               className="mb-3 border-b pb-2 font-serif text-base font-bold text-slate-200"
@@ -1505,12 +1477,14 @@ export default function HastRekhaPage() {
           उसका पूरा जवाब उसी लेख में मिलेगा।
         </p>
         <div className="grid gap-8 md:grid-cols-3">
+          {HUB_HINDI_LINES.length > 0 && (
           <div>
             <h3 className="mb-3 border-b pb-2 font-serif text-base font-bold text-slate-200" style={{ borderColor: 'rgba(212,175,55,0.25)' }}>
               छह रेखाएँ
             </h3>
             <HubList items={HUB_HINDI_LINES} />
           </div>
+          )}
           <div>
             <h3 className="mb-3 border-b pb-2 font-serif text-base font-bold text-slate-200" style={{ borderColor: 'rgba(212,175,55,0.25)' }}>
               चिह्न

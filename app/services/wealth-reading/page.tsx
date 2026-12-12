@@ -2,7 +2,8 @@
  * TRIKAAL VAANI — trikalvaani.com
  * Chief Vedic Architect: Rohiit Gupta
  * FILE TO PASTE → app/services/wealth-reading/page.tsx
- * Version: 4.3 (11 Oct 2026) — PLAY STORE APP: Maa Shakti dakshina section app mein HIDE.
+ * Version: 4.4 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+ * (previous) Version: 4.3 (11 Oct 2026) — PLAY STORE APP: Maa Shakti dakshina section app mein HIDE.
  *   Rohiit ka faisla #4 (11 Oct 2026): Google Play app ke andar WhatsApp par dakshina
  *   (Arzi / Dhanyewaad amount chips + pay links) wala section NAHI dikhega — Google
  *   bahar ke payment ki taraf bhejna mana karta hai. Sirf us section ko
@@ -61,7 +62,7 @@ const WEALTH_SECTIONS: WlSection[] = [
     h2: "Which Planet Is Responsible for Money in Astrology?",
     paras: [
       "**Jupiter (Guru)** is the main karaka of wealth, **Venus (Shukra)** of comfort and luxury, and **Mercury (Budh)** of trade and income from intelligence. But in your own chart the deciding factors are the **2nd house lord** (savings and family wealth), the **11th house lord** (income and gains), and whether a **Dhana Yoga** links them with the 1st, 5th or 9th lords.",
-      "A strong karaka in a weak house still struggles to hold money, and a modest karaka in a well-connected house can do very well — which is why wealth is read from combinations, not one planet. How to check your own chart step by step: [Dhan Yog Kaise Jaanchein](/blog/dhan-yog-kaise-jaanchein).",
+      "A strong karaka in a weak house still struggles to hold money, and a modest karaka in a well-connected house can do very well — which is why wealth is read from combinations, not one planet. How to check your own chart step by step: Dhan Yog Kaise Jaanchein.",
     ],
   },
   {
@@ -77,7 +78,7 @@ const WEALTH_SECTIONS: WlSection[] = [
     h2: "कर्ज़ में डूबा इंसान क्या करे — कुंडली और व्यवहार दोनों",
     paras: [
       "पहले व्यवहार: कर्ज़ों की पूरी सूची बनाइए, सबसे ऊँचे ब्याज वाला पहले चुकाइए, और नया कर्ज़ लेना बंद कीजिए — कोई उपाय इसकी जगह नहीं लेता। कुंडली में कर्ज़ **छठे भाव और उसके स्वामी** से देखा जाता है, और उससे मुक्ति का समय अक्सर उस दशा के बदलने से जुड़ा होता है।",
-      "परंपरा का उपाय, पाँच हिस्सों में: **क्या:** मंगलवार को हनुमान चालीसा और ऋणमोचक मंगल स्तोत्र का पाठ। **कब:** मंगलवार सुबह। **कितने का:** मुफ़्त। **कितने दिन:** 21 मंगलवार। **आपके लिए क्यों:** मंगल को ऋण-मोचन का कारक माना गया है। कर्ज़ मुक्ति का समय कब खुलता है, यह [Debt-Free Window](/blog/dasha-timing-debt-free-window-astrology-hindi) में है, और पूरे उपाय [कर्ज़ मुक्ति उपाय](/blog/karz-mukti-remedies-astrology-hindi) में।",
+      "परंपरा का उपाय, पाँच हिस्सों में: **क्या:** मंगलवार को हनुमान चालीसा और ऋणमोचक मंगल स्तोत्र का पाठ। **कब:** मंगलवार सुबह। **कितने का:** मुफ़्त। **कितने दिन:** 21 मंगलवार। **आपके लिए क्यों:** मंगल को ऋण-मोचन का कारक माना गया है। कर्ज़ मुक्ति का समय कब खुलता है, यह Debt-Free Window में है, और पूरे उपाय [कर्ज़ मुक्ति उपाय](/blog/karz-mukti-remedies-astrology-hindi) में।",
     ],
   },
   {
@@ -85,7 +86,7 @@ const WEALTH_SECTIONS: WlSection[] = [
     h2: "अचानक धन प्राप्ति के संकेत — कुंडली में कहाँ दिखते हैं",
     paras: [
       "अचानक या अप्रत्याशित धन — विरासत, बीमा, लॉटरी, अचानक बड़ा सौदा — का संबंध **अष्टम भाव** और **राहु** से जोड़ा जाता है, क्योंकि अष्टम छिपे और अचानक आने वाले धन का भाव है। अष्टमेश का एकादश (लाभ) से संबंध, या एकादश में राहु, परंपरा में इसके संकेत माने गए हैं।",
-      "पर यही भाव अचानक नुकसान का भी है, इसलिए ऐसा योग जोखिम लेने की अनुमति नहीं देता — सट्टा या लॉटरी पर भरोसा करना इसका अर्थ नहीं। जो धन टिकता है वह द्वितीय और एकादश भाव से आता है। अपनी कुंडली के धन योग [कुंडली में धन योग](/blog/kundali-mein-dhan-yog) में देखिए।",
+      "पर यही भाव अचानक नुकसान का भी है, इसलिए ऐसा योग जोखिम लेने की अनुमति नहीं देता — सट्टा या लॉटरी पर भरोसा करना इसका अर्थ नहीं। जो धन टिकता है वह द्वितीय और एकादश भाव से आता है। अपनी कुंडली के धन योग कुंडली में धन योग में देखिए।",
     ],
   },
   {
@@ -93,7 +94,7 @@ const WEALTH_SECTIONS: WlSection[] = [
     h2: "Wealth Prediction by Date of Birth and Time — What You Need",
     paras: [
       "Wealth prediction needs the **date, exact time and place** of birth. The date fixes the planets; the time fixes the **2nd and 11th house cusps**, which move every two hours or so — and those houses are the core of any money reading. Date alone gives a Moon-sign level overview, not a wealth timeline.",
-      "With full details, the reading identifies your Dhana Yogas, the strength of the 2nd and 11th lords, and the **dasha periods** most likely to bring gains — the \"peak earning years\" question. The wider classical combinations are explained in [Dhan Yog in Kundli](/blog/dhan-yog-in-kundli-wealth-combinations).",
+      "With full details, the reading identifies your Dhana Yogas, the strength of the 2nd and 11th lords, and the **dasha periods** most likely to bring gains — the \"peak earning years\" question. The wider classical combinations are explained in Dhan Yog in Kundli.",
     ],
   },
 ];

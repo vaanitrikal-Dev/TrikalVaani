@@ -2,7 +2,8 @@
  * TRIKAAL VAANI — trikalvaani.com
  * Chief Vedic Architect: Rohiit Gupta
  * FILE: app/services/ex-back-reading/page.tsx
- * Version: 5.2 (8 Nov 2026) — Radar weekly job cycle 2026-11-07: +1 H2 (best astrologer to get love back) +2 FAQ
+ * Version: 5.3 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+ * (previous) Version: 5.2 (8 Nov 2026) — Radar weekly job cycle 2026-11-07: +1 H2 (best astrologer to get love back) +2 FAQ
  * (previous) Version: 5.1 (11 Oct 2026) — PLAY STORE APP: Maa Shakti dakshina section app mein HIDE.
  *   Rohiit ka faisla #4 (11 Oct 2026): Google Play app ke andar WhatsApp par dakshina
  *   (Arzi / Dhanyewaad amount chips + pay links) wala section NAHI dikhega — Google
@@ -140,7 +141,7 @@ const V6_SECTIONS: EbSection[] = [
     h2: 'Best astrologer to get love back — what an honest reading looks like',
     paras: [
       '**The best astrologer to get love back is not the one who promises to bring a person back — no one can, and that promise is the first warning sign.** A good one reads your own chart honestly: the 7th house (partnership) and its lord, Venus (Shukra) for a man or Jupiter (Guru) for a woman, Ketu for old bonds returning, and the running dasha for timing. They show the reasoning, give a window instead of a date, and say plainly when the chart shows that the bond has run its course.',
-      'Walk away from anyone who offers rituals to control another person, any guarantee of getting them back, or a costly puja for a dosh found in minutes. The other person has their own free will; astrology can describe your period and your choices, not decide theirs. The free reading above follows these rules, your own timing shows on the [Dasha Calculator](/calculators/free-dasha-calculator), and the difference between a tool and a human reader is laid out in [AI Astrology vs Human Astrologer](/learn/ai-astrology-vs-human-astrologer).',
+      'Walk away from anyone who offers rituals to control another person, any guarantee of getting them back, or a costly puja for a dosh found in minutes. The other person has their own free will; astrology can describe your period and your choices, not decide theirs. The free reading above follows these rules, your own timing shows on the [Dasha Calculator](/calculators/free-dasha-calculator), and the difference between a tool and a human reader is laid out in AI Astrology vs Human Astrologer.',
     ],
   },
   {
@@ -159,7 +160,7 @@ const V6_SECTIONS: EbSection[] = [
       'Shastra mein purush ke liye **Shukra hi priya ka kaarak** hai. Aapki premika, aapka aakarshan, aur aapke rishton ka poora swaroop Shukra se padha jaata hai. Isi liye aapki reading **Shukra se shuru hoti hai**, Guru se nahi.',
       'Kya dekha jaata hai: **Shukra kis bhaav mein hai** (saptam, panchma ya ekadash mein ho to wapasi ki sambhavna prabal), **uska bal** (Shadbala se), aur **kya wo ast ya neech hai** — Shukra Kanya rashi mein neech hota hai, aur us sthiti mein prem ke maamle mein sanshay aur der aam hai.',
       'Ek sthiti jo bahut dikhti hai: **Shukra ke saath Shani ya Ketu** — wahan vyakti apni bhavna kah nahi paata. Bahar se lagta hai use farak nahi padta; andar se wo sabse zyada toota hota hai. Agar aapke saath yahi hua hai, to reading isi ko naam dega.',
-      'Aur **Mangal** bhi dekha jaata hai — kyunki purush ke chart mein Mangal ahankaar aur takrav ka kaarak hai. Bahut se breakup Shukra ki kami se nahi, **Mangal ki ugrata** se hote hain. Poora vishay [Mars ego clash aur breakup](/blog/mars-ego-clash-breakup-astrology) mein hai.',
+      'Aur **Mangal** bhi dekha jaata hai — kyunki purush ke chart mein Mangal ahankaar aur takrav ka kaarak hai. Bahut se breakup Shukra ki kami se nahi, **Mangal ki ugrata** se hote hain. Poora vishay Mars ego clash aur breakup mein hai.',
     ],
   },
   {
@@ -169,7 +170,7 @@ const V6_SECTIONS: EbSection[] = [
       'Yahan classical niyam badal jaata hai, aur yahi wo cheez hai jo adhikansh tool nahi karte. **Stri ke chart mein Guru pati aur jeevansaathi ka kaarak hai** — Shukra nahi. Isliye aapki reading **Guru se shuru hoti hai.**',
       'Kya dekha jaata hai: **Guru kis bhaav mein hai aur kis dignity mein** (Guru Makar mein neech hota hai, aur wahan rishton mein sammaan ka prashn uthta hai), **saptam bhaav par uski drishti** — Guru ki drishti shastra mein sabse kalyankari hai aur wo tootte rishton ko sambhal leti hai.',
       'Iske saath **Chandra** — kyunki stri ke chart mein mann aur bhavnaon ka path Chandra se hota hai. Peedit Chandra ke saath wahi breakup kai guna bhaari mehsoos hota hai. **Ye kamzori nahi hai, prakriti hai** — aur ye jaan lena hi aadha bojh utar deta hai.',
-      'Aur agar aap **doosri taraf** ka Shukra bhi dekhna chahti hain — yaani unka — to wo dual chart mein aa jaata hai. Dono taraf ka poora antar [Gender differences in reunion astrology](/blog/gender-differences-reunion-astrology-venus-jupiter) mein khola gaya hai.',
+      'Aur agar aap **doosri taraf** ka Shukra bhi dekhna chahti hain — yaani unka — to wo dual chart mein aa jaata hai. Dono taraf ka poora antar Gender differences in reunion astrology mein khola gaya hai.',
     ],
   },
   {
@@ -179,7 +180,7 @@ const V6_SECTIONS: EbSection[] = [
       'Har sambandh ka prashn **saptam bhaav** se guzarta hai. Shastra mein wo jeevansaathi, saajhedaari aur "doosra vyakti" ka bhaav hai.',
       'Teen cheezein dekhi jaati hain. **Saptam mein kaun baitha hai** — Shani ho to der aur dooriyan, Rahu ho to uljhan aur bhram, Guru ho to raksha. **Uska swami kahan hai** — kendra ya trikona mein ho to rishta tikta hai; chhathe, aathve ya barahve mein ho to sangharsh. **Uska bal** — kamzor saptamesh ke saath rishte mein prayaas hamesha ek taraf se zyada lagta hai.',
       'Ek baat jo raahat deti hai: **saptam bhaav mein Shani hona rishta khatm hone ka sanket nahi hai.** Shani der karta hai, mana nahi karta. Bahut se lambe aur mazboot rishte Shani ke saath hi bante hain — bas unme samay lagta hai.',
-      'Saptamesh aur Shukra ka poora vishleshan [Seventh lord aur Venus reunion](/blog/seventh-lord-venus-reunion-astrology) mein hai.',
+      'Saptamesh aur Shukra ka poora vishleshan Seventh lord aur Venus reunion mein hai.',
     ],
   },
   {
@@ -209,7 +210,7 @@ const V6_SECTIONS: EbSection[] = [
       'Ye section shayad is page ka sabse kadwa hissa hai, aur sabse zaroori bhi.',
       '**Rahu bhram aur jununn ka kaarak hai.** Jab Rahu saptam bhaav, Shukra ya Chandra se juda hota hai, to jo mehsoos hota hai wo prem jaisa lagta hai par asal mein **na-mil-pane ki khinchav** hoti hai. Uska pehchan chinh saaf hai: jab wo door hote hain tab sabse zyada yaad aate hain, aur jab paas hote hain to wahi baat phir kharab ho jaati hai.',
       'Ye kehna aapko achha nahi lagega, par ek baar poochh kar dekhiye: **aap unhe miss kar rahe hain, ya un dinon ko jab sab theek tha?** Rahu wale chart mein prayah doosra sach hota hai.',
-      'Aur ye kamzori nahi hai — **Rahu ki dasha mein har koi yahi mehsoos karta hai**, aur wo dasha khatm hoti hai. Poora antar [Rahu-Jupiter — obsession ya asli prem](/blog/rahu-jupiter-obsession-or-real-love-astrology) mein khola gaya hai.',
+      'Aur ye kamzori nahi hai — **Rahu ki dasha mein har koi yahi mehsoos karta hai**, aur wo dasha khatm hoti hai. Poora antar Rahu-Jupiter — obsession ya asli prem mein khola gaya hai.',
     ],
   },
   {
@@ -219,7 +220,7 @@ const V6_SECTIONS: EbSection[] = [
       'Ek chart batata hai ki **aap** kya mehsoos kar rahe hain. Par aapka sawaal wo nahi hai. Aapka sawaal hai **"wo kya soch rahe hain"** — aur uska uttar sirf unke chart se aata hai.',
       'Dekha jaata hai: **unka Shukra ya Guru kahan hai**, **unka saptamesh kis haal mein hai**, aur sabse zaroori — **unke graha aapke kis bhaav par pad rahe hain.** Agar unka Chandra aapke saptam par hai, to aap unke mann mein hain, chahe wo kuch kahein na. Agar unka Shani aapke saptam par hai, to unki taraf se doori jaanbujh kar hai.',
       'Yahi wo jaankari hai jo aapko **guessing se bahar** nikaalti hai. Aap unse poochh nahi sakte. Chart poochh sakta hai.',
-      'Poora tarika [Dual chart synastry — ex back](/blog/dual-chart-synastry-ex-back-astrology) mein hai, aur Hindi mein [दोनों की कुंडली मिलान](/blog/dual-chart-synastry-ex-back-astrology-hindi).',
+      'Poora tarika Dual chart synastry — ex back mein hai, aur Hindi mein दोनों की कुंडली मिलान.',
     ],
   },
   {
@@ -289,7 +290,7 @@ const V6_SECTIONS: EbSection[] = [
       'Bahut se log ye jaanne aate hain, aur ye jaanna aage badhne ke liye zaroori bhi hai.',
       '**Mangal ki ugrata** — ahankaar ka takrav, wo baat jo gusse mein kahi gayi. **Shani ki doori** — thandapan, waqt na dena, zimmedari ka bojh. **Rahu ka bhram** — shak, galat-fehmi, teesra vyakti. **Ketu ka vairagya** — achanak mann ka hat jaana bina kisi wajah ke.',
       'Aur ek jo sabse kam samjha jaata hai: **saptamesh ka barahve bhaav mein hona** — jahan rishta apne aap dooriyon ki taraf jaata hai, bina kisi ki galti ke.',
-      'Ye jaan lena kyun zaroori hai: **agar wajah pata ho to wahi galti dobara nahi hoti** — us rishte mein ya agle mein. Aur agar wajah aapke apne graha mein hai, to uska upay hai. Vistaar se [Mars ego clash](/blog/mars-ego-clash-breakup-astrology) aur [Saturn-Jupiter relationship debt](/blog/saturn-jupiter-relationship-debt-astrology) mein.',
+      'Ye jaan lena kyun zaroori hai: **agar wajah pata ho to wahi galti dobara nahi hoti** — us rishte mein ya agle mein. Aur agar wajah aapke apne graha mein hai, to uska upay hai. Vistaar se Mars ego clash aur Saturn-Jupiter relationship debt mein.',
     ],
   },
   {
@@ -339,7 +340,7 @@ const V6_SECTIONS: EbSection[] = [
       'Jaimini paddhati ka ye hissa rishton ke prashn mein bahut kaam ka hai aur kam bataya jaata hai.',
       '**Darakaraka wo graha hai jiski degree aapke chart mein sabse kam ho.** Shastra kehta hai wahi graha aapke jeevansaathi ka swaroop dikhata hai — unka swabhav, unka pesha, aur kabhi-kabhi unse milne ka tarika.',
       'Udaharan: Darakaraka Shani ho to saathi gambhir, bade ya zimmedari wale; Rahu ho to alag pariveshbhoomi ya videshi; Budh ho to buddhi aur baatcheet pradhan. Ye sanket aksar chaunkane wale hote hain kyunki log unhe pehchaan lete hain.',
-      'Reading mein ye alag se aata hai. Poora vishay [Darakaraka aur reunion](/blog/darakaraka-planets-reunion-astrology) mein khola gaya hai.',
+      'Reading mein ye alag se aata hai. Poora vishay Darakaraka aur reunion mein khola gaya hai.',
     ],
   },
   {
@@ -475,8 +476,8 @@ const V6_SECTIONS: EbSection[] = [
     id: 'aage-kya',
     h2: 'Aage kya padhein',
     paras: [
-      '**Poora vishay** — [Ex back reunion astrology](/blog/ex-back-reunion-astrology) (3,650 shabd), Hindi mein [एक्स वापस आएगा या नहीं](/blog/ex-wapas-aayega-ya-nahi-astrology), aur [Ex back remedies — reunion ya healing](/blog/ex-back-remedies-reunion-or-healing-astrology).',
-      '**Gehri baatein** — [Dual chart synastry](/blog/dual-chart-synastry-ex-back-astrology), [Darakaraka aur reunion](/blog/darakaraka-planets-reunion-astrology), [Seventh lord aur Venus](/blog/seventh-lord-venus-reunion-astrology), [Rahu-Jupiter — obsession ya prem](/blog/rahu-jupiter-obsession-or-real-love-astrology), aur [Gender differences in reunion](/blog/gender-differences-reunion-astrology-venus-jupiter).',
+      '**Poora vishay** — Ex back reunion astrology (3,650 shabd), Hindi mein [एक्स वापस आएगा या नहीं](/blog/ex-wapas-aayega-ya-nahi-astrology), aur Ex back remedies — reunion ya healing.',
+      '**Gehri baatein** — Dual chart synastry, Darakaraka aur reunion, Seventh lord aur Venus, Rahu-Jupiter — obsession ya prem, aur Gender differences in reunion.',
       '**Muft jaanch** — [Shadi Kab Hogi](/calculators/free-shadi-kab-hogi-calculator), [Manglik Dosh Calculator](/calculators/free-manglik-dosh-calculator), [Dasha Calculator](/calculators/free-dasha-calculator), [Kundali Calculator](/calculators/free-janam-kundali-calculator), aur [Gemstone Suitability](/calculators/free-gemstone-suitability-calculator).',
     ],
   },
@@ -485,15 +486,7 @@ const V6_SECTIONS: EbSection[] = [
 type EbLink = { href: string; label: string; note: string };
 
 const V6_HUB_READ: EbLink[] = [
-  { href: '/blog/ex-back-reunion-astrology', label: 'Ex back reunion astrology', note: 'Poora vishay, 3,650 shabd' },
   { href: '/blog/ex-wapas-aayega-ya-nahi-astrology', label: 'एक्स वापस आएगा या नहीं', note: 'हिंदी में पूरा' },
-  { href: '/blog/dual-chart-synastry-ex-back-astrology', label: 'Dual chart synastry', note: 'Dono chart ka mel' },
-  { href: '/blog/gender-differences-reunion-astrology-venus-jupiter', label: 'Ladka vs ladki — Shukra vs Guru', note: 'Kaarak ka antar' },
-  { href: '/blog/seventh-lord-venus-reunion-astrology', label: 'Saptamesh aur Shukra', note: 'Rishte ka ghar' },
-  { href: '/blog/darakaraka-planets-reunion-astrology', label: 'Darakaraka', note: 'Saathi ka swaroop' },
-  { href: '/blog/rahu-jupiter-obsession-or-real-love-astrology', label: 'Obsession ya asli prem', note: 'Rahu ka hissa' },
-  { href: '/blog/mars-ego-clash-breakup-astrology', label: 'Mangal aur ego clash', note: 'Breakup ki wajah' },
-  { href: '/blog/ex-back-remedies-reunion-or-healing-astrology', label: 'Reunion ya healing — upay', note: 'Dono raste' },
 ];
 
 const V6_HUB_CALC: EbLink[] = [
@@ -505,7 +498,6 @@ const V6_HUB_CALC: EbLink[] = [
   { href: '/calculators/free-graha-bal-calculator', label: 'Graha Bal Calculator', note: 'Shukra aur Guru ka bal' },
   { href: '/calculators/free-gemstone-suitability-calculator', label: 'Gemstone Suitability', note: 'Ratna se pehle jaanch' },
   { href: '/calculators/free-nakshatra-calculator', label: 'Nakshatra Calculator', note: 'Milan ka aadhaar' },
-  { href: '/learn/will-i-have-love-marriage', label: 'Love marriage ka yog', note: 'Aage ka prashn' },
 ];
 
 function V6Rich({ text, k }: { text: string; k: string }) {

@@ -1,6 +1,14 @@
-// 🔱 TRIKAAL VAANI | components/landing/PillarsGrid.tsx | v2.0
+// 🔱 TRIKAAL VAANI | components/landing/PillarsGrid.tsx | v2.1
 // Owner: Rohiit Gupta, Chief Vedic Architect
-// Date: 2026-06-26
+// Date: 2026-12-12
+// ============================================================================
+// v2.1 (12 Dec 2026, Rohiit: "15 astrologer page band kardo"): the 15 domain
+//   pages (/career, /wealth … /digital-career) are taken off the site (410 Gone,
+//   middleware v1.4). The cards stay on the homepage as plain cards (no link,
+//   no "Explore →" line) so the homepage has no link to a removed page. The
+//   "Tap any pillar" sentence is dropped for the same reason. Bottom CTA to the
+//   free birth form is unchanged.
+// PREVIOUS: v2.0 (2026-06-26)
 // ============================================================================
 // v1.x → v2.0 — LIFE PILLARS NOW LINK TO ALL 15 DOMAIN PAGES (SEO + UX):
 //   ✅ FIX-1 (SEO): The old 6 decorative cards ("Unlock with analysis") did
@@ -68,17 +76,15 @@ export default function PillarsGrid() {
           </h2>
           <p className="text-slate-400 mt-3 max-w-xl mx-auto text-sm leading-relaxed">
             Vedic Jyotish maps your chart across 15 essential life domains.
-            Tap any pillar to explore what your stars reveal.
           </p>
         </div>
 
-        {/* ── 15 Domain Cards — each links to its /[slug] page ──────────── */}
+        {/* ── 15 Domain Cards — plain cards since v2.1 (domain pages removed) ── */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {DOMAINS.map((d) => (
-            <Link
+            <div
               key={d.slug}
-              href={`/${d.slug}`}
-              className="group relative rounded-2xl p-5 flex items-start gap-4 transition-all duration-300 hover:-translate-y-1"
+              className="group relative rounded-2xl p-5 flex items-start gap-4"
               style={{
                 background: "rgba(11,16,26,0.7)",
                 border: "1px solid rgba(212,175,55,0.12)",
@@ -106,14 +112,8 @@ export default function PillarsGrid() {
                 <p className="text-sm text-slate-400 leading-relaxed mt-1.5">
                   {d.desc}
                 </p>
-                <span
-                  className="inline-flex items-center gap-1 text-xs font-semibold mt-3 opacity-80 group-hover:opacity-100 transition-opacity"
-                  style={{ color: "#D4AF37" }}
-                >
-                  Explore {d.name} &rarr;
-                </span>
               </div>
-            </Link>
+            </div>
           ))}
         </div>
 
@@ -141,6 +141,6 @@ export default function PillarsGrid() {
 }
 
 // ============================================================================
-// END — components/landing/PillarsGrid.tsx v2.0
+// END — components/landing/PillarsGrid.tsx v2.1
 // 🔱 Trikaal Vaani | Rohiit Gupta, Chief Vedic Architect
 // ============================================================================

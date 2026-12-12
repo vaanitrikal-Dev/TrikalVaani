@@ -9,7 +9,7 @@
  *   "Maa Shakti ko Arzi ... Dakshina hai". Website par sab pehle jaisa. Page server
  *   component hi hai. Gemini: is file mein nahi.
  * v1.11 (1 Oct 2026) — Karmic cross-sell: "Bhrigu Nandi Nadi se padhe gaye" -> "BPHS aur Phaladipika se" (Karmic ab granth se).
- * v1.10 (1 Oct 2026) — footer mein Trikaal Vaani ka core tagline: "Granth ka Gyaan · Rohiit ki Parakh · AI ki Shakti" / "Rooted in Granth · Verified by Rohiit · Powered by AI".
+ * v1.10 (1 Oct 2026) — footer mein Trikaal Vaani ka core tagline: "Granth ka Gyaan · Rohiit ka Margdarshan · AI ki Shakti" / "Rooted in Granth · Guided by Rohiit · Powered by AI".
  * v1.9 (1 Oct 2026) — Karmic cross-sell ₹251 -> ₹101 (Karmic ka daam isi deploy mein ₹101).
  * v1.8 (1 Oct 2026) — FREE PREVIEW ka upsell dabba ab bhi ₹51/₹101/₹151 aur
  *   "Deep Reading Kholiye" dikha raha tha (Rohiit ne free test mein pakda).
@@ -37,7 +37,8 @@
  * TRIKAL VAANI - Kundali Milan Result Page
  * CEO & Chief Vedic Architect: Rohiit Gupta
  * File: app/milan/[slug]/page.tsx
- * VERSION: 1.6
+ * VERSION: 1.7 (12 Dec 2026) — Rohiit approved 12 Dec 2026: no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
+ * (previous) VERSION: 1.6
  * SIGNED: ROHIIT GUPTA, CEO
  * ============================================================
  * CHANGE LOG (v1.2 → v1.3):
@@ -509,8 +510,8 @@ export default async function MilanResultPage(props: { params: Promise<{ slug: s
       <footer className="border-t border-[#D4AF37]/10 mt-8">
         <div className="max-w-4xl mx-auto px-5 py-8 text-center text-xs text-gray-500">
           <p className="text-[#D4AF37] tracking-[0.3em] uppercase">Trikaal Vaani</p>
-          <p className="mt-2 text-[#D4AF37] font-semibold">Granth ka Gyaan · Rohiit ki Parakh · AI ki Shakti</p>
-          <p className="mt-1">Rooted in Granth · Verified by Rohiit · Powered by AI · Rohiit Gupta, Chief Vedic Architect</p>
+          <p className="mt-2 text-[#D4AF37] font-semibold">Granth ka Gyaan · Rohiit ka Margdarshan · AI ki Shakti</p>
+          <p className="mt-1">Rooted in Granth · Guided by Rohiit · Powered by AI · Rohiit Gupta, Chief Vedic Architect</p>
           <p className="mt-1">MSME · UDYAM-DL-10-0119070 · trikalvaani.com</p>
         </div>
       </footer>

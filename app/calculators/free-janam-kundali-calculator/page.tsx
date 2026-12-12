@@ -1,7 +1,8 @@
 // ============================================================
 // File: app/calculators/free-janam-kundali-calculator/page.tsx
 // Purpose: Free AI Kundli Calculator — SEO/GEO/AEO/E-E-A-T page
-// Version: v3.2 (19 Oct 2026) — Radar 17 Oct Content Edit Brief (calc-kundali, rank 2): +4 H2,
+// Version: v3.3 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+// (previous) Version: v3.2 (19 Oct 2026) — Radar 17 Oct Content Edit Brief (calc-kundali, rank 2): +4 H2,
 //   7 H2 renamed (ids unchanged except vs-astrosage -> tulna), +3 FAQ, competitor names removed
 //   from visible copy. NEW: dob-se-kundali (Date of birth से कुंडली कैसे निकाले 19), janam-kundli-kya
 //   (Janam Kundli 15), planet-strength-dob (Planet strength calculator 14 + by DOB 5 — hands over to
@@ -304,7 +305,7 @@ const SECTIONS: KcSection[] = [
       'Bhaav ke saath grahon ka kaarakattva jaan lena kundali padhne ka doosra aadha hissa hai.',
       '**Surya** — aatma, pita, pad, sarkar, aatmvishwas. **Chandra** — mann, maa, bhavna, neend. **Mangal** — urja, saahas, bhai, sampatti. **Budh** — buddhi, sanvaad, vyapaar, ganana. **Guru** — gyaan, dhan, santan, guru, dharm.',
       '**Shukra** — sambandh, kala, sukh, jeevansaathi, vaahan. **Shani** — sewa, anushasan, aayu, dheeraj, karm. **Rahu** — ichha, videsh, asaamanya raste, uljhan. **Ketu** — vairagya, adhyatm, chhod dena, sookshm buddhi.',
-      'Ek zaroori antar jo log chhod dete hain: **kaarakattva sabke liye ek hai, par bhaav-swamitva har lagna ke liye alag.** Shukra sabke liye sambandh ka kaarak hai — par aapki kundali mein wo kaunse bhaavon ka swami hai, ye aapke lagna par tikta hai. Har graha ka vistaar [Planets in Astrology](/learn/planets-in-astrology) mein hai.',
+      'Ek zaroori antar jo log chhod dete hain: **kaarakattva sabke liye ek hai, par bhaav-swamitva har lagna ke liye alag.** Shukra sabke liye sambandh ka kaarak hai — par aapki kundali mein wo kaunse bhaavon ka swami hai, ye aapke lagna par tikta hai. Har graha ka vistaar Planets in Astrology mein hai.',
     ],
   },
   {
@@ -324,7 +325,7 @@ const SECTIONS: KcSection[] = [
       'Bahut se log kundali dekh kar grahon ki sthiti padh lete hain aur dasha chhod dete hain. Wahi sabse zyada kaam ka hissa hai.',
       '**Vimshottari Dasha** 120 saal ka chakra hai jisme har graha ko ek nishchit avadhi milti hai — Ketu 7 saal, Shukra 20, Surya 6, Chandra 10, Mangal 7, Rahu 18, Guru 16, Shani 19, Budh 17. Ye kram sthir hai.',
       'Aapki pehli dasha **janm nakshatra ke swami** se shuru hoti hai — Ashwini ka swami Ketu hai, to Ashwini mein janme bachche ki pehli dasha Ketu ki. Isi liye do log ek hi din paida ho kar bhi alag daur jee rahe hote hain.',
-      'Kundali ka matlab isi se banta hai: **graha batata hai kya sambhav hai, dasha batati hai kab.** Poori dasha table dekhni ho to [Dasha Calculator](/calculators/free-dasha-calculator) free hai, aur sidhant [Mahadasha explained](/learn/mahadasha-explained) mein.',
+      'Kundali ka matlab isi se banta hai: **graha batata hai kya sambhav hai, dasha batati hai kab.** Poori dasha table dekhni ho to [Dasha Calculator](/calculators/free-dasha-calculator) free hai, aur sidhant Mahadasha explained mein.',
     ],
   },
   {
@@ -491,7 +492,7 @@ const SECTIONS: KcSection[] = [
     paras: [
       'Poora chart ek saath dekhna bhaari lagta hai. Kram ye rakhiye to aasan ho jaata hai.',
       '**Agar aap pehli baar dekh rahe hain** — apna lagna aur Chandra rashi jaan lijiye, aur chal rahi dasha. Itna hi shuruat ke liye kaafi hai. Lagna ka vistaar [Lagna Calculator](/calculators/free-lagna-calculator) par hai.',
-      '**Agar aapka koi khaas prashn hai** — us bhaav aur uske swami par jaaiye. Career ke liye [Career Prediction Astrology](/learn/career-prediction-astrology), vivah ke liye [Shadi Kab Hogi](/calculators/free-shadi-kab-hogi-calculator), santan ke liye [Santan Yog Calculator](/calculators/free-santan-yog-calculator).',
+      '**Agar aapka koi khaas prashn hai** — us bhaav aur uske swami par jaaiye. Career ke liye Career Prediction Astrology, vivah ke liye [Shadi Kab Hogi](/calculators/free-shadi-kab-hogi-calculator), santan ke liye [Santan Yog Calculator](/calculators/free-santan-yog-calculator).',
       '**Agar aap taakat naapna chahte hain** — [Kundali Strength Calculator](/calculators/free-kundali-strength-calculator) poora chitra deta hai, [Graha Bal Calculator](/calculators/free-graha-bal-calculator) har graha ka aankda, aur [Weak Planet Finder](/calculators/free-weak-planet-finder) batata hai kaunsa graha peeche hai.',
     ],
   },
@@ -531,7 +532,7 @@ const SECTIONS: KcSection[] = [
       'Kundali banane ke baad log yog dhoondhne lagte hain — Raj Yoga, Dhan Yoga, Gaj Kesari. Ye kaise bante hain, mote taur par jaan lijiye.',
       '**Yog grahon ke aapsi sambandh se bante hain** — ek saath baithna (yuti), ek doosre ko dekhna (drishti), ya rashi badal lena (parivartan). Jaise **Gaj Kesari** tab kehte hain jab Guru Chandra se kendra mein ho; **Raj Yoga** tab jab kendra ka swami aur trikona ka swami sambandh banayein.',
       'Par ek zaroori baat: **yog ka hona hi kaafi nahi hai.** Raj Yoga bahut aam hai jab har kendra-trikona sambandh gina jaaye. Asli sawal ye hai ki **use banane wale graha itne balwan hain ya nahi** ki phal de sakein.',
-      'Isliye kram ye rakhiye — pehle yog dekhiye, phir un grahon ka bal. Yog ke liye [Raj Yoga](/learn/raj-yoga) aur [Vipreet Raj Yoga](/learn/vipreet-raj-yoga); bal ke liye [Graha Bal Calculator](/calculators/free-graha-bal-calculator).',
+      'Isliye kram ye rakhiye — pehle yog dekhiye, phir un grahon ka bal. Yog ke liye Raj Yoga aur Vipreet Raj Yoga; bal ke liye [Graha Bal Calculator](/calculators/free-graha-bal-calculator).',
     ],
   },
   {
@@ -600,7 +601,7 @@ const SECTIONS: KcSection[] = [
     paras: [
       '**Ek-ek hissa gehrai se** — [Lagna Calculator](/calculators/free-lagna-calculator), [Rashi Calculator](/calculators/free-rashi-calculator), [Nakshatra Calculator](/calculators/free-nakshatra-calculator) aur [Dasha Calculator](/calculators/free-dasha-calculator). Sab free.',
       '**Taakat naapni ho** — [Kundali Strength Calculator](/calculators/free-kundali-strength-calculator), [Graha Bal Calculator](/calculators/free-graha-bal-calculator), [Weak Planet Finder](/calculators/free-weak-planet-finder) aur [Lagna Bal Calculator](/calculators/free-lagna-bal-calculator).',
-      '**Sidhant samajhna ho** — [Planets in Astrology](/learn/planets-in-astrology), [Nakshatra Guide](/learn/nakshatra-guide), [Mahadasha explained](/learn/mahadasha-explained), [Planetary dignity](/learn/planetary-dignity-exaltation-debilitation) aur [Raj Yoga](/learn/raj-yoga).',
+      '**Sidhant samajhna ho** — Planets in Astrology, Nakshatra Guide, Mahadasha explained, Planetary dignity aur Raj Yoga.',
     ],
   },
 ];
@@ -620,15 +621,6 @@ const HUB_CALC: KcLink[] = [
 ];
 
 const HUB_LEARN: KcLink[] = [
-  { href: '/learn/planets-in-astrology', label: 'Planets in Astrology', note: 'Nau graha, poora parichay' },
-  { href: '/learn/nakshatra-guide', label: 'Nakshatra Guide', note: 'Sattais nakshatra' },
-  { href: '/learn/mahadasha-explained', label: 'Mahadasha explained', note: 'Dasha ka sidhant' },
-  { href: '/learn/planetary-dignity-exaltation-debilitation', label: 'Dignity — uchch aur neech', note: 'Graha ki sthiti' },
-  { href: '/learn/shadbala-planetary-strength-vedic-astrology', label: 'Shadbala', note: 'Bal kaise naapa jaata hai' },
-  { href: '/learn/raj-yoga', label: 'Raj Yoga', note: 'Yog ka sidhant' },
-  { href: '/learn/vipreet-raj-yoga', label: 'Vipreet Raj Yoga', note: '6, 8, 12 ka yog' },
-  { href: '/learn/career-prediction-astrology', label: 'Career Prediction', note: 'Dasham bhaav ka prashn' },
-  { href: '/learn/child-birth-prediction', label: 'Child Birth Prediction', note: 'Panchma bhaav ka prashn' },
 ];
 
 function KcRich({ text, k }: { text: string; k: string }) {
@@ -753,10 +745,12 @@ export default function KundaliCalculatorPage() {
                 <h3 className="mb-2 pb-1.5 text-sm font-bold border-b" style={{ color: '#e2e8f0', borderColor: 'rgba(212,175,55,0.25)' }}>Aur bhi free calculators</h3>
                 <KcHub items={HUB_CALC} />
               </div>
+              {HUB_LEARN.length > 0 && (
               <div>
                 <h3 className="mb-2 pb-1.5 text-sm font-bold border-b" style={{ color: '#e2e8f0', borderColor: 'rgba(212,175,55,0.25)' }}>Sidhant samjhiye</h3>
                 <KcHub items={HUB_LEARN} />
               </div>
+              )}
             </div>
           </section>
 

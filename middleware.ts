@@ -3,9 +3,20 @@
  * 🔱 TRIKAL VAANI — CEO PROTECTION HEADER 🔱
  * ============================================================================
  * File:        middleware.ts
- * Version:     v1.3 — FRESH START: removed page families answer 410 Gone
+ * Version:     v1.4 — more families off the site (Rohiit approved 12 Dec 2026, 19:51 IST)
  * Date:        2026-12-12
- * Previous:    v1.2 (2026-09-05) — matcher fix: ':pair' never matched on Next 13.5.1
+ * Previous:    v1.3 (2026-12-12) — FRESH START: removed page families answer 410 Gone
+ *
+ * v1.4 (12 Dec 2026, Rohiit: "15 astrologer page band kardo" + "Yes banado"):
+ *     /career /wealth /health /relationships /family /education /home /legal /travel
+ *     /spirituality /wellbeing /marriage /business /foreign-settlement /digital-career
+ *                                            (15 June-2026 AI domain pages) → 410 Gone
+ *     /rashifal/<date> except TODAY (IST)    (186 daily AI pages)            → 410 Gone
+ *     /calculators/free-should-i-wear-*      (9 thin one-template pages)     → 410 Gone
+ *     /astrologer-delhi (+ noida, gurgaon, ghaziabad, gurugram, faridabad)  → 308 /contact
+ *       (not 410: /astrologer-delhi is the website link on the Google Business Profile;
+ *        the LocalBusiness JSON-LD moved to /contact, app/contact/page.tsx v1.4)
+ *   Data stays in Supabase / the page files stay in the repo; nothing is deleted.
  *
  * v1.3 (12 Dec 2026, approved by Rohiit: "remove ... keep good pages only",
  *   option "Site se hatao, data rakho"). After Google's 4th rejection the
@@ -52,6 +63,18 @@ import { LEARN_INDEX_KEEP } from './lib/index-policy'; // v1.3
 // v1.3 — the 10 city slugs of app/data/cities.json (city hubs + city copies).
 const CITIES = ['delhi', 'mumbai', 'noida', 'gurgaon', 'bangalore', 'hyderabad', 'pune', 'kolkata', 'chennai', 'ahmedabad'];
 
+// v1.4 — the 15 life-domain pages served by app/[domain]/page.tsx (domain_pages table).
+const DOMAIN_PAGES = ['career', 'wealth', 'health', 'relationships', 'family', 'education', 'home', 'legal', 'travel',
+  'spirituality', 'wellbeing', 'marriage', 'business', 'foreign-settlement', 'digital-career'];
+
+// v1.4 — local landing pages; all go to /contact (the GBP website link must keep working).
+const LOCAL_PAGES = ['astrologer-delhi', 'astrologer-noida', 'astrologer-gurgaon', 'astrologer-ghaziabad', 'astrologer-gurugram', 'astrologer-faridabad'];
+
+/** v1.4 — today's date in India (YYYY-MM-DD); only today's /rashifal/<date> stays live. */
+function todayIST(): string {
+  return new Date(Date.now() + 5.5 * 60 * 60 * 1000).toISOString().slice(0, 10);
+}
+
 /** v1.3 — true when this path belongs to a family taken off the site. */
 function isGone(pathname: string): boolean {
   const p = pathname.replace(/\/+$/, '') || '/';
@@ -66,6 +89,9 @@ function isGone(pathname: string): boolean {
   if (seg[0] === 'panchang' && seg.length >= 2) return true;
   if (CITIES.includes(seg[0])) return true;
   if (seg[0] === 'hi' && seg.length >= 2 && CITIES.includes(seg[1])) return true;
+  if (seg.length === 1 && DOMAIN_PAGES.includes(seg[0])) return true;                        // v1.4
+  if (seg[0] === 'rashifal' && seg.length >= 2 && !(seg.length === 2 && seg[1] === todayIST())) return true; // v1.4
+  if (seg[0] === 'calculators' && seg.length >= 2 && seg[1].startsWith('free-should-i-wear-')) return true; // v1.4
   return false;
 }
 
@@ -73,6 +99,12 @@ const GONE_HTML = `<!doctype html><html lang="en"><head><meta charset="utf-8"><m
 
 export function middleware(request: NextRequest) {
   const { pathname, searchParams, origin } = request.nextUrl;
+
+  // v1.4 — local landing pages → /contact (permanent), query string dropped
+  const first = (pathname.replace(/\/+$/, '') || '/').split('/').filter(Boolean);
+  if (first.length === 1 && LOCAL_PAGES.includes(first[0])) {
+    return NextResponse.redirect(new URL('/contact', origin), 308);
+  }
 
   // v1.3 — removed families answer 410 Gone before anything else
   if (isGone(pathname)) {
@@ -154,5 +186,16 @@ export const config = {
     '/kolkata', '/kolkata/:path*', '/hi/kolkata/:path*',
     '/chennai', '/chennai/:path*', '/hi/chennai/:path*',
     '/ahmedabad', '/ahmedabad/:path*', '/hi/ahmedabad/:path*',
+    // v1.4
+    '/career', '/wealth', '/health', '/relationships', '/family', '/education', '/home', '/legal', '/travel',
+    '/spirituality', '/wellbeing', '/marriage', '/business', '/foreign-settlement', '/digital-career',
+    '/rashifal/:path*',
+    '/calculators/free-should-i-wear-neelam', '/calculators/free-should-i-wear-cats-eye',
+    '/calculators/free-should-i-wear-pukhraj', '/calculators/free-should-i-wear-gomed',
+    '/calculators/free-should-i-wear-moonga', '/calculators/free-should-i-wear-panna',
+    '/calculators/free-should-i-wear-moti', '/calculators/free-should-i-wear-manik',
+    '/calculators/free-should-i-wear-heera',
+    '/astrologer-delhi', '/astrologer-noida', '/astrologer-gurgaon', '/astrologer-ghaziabad',
+    '/astrologer-gurugram', '/astrologer-faridabad',
   ],
 };

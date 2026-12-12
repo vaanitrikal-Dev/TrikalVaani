@@ -1,6 +1,7 @@
 'use client';
 // File: components/result/LagnaChart.tsx
-// Version: 1.1 (19 Oct 2026) — aria-label no longer names a competitor. Rendering unchanged.
+// Version: 1.2 (12 Dec 2026) — Rohiit approved 12 Dec 2026: no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
+// (previous) Version: 1.1 (19 Oct 2026) — aria-label no longer names a competitor. Rendering unchanged.
 
 const GOLD = '#D4AF37';
 const GOLD_RGBA = (a: number) => `rgba(212,175,55,${a})`;
@@ -291,7 +292,7 @@ export default function LagnaChart({ ascendant, planets, name }: Props) {
           ))}
         </div>
         <p className="mt-4 text-xs text-center" style={{ color: GOLD_RGBA(0.35) }}>
-          Vedic insight verified by{' '}
+          Vedic method by{' '}
           <span className="font-semibold" style={{ color: GOLD_RGBA(0.65) }}>Rohiit Gupta</span>
           , Chief Vedic Architect.
         </p>

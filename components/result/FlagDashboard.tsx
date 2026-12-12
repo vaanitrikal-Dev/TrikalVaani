@@ -1,4 +1,5 @@
 'use client';
+// 🔱 TRIKAAL VAANI | components/result/FlagDashboard.tsx | v1.1 (12 Dec 2026) — Rohiit approved 12 Dec 2026: "Vedic insight verified by Rohiit Gupta" → "Vedic method by Rohiit Gupta" (results are computed, not hand-verified each time). Nothing else changed.
 
 import { CircleCheck as CheckCircle2, TriangleAlert as AlertTriangle, Lock, Heart, Briefcase } from 'lucide-react';
 
@@ -283,7 +284,7 @@ export default function FlagDashboard({
 
       {/* Vedic credit */}
       <p className="text-xs text-center" style={{ color: GOLD_RGBA(0.32) }}>
-        Vedic insight verified by{' '}
+        Vedic method by{' '}
         <span className="font-semibold" style={{ color: GOLD_RGBA(0.60) }}>Rohiit Gupta</span>
         , Chief Vedic Architect.
       </p>

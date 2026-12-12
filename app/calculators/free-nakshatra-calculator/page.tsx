@@ -2,7 +2,8 @@
 
 // ============================================================
 // File: app/calculators/free-nakshatra-calculator/page.tsx
-// Version: 4.4 (8 Nov 2026) — Radar weekly job cycle 2026-11-07: +2 H2 (birth star calculator free online; mera nakshatra kya hai) +2 FAQ
+// Version: 4.5 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden; no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
+// (previous) Version: 4.4 (8 Nov 2026) — Radar weekly job cycle 2026-11-07: +2 H2 (birth star calculator free online; mera nakshatra kya hai) +2 FAQ
 // (previous) Version: 4.3 (19 Oct 2026) — competitor brand names removed from visible copy (Rohiit rule 18 Oct 2026). Content/logic otherwise unchanged.
 // (previous) Version: 4.2 (03 Oct 2026) — previous header: 4.1 (1 Oct 2026 — "📜 Granth ke Upay — BPHS 84" dabba (components/calculators/GranthUpayBox
 //   4.2 (2026-10-03) — +2 H2 from DataForSEO volumes (Trikaal Keywords sheet 2-3 Oct 2026):
@@ -71,6 +72,23 @@ import Link from 'next/link';
 import SiteNav from '@/components/layout/SiteNav';
 import { buildCalcJsonLd } from '@/lib/seo/calcJsonLd';
 
+import { isPublicBlog } from '@/lib/public-blog'; // 12 Dec 2026 — no links to 404 blog pages
+
+// 12 Dec 2026 — "read more" articles; only Rohiit-approved (public) posts are linked.
+const NAK_READ_LINKS: { slug: string; label: string }[] = [
+                { slug: 'lucky-baby-name-letter-by-nakshatra-hindi', label: 'नक्षत्र अनुसार शुभ नाम अक्षर — पूरी सूची' },
+                { slug: 'moon-nakshatra-manifestation-astrology-hindi', label: 'चंद्र और नक्षत्र — गहन विश्लेषण' },
+                { slug: 'rohini-nakshatra-baby-birth-hindi', label: 'रोहिणी नक्षत्र और संतान जन्म' },
+                { slug: 'pushya-nakshatra-baby-birth-hindi', label: 'पुष्य नक्षत्र और संतान जन्म' },
+                { slug: 'hasta-nakshatra-baby-birth-hindi', label: 'हस्त नक्षत्र और संतान जन्म' },
+                { slug: 'swati-nakshatra-baby-birth-hindi', label: 'स्वाति नक्षत्र और संतान जन्म' },
+                { slug: 'anuradha-nakshatra-baby-birth-hindi', label: 'अनुराधा नक्षत्र और संतान जन्म' },
+                { slug: 'uttara-phalguni-nakshatra-baby-birth-hindi', label: 'उत्तर फाल्गुनी नक्षत्र और संतान जन्म' },
+                { slug: 'uttara-ashadha-nakshatra-baby-birth-hindi', label: 'उत्तराषाढ़ा नक्षत्र और संतान जन्म' },
+                { slug: 'uttara-bhadrapada-nakshatra-baby-birth-hindi', label: 'उत्तरा भाद्रपद नक्षत्र और संतान जन्म' },
+                { slug: 'revati-nakshatra-baby-birth-hindi', label: 'रेवती नक्षत्र और संतान जन्म 🔶' },
+                { slug: 'lucky-baby-name-letter-by-nakshatra', label: 'Lucky baby name letter by nakshatra (English)' },
+].filter((b) => isPublicBlog(b.slug));
 const GOLD = '#D4AF37';
 const GOLD_RGBA = (a: number) => `rgba(212,175,55,${a})`;
 
@@ -315,7 +333,7 @@ const PILLAR: PillarSection[] = [
     h2: "What Is My Nakshatra by Date of Birth? — Rasi and Nakshatra Together",
     paras: [
       "Your nakshatra is the **one of 27 star segments the Moon occupied at the moment you were born**, and your rasi (Moon sign) is the sign that segment sits in. The calculator above finds both from your date, exact time and place of birth, along with the **pada** (quarter) and the naming syllable. Because the Moon moves through a nakshatra in roughly a day, the birth time matters — a few hours can change the answer.",
-      "Each nakshatra also has its own page on this site with its nature, career and marriage themes — for example [Rohini Nakshatra](/blog/rohini-nakshatra) and [Uttara Bhadrapada Nakshatra](/blog/uttara-bhadrapada-nakshatra). For the full list with Tamil and Malayalam names, see the [27-nakshatra table](#27-nakshatra-list) on this page.",
+      "Each nakshatra also has its own page on this site with its nature, career and marriage themes — for example Rohini Nakshatra and Uttara Bhadrapada Nakshatra. For the full list with Tamil and Malayalam names, see the [27-nakshatra table](#27-nakshatra-list) on this page.",
     ],
   },
   {
@@ -323,7 +341,7 @@ const PILLAR: PillarSection[] = [
     h2: "Birth Star Calculator Free Online — What It Needs and What It Gives",
     paras: [
       "A birth star calculator finds your **janma nakshatra**: the one of 27 nakshatras the Moon (Chandra) was passing through at the moment of your birth. The free calculator above does this online with no sign-up. Enter your date, exact time and place of birth; it computes the Moon position with Swiss Ephemeris and Lahiri ayanamsa and returns your **birth star, its pada (quarter), the nakshatra lord, your Moon sign (rasi), the naming syllable, gana, yoni, nadi** and a Gandmool check. It reads the Moon, not the Lagna (ascendant), which is the classical rule.",
-      "Accuracy depends on the birth time more than on the tool. The Moon crosses a nakshatra in roughly a day and a pada in about six hours, so an error of a few hours can change the pada and sometimes the star itself. Once you have it, the same star is the starting point of your [Vimshottari dasha](/calculators/free-dasha-calculator) and of nakshatra matching in [Kundali Milan](/kundali-milan); a longer walkthrough is in the [nakshatra calculator guide](/blog/nakshatra-calculator-guide).",
+      "Accuracy depends on the birth time more than on the tool. The Moon crosses a nakshatra in roughly a day and a pada in about six hours, so an error of a few hours can change the pada and sometimes the star itself. Once you have it, the same star is the starting point of your [Vimshottari dasha](/calculators/free-dasha-calculator) and of nakshatra matching in [Kundali Milan](/kundali-milan); a longer walkthrough is in the nakshatra calculator guide.",
     ],
   },
   {
@@ -331,7 +349,7 @@ const PILLAR: PillarSection[] = [
     h2: "Mera Nakshatra Kya Hai — Kaise Pata Karein",
     paras: [
       "Aapka nakshatra wahi hai jismein **aapke janm ke samay Chandra tha** — 27 mein se ek. Ise jaanne ka seedha tareeka: upar wale calculator mein janm tithi, sateek janm samay aur janm sthan daaliye. Turant aapka **janm nakshatra, uska pada** (chaar mein se kaunsa), **nakshatra swami graha, Chandra rashi aur naam ka shubh akshar** aa jaata hai — bilkul free, koi signup nahi. Dhyan rahe, Lagna ka nakshatra aapka janm nakshatra nahi hai; janm nakshatra hamesha Chandra se dekha jaata hai, aur yahi namkaran, dasha aur kundali milan ka aadhar hai.",
-      "Agar sirf janm tithi pata hai aur samay nahi, to bhi calculator chalaiye — Chandra rashi prayah sahi aayegi, par nakshatra do mein se ek ho sakta hai aur pada par bharosa nahi kiya ja sakta. Samay janm pramanpatra ya hospital record se lijiye. Nakshatra milne ke baad uska swabhav, career aur vivah ke sanket alag lekhon mein hain, jaise [Rohini nakshatra ka arth aur swabhav](/blog/rohini-nakshatra-ka-arth-swabhav-career-vivah).",
+      "Agar sirf janm tithi pata hai aur samay nahi, to bhi calculator chalaiye — Chandra rashi prayah sahi aayegi, par nakshatra do mein se ek ho sakta hai aur pada par bharosa nahi kiya ja sakta. Samay janm pramanpatra ya hospital record se lijiye. Nakshatra milne ke baad uska swabhav, career aur vivah ke sanket alag lekhon mein hain, jaise Rohini nakshatra ka arth aur swabhav.",
     ],
   },
   {
@@ -340,7 +358,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       'यह इस पेज का सबसे ज्यादा खोजा जाने वाला सवाल है, और इसका जवाब ऊपर वाला कैलकुलेटर **गणना करके** देता है, लेख पढ़ाकर नहीं। जन्म तिथि, सटीक समय और स्थान डालिए — और तीनों चीजें एक साथ मिलती हैं: **चंद्र राशि**, **जन्म नक्षत्र**, और **नामकरण का शुभ अक्षर**।',
       'नामकरण अक्षर कैसे निकलता है, यह जान लेना उपयोगी है क्योंकि यही सबसे कम समझा जाता है। हर नक्षत्र **चार पादों** में बँटा है, और **हर पाद का अपना एक निश्चित अक्षर** होता है — 27 × 4 = कुल **108 अक्षर**। जन्म के समय चंद्रमा जिस नक्षत्र के जिस पाद में था, वही अक्षर बच्चे के नाम का पहला अक्षर माना जाता है। यह परंपरा नहीं, गणना है — इसीलिए दो अलग पंडित एक ही अक्षर बताते हैं, बशर्ते जन्म समय एक हो।',
-      'एक जरूरी चेतावनी: **यह सब जन्म समय पर टिका है।** चंद्रमा एक नक्षत्र लगभग सवा दिन में पार करता है और एक पाद लगभग छह घंटे में — इसलिए कुछ घंटों की गलती पाद बदल देती है, और पाद बदलते ही अक्षर बदल जाता है। जन्म समय अस्पताल के रिकॉर्ड से लीजिए। पूरी अक्षर-सूची [नक्षत्र अनुसार शुभ नाम अक्षर](/blog/lucky-baby-name-letter-by-nakshatra-hindi) में है, और नाम चुनने में मदद के लिए [नक्षत्र से शिशु नाम कैलकुलेटर](/calculators/free-baby-name-by-nakshatra) अलग से है।',
+      'एक जरूरी चेतावनी: **यह सब जन्म समय पर टिका है।** चंद्रमा एक नक्षत्र लगभग सवा दिन में पार करता है और एक पाद लगभग छह घंटे में — इसलिए कुछ घंटों की गलती पाद बदल देती है, और पाद बदलते ही अक्षर बदल जाता है। जन्म समय अस्पताल के रिकॉर्ड से लीजिए। पूरी अक्षर-सूची नक्षत्र अनुसार शुभ नाम अक्षर में है, और नाम चुनने में मदद के लिए [नक्षत्र से शिशु नाम कैलकुलेटर](/calculators/free-baby-name-by-nakshatra) अलग से है।',
       'एक और बात जो अक्सर टकराव पैदा करती है: **घर का नाम और राशि-नाम अलग हो सकते हैं, और यह बिल्कुल सामान्य है।** परंपरा में बहुत से परिवार दो नाम रखते हैं — एक वह जो नक्षत्र-अक्षर से शुरू होता है और संस्कारों व कुंडली में इस्तेमाल होता है, और दूसरा वह जिससे बच्चा रोज बुलाया जाता है। दोनों में से किसी को छोड़ना नहीं पड़ता। अगर बच्चे का नाम पहले ही रखा जा चुका है और वह नक्षत्र-अक्षर से नहीं है, तो कुछ बिगड़ता नहीं — शास्त्र में नाम शुभ संकेत है, बंधन नहीं।',
       'और अगर आप अपना खुद का नक्षत्र देख रहे हैं, न कि बच्चे का, तो यह अक्षर आपके लिए भी काम का है — परंपरा में इसी अक्षर से शुरू होने वाले मंत्र, संकल्प और शुभ कार्य के नाम चुने जाते हैं। पर सबसे ज्यादा उपयोग नामकरण संस्कार में ही होता है, और वहीं इसकी मांग सबसे ज्यादा है।',
     ],
@@ -382,7 +400,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       'पहले एक भ्रम दूर कर लीजिए, क्योंकि यही सबसे ज्यादा गलतफहमी पैदा करता है। **"मूल" एक विशेष नक्षत्र का नाम भी है** — 19वाँ नक्षत्र, धनु राशि में, केतु स्वामी। और **"मूल" गंडमूल की छह नक्षत्रों वाली श्रेणी का छोटा नाम भी बोल दिया जाता है।** जब कोई कहे "बच्चा मूल में पैदा हुआ", तो अक्सर उसका मतलब गंडमूल श्रेणी से होता है, अकेले मूल नक्षत्र से नहीं।',
       'पता करने का तरीका वही है — **चंद्रमा की स्थिति।** ऊपर कैलकुलेटर चलाइए; अगर आपका जन्म नक्षत्र उन छह में से है तो परिणाम खुद बता देगा, साथ में पाद और यह भी कि वह संवेदनशील पाद है या नहीं। यह सब मुफ्त है और बीस सेकंड में हो जाता है।',
-      'मूल नक्षत्र (19वाँ) के बारे में अलग से जान लेना अच्छा है क्योंकि इसकी छवि अनावश्यक रूप से डरावनी बना दी गई है। **मूल का अर्थ है जड़** — इसका देवता निऋति है, प्रतीक जड़ों का गुच्छा, और स्वभाव खोजी। मूल नक्षत्र में जन्मे लोग अक्सर गहराई तक जाने वाले, शोध-प्रवृत्ति के और सतह से संतुष्ट न होने वाले होते हैं। यह कोई दोष नहीं, एक प्रवृत्ति है। नक्षत्र और चंद्रमा का गहरा सम्बन्ध [चंद्र और नक्षत्र](/blog/moon-nakshatra-manifestation-astrology-hindi) में खोला गया है।',
+      'मूल नक्षत्र (19वाँ) के बारे में अलग से जान लेना अच्छा है क्योंकि इसकी छवि अनावश्यक रूप से डरावनी बना दी गई है। **मूल का अर्थ है जड़** — इसका देवता निऋति है, प्रतीक जड़ों का गुच्छा, और स्वभाव खोजी। मूल नक्षत्र में जन्मे लोग अक्सर गहराई तक जाने वाले, शोध-प्रवृत्ति के और सतह से संतुष्ट न होने वाले होते हैं। यह कोई दोष नहीं, एक प्रवृत्ति है। नक्षत्र और चंद्रमा का गहरा सम्बन्ध चंद्र और नक्षत्र में खोला गया है।',
       'मूल नक्षत्र के बारे में एक और गलतफहमी: कहा जाता है कि मूल में जन्मा बच्चा पिता के लिए अशुभ होता है। **शास्त्रीय आधार यहाँ बहुत पतला है**, और आधुनिक अभ्यास में यह मान्यता लगभग छोड़ दी गई है। जो बचता है वह यह कि संधि पर जन्म एक संवेदनशील बिंदु है, इसलिए 27वें दिन की शांति कर ली जाती है — बस इतना। बाकी सब जोड़ा हुआ है।',
     ],
   },
@@ -765,9 +783,6 @@ export default function FreeNakshatraCalculatorPage() {
                     <Link href="/calculators/free-baby-name-by-nakshatra" className="text-sm font-semibold underline underline-offset-2" style={{ color: GOLD }}>
                       Is akshar se naam suggestions →
                     </Link>
-                    <Link href="/blog/lucky-baby-name-letter-by-nakshatra-hindi" className="text-sm font-semibold underline underline-offset-2" style={{ color: GOLD }}>
-                      पूरी अक्षर-सूची →
-                    </Link>
                   </div>
                 </div>
               )}
@@ -997,6 +1012,7 @@ export default function FreeNakshatraCalculatorPage() {
           </section>
 
           {/* DEEPER READING */}
+          {NAK_READ_LINKS.length > 0 && (
           <section className="mt-12">
             <h2 className="text-2xl font-serif font-bold mb-4" style={{ color: GOLD }}>Nakshatra Par Aur Padhein</h2>
             <p className="text-slate-300 leading-relaxed mb-5">
@@ -1005,20 +1021,7 @@ export default function FreeNakshatraCalculatorPage() {
               shubh samay ki ganana karta hai.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              {[
-                { slug: 'lucky-baby-name-letter-by-nakshatra-hindi', label: 'नक्षत्र अनुसार शुभ नाम अक्षर — पूरी सूची' },
-                { slug: 'moon-nakshatra-manifestation-astrology-hindi', label: 'चंद्र और नक्षत्र — गहन विश्लेषण' },
-                { slug: 'rohini-nakshatra-baby-birth-hindi', label: 'रोहिणी नक्षत्र और संतान जन्म' },
-                { slug: 'pushya-nakshatra-baby-birth-hindi', label: 'पुष्य नक्षत्र और संतान जन्म' },
-                { slug: 'hasta-nakshatra-baby-birth-hindi', label: 'हस्त नक्षत्र और संतान जन्म' },
-                { slug: 'swati-nakshatra-baby-birth-hindi', label: 'स्वाति नक्षत्र और संतान जन्म' },
-                { slug: 'anuradha-nakshatra-baby-birth-hindi', label: 'अनुराधा नक्षत्र और संतान जन्म' },
-                { slug: 'uttara-phalguni-nakshatra-baby-birth-hindi', label: 'उत्तर फाल्गुनी नक्षत्र और संतान जन्म' },
-                { slug: 'uttara-ashadha-nakshatra-baby-birth-hindi', label: 'उत्तराषाढ़ा नक्षत्र और संतान जन्म' },
-                { slug: 'uttara-bhadrapada-nakshatra-baby-birth-hindi', label: 'उत्तरा भाद्रपद नक्षत्र और संतान जन्म' },
-                { slug: 'revati-nakshatra-baby-birth-hindi', label: 'रेवती नक्षत्र और संतान जन्म 🔶' },
-                { slug: 'lucky-baby-name-letter-by-nakshatra', label: 'Lucky baby name letter by nakshatra (English)' },
-              ].map((b) => (
+              {NAK_READ_LINKS.map((b) => (
                 <Link key={b.slug} href={`/blog/${b.slug}`}
                   className="p-3 rounded-xl text-sm transition-all hover:opacity-90"
                   style={{ background: 'rgba(212,175,55,0.06)', border: '1px solid rgba(212,175,55,0.2)', color: '#cbd5e1' }}>
@@ -1027,6 +1030,7 @@ export default function FreeNakshatraCalculatorPage() {
               ))}
             </div>
           </section>
+          )}
 
           <section className="mt-12">
             <h2 className="text-2xl font-serif font-bold mb-4" style={{ color: GOLD }}>Aur Bhi Free Calculators</h2>
@@ -1061,7 +1065,7 @@ export default function FreeNakshatraCalculatorPage() {
           <footer className="mt-16 pt-8 text-sm text-slate-400" style={{ borderTop: '1px solid rgba(212,175,55,0.2)' }}>
             <p className="mb-2">
               <em>
-                Reviewed by{' '}
+                Published by{' '}
                 <Link href="/founder" className="underline underline-offset-2" style={{ color: GOLD }}>Rohiit Gupta</Link>,
                 Chief Vedic Architect, Trikaal Vaani · Dwarka, New Delhi · UDYAM-DL-10-0119070
               </em>

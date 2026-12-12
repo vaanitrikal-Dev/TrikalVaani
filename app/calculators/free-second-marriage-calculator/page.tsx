@@ -2,7 +2,8 @@
 
 // ============================================================
 // File: app/calculators/free-second-marriage-calculator/page.tsx
-// Version: v1.1 (19 Oct 2026) — competitor brand names removed from visible copy (Rohiit rule 18 Oct 2026). Content/logic otherwise unchanged.
+// Version: v1.2 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+// (previous) Version: v1.1 (19 Oct 2026) — competitor brand names removed from visible copy (Rohiit rule 18 Oct 2026). Content/logic otherwise unchanged.
 // (previous) Version: v1.0 — Second Marriage (Doosra Vivah) Calculator — 21 Sep 2026
 // CEO: Rohiit Gupta | Chief Vedic Architect | Trikaal Vaani
 // API: /api/calc/yog  (type: 'second-marriage') · Engine: lib/second-marriage-engine.ts
@@ -79,7 +80,7 @@ const PILLAR: PillarSection[] = [
     id: "doosra-vivah-yog-kya-hai",
     h2: "Doosra vivah ka yog kya hota hai?",
     paras: [
-      "Jyotish mein **doosra vivah yog** (dvi-kalatra yog) woh sanyog hai jo kundali mein ek se zyada vivah ki sambhavna dikhata hai. Ye 7ve bhav, uske swami, kalatra karak aur Navamsa ki haalat se banta hai. Pehle vivah ka yog kaise padha jaata hai, wo [kundali mein vivah yog](/blog/kundali-mein-vivah-yog) mein vistar se hai.",
+      "Jyotish mein **doosra vivah yog** (dvi-kalatra yog) woh sanyog hai jo kundali mein ek se zyada vivah ki sambhavna dikhata hai. Ye 7ve bhav, uske swami, kalatra karak aur Navamsa ki haalat se banta hai. Pehle vivah ka yog kaise padha jaata hai, wo kundali mein vivah yog mein vistar se hai.",
       "Dhyan rahe — yog ka hona nishchit ghatna nahi hai. Granth sambhavna batata hai; upay, samay aur jeevan ke faisle us sambhavna ko badalte hain. Bharat mein doosra vivah kaanoon ke hisaab se pehle vivah ke samaapt hone ke baad hi hota hai.",
       "Shastra mein is vishay ko \"kalatra\" (jeevansaathi) ke bhav se padha jaata hai. Purane granthon mein \"do patni\" ya \"anek patni\" ki baat hai, jo us samay ki samajik vyavastha thi. Aaj ke sandarbh mein hum sirf doosre vivah ki sambhavna dekhte hain — \"teen ya anek\" wale niyam jaan-boojh kar chhode gaye hain, kyunki anuvadak Santhanam khud likhte hain ki ve aaj vyavaharik nahi.",
     ],
@@ -133,7 +134,7 @@ const PILLAR: PillarSection[] = [
     h2: "7ve ghar mein Guru — Bhrigu Sutram 5.36",
     paras: [
       "**Bhrigu Sutram 5.36** kehta hai ki Guru 7ve bhav mein ho to \"doosra vivah hota hai\". Guru shubh grah hai, par Bhrigu parampara mein 7ve ghar ka Guru is vishay mein alag sanket deta hai.",
-      "Guru stree ki kundali mein pati-karak bhi hai. Guru ki dasha [Guru mahadasha](/blog/guru-mahadasha-wisdom-growth) mein, aur Pukhraj pehnne ki uchitata [Should I Wear Pukhraj](/calculators/free-should-i-wear-pukhraj) mein dekh sakte hain.",
+      "Guru stree ki kundali mein pati-karak bhi hai. Guru ki dasha [Guru mahadasha](/blog/guru-mahadasha-wisdom-growth) mein, aur Pukhraj pehnne ki uchitata Should I Wear Pukhraj mein dekh sakte hain.",
       "Guru ki 7ve ghar se lagna par drishti padti hai, jo vyakti ko samajhdaar aur dharmik banati hai. Isliye 7ve ghar ka Guru doosre vivah ka sanket dene ke saath hi us vivah mein samajhdari aur sthirta bhi la sakta hai. Poori tasveer ke liye Guru ka bal zaroor dekhein.",
     ],
   },
@@ -142,7 +143,7 @@ const PILLAR: PillarSection[] = [
     h2: "7ve ghar mein Shukra — Bhrigu Sutram 6.40",
     paras: [
       "**Bhrigu Sutram 6.40** ke anusar Shukra 7ve bhav mein ho to \"do vivah ka yog\" kaha gaya hai. Shukra swayam kalatra karak hai — 7ve ghar mein uska hona prem aur aakarshan ko badhata hai, jo kabhi ek se zyada sambandh ki ore bhi le jaata hai.",
-      "7va swami aur Shukra ka aapas mein sambandh [7va swami aur Shukra](/blog/seventh-lord-venus-reunion-astrology) mein samjhaaya gaya hai.",
+      "7va swami aur Shukra ka aapas mein sambandh 7va swami aur Shukra mein samjhaaya gaya hai.",
     ],
   },
   {
@@ -168,7 +169,7 @@ const PILLAR: PillarSection[] = [
     h2: "Shukra dvi-swabhav raashi mein — BPHS 18.21",
     paras: [
       "**BPHS 18.21** mein Shukra ki **dvi-swabhav raashi** (Mithun, Kanya, Dhanu, Meen) ka zikr hai. Dvi-swabhav raashi ka swabhav badalne wala hota hai — Shukra yahan ho to vivah ke maamle mein ek se zyada avsar ka sanket maana jaata hai. Is niyam ke 12 ank hain.",
-      "Shukra ka ratna pehnna aapke lagna par nirbhar hai — [Should I Wear Heera](/calculators/free-should-i-wear-heera) Parashar ki lagna-soochi se batata hai.",
+      "Shukra ka ratna pehnna aapke lagna par nirbhar hai — Should I Wear Heera Parashar ki lagna-soochi se batata hai.",
       "Dvi-swabhav raashiyan — Mithun, Kanya, Dhanu, Meen — dohri prakriti ki hoti hain. Inme baitha grah do tarah ke phal deta hai. Shukra jaise vivah-karak grah ka yahan hona isliye vivah ke maamle mein ek se zyada avsar ka sanket maana gaya hai, khaaskar jab uska swami bhi bali ho.",
     ],
   },
@@ -177,7 +178,7 @@ const PILLAR: PillarSection[] = [
     h2: "Navamsa (D-9) aur doosra vivah",
     paras: [
       "BPHS ke anusar **Navamsa (D-9) vivah ka varga** hai — janm-kundali mein jo yog hai, uski asli taakat D-9 mein dikhti hai. BPHS 18.19 mein \"7va Navamsa napunsak grah ka ho\" wali shart isi varga ki hai.",
-      "D-9 mein jeevansaathi ka karak Darakaraka bhi dekha jaata hai. Uski bhoomika [Darakaraka](/blog/darakaraka-planets-reunion-astrology) mein padh sakte hain.",
+      "D-9 mein jeevansaathi ka karak Darakaraka bhi dekha jaata hai. Uski bhoomika Darakaraka mein padh sakte hain.",
       "Navamsa ko \"vivah ki kundali\" kehte hain kyunki janm-kundali ka 7va bhav sirf ek jhalak deta hai, jabki D-9 us vivah ki gehraai dikhata hai. Janm-kundali mein mazboot 7va bhav par D-9 kamzor ho, to vivah mein bahar se sab theek dikhta hai par andar kathinai rehti hai. Isliye dono dekhna zaroori hai.",
     ],
   },
@@ -203,7 +204,7 @@ const PILLAR: PillarSection[] = [
     h2: "Dasha aur doosre vivah ka samay",
     paras: [
       "Yog janm se hota hai, par wo **dasha mein khulta hai**. 7ve swami, Shukra ya Rahu ki mahadasha-antardasha mein vivah ke vishay sakriya hote hain. Ye niyam parampara se hai, granth se seedha nahi — isliye iske sirf 10 ank hain.",
-      "Samay ka gyaan [dasha timing](/blog/dasha-timing-reconnection-astrology) mein, aur Shukra ki antardasha ka vivah par asar [Shukra antardasha vivah yog](/blog/shukra-antardasha-vivah-yog) mein.",
+      "Samay ka gyaan dasha timing mein, aur Shukra ki antardasha ka vivah par asar [Shukra antardasha vivah yog](/blog/shukra-antardasha-vivah-yog) mein.",
       "Vimshottari dasha 120 saal ka chakra hai jismein har grah apna samay chalata hai. Doosre vivah ka yog kundali mein ho, to wo tab sakriya hota hai jab 7ve swami, Shukra (purush) ya Guru (stree), ya Rahu ki dasha aaye. Gochar mein Guru ka 7ve bhav par aana bhi ek sahayak sanket maana jaata hai.",
     ],
   },
@@ -212,7 +213,7 @@ const PILLAR: PillarSection[] = [
     h2: "Stree ki kundali mein doosra vivah — Guru karak",
     paras: [
       "Stree ki kundali mein **pati ka karak Guru** maana jaata hai. Isliye is calculator mein ling ke hisaab se karak badalta hai — stree ke liye Guru ki sthiti dekhi jaati hai. BPHS adhyay 80 (Stri Jataka) stree ki kundali ke vishesh niyam deta hai.",
-      "Prem aur vivah ke milaan ki baat [love marriage kundali matching](/blog/love-marriage-kundali-matching) mein hai.",
+      "Prem aur vivah ke milaan ki baat love marriage kundali matching mein hai.",
       "BPHS adhyay 80 mein stree ki kundali ke liye vishesh niyam hain — 7ve aur 8ve bhav ko saath dekha jaata hai. Guru mazboot aur shubh sthiti mein ho, to vivah mein sthirta ka sanket hota hai. Guru kamzor ya paap prabhav mein ho, to vivah ke maamle mein savdhaani ki salaah di jaati hai.",
     ],
   },
@@ -221,7 +222,7 @@ const PILLAR: PillarSection[] = [
     h2: "Purush ki kundali mein doosra vivah — Shukra karak",
     paras: [
       "Purush ki kundali mein **patni ka karak Shukra** hai. Isliye purush ke liye Shukra ki sthiti, raashi aur bal dekha jaata hai. Shukra dvi-swabhav raashi mein ho ya 7ve ghar mein ho, to doosre vivah ka sanket badhta hai.",
-      "Shukra ka doshon se sambandh [Shukra aur Pitra Dosh](/blog/venus-and-pitra-dosh) mein padh sakte hain.",
+      "Shukra ka doshon se sambandh Shukra aur Pitra Dosh mein padh sakte hain.",
       "Purush ki kundali mein Shukra ka bal, uski raashi aur uspar padne wali drishti — teeno dekhe jaate hain. Shukra uchch (Meen) ya swaraashi (Vrishabh, Tula) mein ho to sukh ka sanket hai; par Meen dvi-swabhav raashi bhi hai, isliye wahan doosre vivah ka sanket bhi judta hai. Is barikee ko calculator alag se tolta hai.",
     ],
   },
@@ -257,7 +258,7 @@ const PILLAR: PillarSection[] = [
     h2: "Doosri shadi ka yog kab banta hai?",
     paras: [
       "Doosri shadi ka yog tab **sakriya** hota hai jab uske grahon ki dasha chale aur gochar sahara de. Yog ho par dasha na ho, to sambhavna dormant rehti hai. Isliye samay jaanna utna hi zaroori hai jitna yog.",
-      "Umar aur samay ka shastriya hisaab [kis umar mein vivah hoga](/learn/what-age-will-i-get-married) mein hai.",
+      "Umar aur samay ka shastriya hisaab kis umar mein vivah hoga mein hai.",
     ],
   },
   {
@@ -274,7 +275,7 @@ const PILLAR: PillarSection[] = [
     h2: "Pehle vivah mein kathinai ke sanket",
     paras: [
       "Granth kuch sthitiyon mein pehle vivah par **kathin yog** batata hai — jaise 7ve ghar par paap prabhav, saptamesh ka dusthana mein hona. Ye sanket hain, nishchit ghatna nahi; upay aur samajhdari se kaafi kuch badalta hai.",
-      "Vivah mein deri ke kaaran [vivah mein deri kyun](/learn/why-is-my-marriage-delayed) mein vistar se hain.",
+      "Vivah mein deri ke kaaran vivah mein deri kyun mein vistar se hain.",
     ],
   },
   {
@@ -291,7 +292,7 @@ const PILLAR: PillarSection[] = [
     h2: "Kaal Sarp dosh ka vivah par asar",
     paras: [
       "Jab saare grah Rahu-Ketu ki dhuri ke ek taraf hon to **Kaal Sarp dosh** kaha jaata hai. Ye aadhunik parampara ka yog hai — BPHS mein iska naam nahi. Kai jyotishi ise vivah mein deri se jodte hain.",
-      "Iska vivah par asar [Kaal Sarp dosh aur vivah](/blog/kaal-sarp-dosh-marriage) mein, aur jaanch [Kaal Sarp Dosh Calculator](/calculators/free-kaal-sarp-dosh-calculator) mein.",
+      "Iska vivah par asar Kaal Sarp dosh aur vivah mein, aur jaanch [Kaal Sarp Dosh Calculator](/calculators/free-kaal-sarp-dosh-calculator) mein.",
     ],
   },
   {
@@ -299,7 +300,7 @@ const PILLAR: PillarSection[] = [
     h2: "Pitra dosh aur vivah mein deri",
     paras: [
       "**Pitra dosh** poorvajon se jude karmic rinn ka sanket hai. Parampara mein ise vivah mein deri aur rukawat se joda jaata hai. Iska nivaaran shraadh aur tarpan se bataya gaya hai.",
-      "Vivah par iska asar [Pitra dosh aur vivah mein deri](/blog/pitra-dosh-marriage-delay) mein, aur jaanch [Pitra Dosh Calculator](/calculators/free-pitra-dosh-calculator) mein.",
+      "Vivah par iska asar Pitra dosh aur vivah mein deri mein, aur jaanch [Pitra Dosh Calculator](/calculators/free-pitra-dosh-calculator) mein.",
     ],
   },
   {
@@ -307,7 +308,7 @@ const PILLAR: PillarSection[] = [
     h2: "Sade Sati aur vivah",
     paras: [
       "Shani ki **Sade Sati** saadhe saat saal ka samay hai jab Shani Chandra-raashi ke aas-paas gochar karta hai. Is dauran vivah ke faisle sochkar lene ki salaah di jaati hai — Shani dheere par pakka phal deta hai.",
-      "Sade Sati ka vivah par asar [Sade Sati aur vivah](/blog/sade-sati-career-money-health-marriage) mein, aur apni jaanch [Sade Sati Calculator](/calculators/free-sade-sati-calculator) mein.",
+      "Sade Sati ka vivah par asar Sade Sati aur vivah mein, aur apni jaanch [Sade Sati Calculator](/calculators/free-sade-sati-calculator) mein.",
     ],
   },
   {
@@ -315,7 +316,7 @@ const PILLAR: PillarSection[] = [
     h2: "Upapada lagna — jeevansaathi ka sanket",
     paras: [
       "Jaimini parampara mein **Upapada lagna (UL)** jeevansaathi ka sanket hai — BPHS adhyay 30 mein iska vistar hai. UL se 2ra bhav vivah ki sthirta dikhata hai. Ye is calculator ke score mein nahi hai, par gehri reading mein dekha jaata hai.",
-      "Naam se kundali milaan ki saral vidhi [naam se kundali milan](/blog/naam-se-kundali-milan) mein hai.",
+      "Naam se kundali milaan ki saral vidhi naam se kundali milan mein hai.",
       "Upapada ki ganana thodi jatil hai — 12ve bhav ka \"pad\" nikaala jaata hai. Isliye ye saral calculator ke score mein nahi joda gaya. Gehri reading mein Upapada aur usse 2re bhav ka vishleshan doosre vivah ki sthirta ke baare mein zyada sateek jaankari deta hai.",
     ],
   },
@@ -324,7 +325,7 @@ const PILLAR: PillarSection[] = [
     h2: "Darakaraka aur jeevansaathi",
     paras: [
       "Jaimini karakon mein **Darakaraka** sabse kam ansh wala grah hai, aur wo jeevansaathi ka karak maana jaata hai. Uski sthiti se jeevansaathi ka swabhav padha jaata hai.",
-      "7ve ghar mein Mangal ka vivah par asar [Mangal dosh 7ve ghar mein](/blog/mangal-dosh-7th-house-effects) mein padhein.",
+      "7ve ghar mein Mangal ka vivah par asar Mangal dosh 7ve ghar mein mein padhein.",
     ],
   },
   {
@@ -332,7 +333,7 @@ const PILLAR: PillarSection[] = [
     h2: "7va bhav kamzor — vivah ki kathinai",
     paras: [
       "7va bhav kamzor ho — uska swami dusthana mein, paap drishti mein ya neech — to vivah mein kathinai ka sanket hota hai. Yahi kathinai kai baar doosre vivah ki bhoomika banti hai.",
-      "Kundali mein Mangal dosh ke lakshan [Mangal dosh ke sanket](/blog/signs-of-mangal-dosh-in-kundli) mein hain.",
+      "Kundali mein Mangal dosh ke lakshan Mangal dosh ke sanket mein hain.",
     ],
   },
   {
@@ -340,7 +341,7 @@ const PILLAR: PillarSection[] = [
     h2: "Doosre vivah ke liye upay — granth se",
     paras: [
       "Granth grah ki peeda ka upay **mantra-jaap, havan aur daan** batata hai (BPHS adhyay 84). Doosre vivah ki sthirta ke liye 7ve swami, Shukra aur Guru ki shanti ki salaah di jaati hai.",
-      "Mangal ke upay [Mangal dosh ke upay](/blog/mangal-dosh-remedies) mein vistar se hain.",
+      "Mangal ke upay Mangal dosh ke upay mein vistar se hain.",
       "Upay ka arth darna nahi, sudharna hai. Granth ka tareeka saaf hai — jis grah ki peeda ho, uska mantra, uski samidha se havan, aur uska daan. Ratna pehnna parampara hai, granth nahi; granth ka mool upay mantra aur havan hai. Result mein aapke apne grahon ke hisaab se granth ka upay diya jaata hai.",
     ],
   },
@@ -349,7 +350,7 @@ const PILLAR: PillarSection[] = [
     h2: "Shukra ko mazboot karne ke upay",
     paras: [
       "Purush ki kundali mein Shukra kalatra karak hai. BPHS 84.17 ke anusar Shukra ki shanti \"**Annat Parisrutah**\" mantra ke solah hazaar jaap aur gular ki samidha se havan se hoti hai. Shukravar ko safed vastu ka daan bhi parampara mein bataya gaya hai.",
-      "Mangal dosh se jude bhram [Mangal dosh ke myths](/blog/manglik-myths) mein door kiye gaye hain.",
+      "Mangal dosh se jude bhram Mangal dosh ke myths mein door kiye gaye hain.",
     ],
   },
   {
@@ -357,7 +358,7 @@ const PILLAR: PillarSection[] = [
     h2: "Guru ke upay — stree ke liye",
     paras: [
       "Stree ki kundali mein Guru pati-karak hai. BPHS 84.17 ke anusar Guru ki shanti \"**Brihaspate**\" mantra ke unnees hazaar jaap aur peepal ki samidha se havan se hoti hai. Guruvar ko peeli vastu ka daan parampara mein hai.",
-      "Manglik hone par kya karein, wo [main manglik hoon — kya karoon](/blog/i-am-manglik-what-to-do) mein hai.",
+      "Manglik hone par kya karein, wo main manglik hoon — kya karoon mein hai.",
     ],
   },
   {
@@ -365,7 +366,7 @@ const PILLAR: PillarSection[] = [
     h2: "Kundali milan — doosre vivah se pehle zaroori",
     paras: [
       "Doosre vivah se pehle **dono kundaliyon ka milaan** aur bhi zaroori hai. Ashtakoot ke 36 gun, Nadi, Bhakoot aur Mangal dosh — sab dekhne chahiye. Gehre milaan ke liye [Compatibility reading](/services/compatibility) upalabdh hai.",
-      "Manglik aur non-manglik ke vivah ki baat [manglik aur non-manglik vivah](/blog/manglik-non-manglik-marriage) mein hai.",
+      "Manglik aur non-manglik ke vivah ki baat manglik aur non-manglik vivah mein hai.",
       "Doosre vivah mein pichhle anubhav ki vajah se savdhaani aur zaroori ho jaati hai. Nadi dosh, Bhakoot dosh aur Mangal dosh ko khaas dhyan se dekhna chahiye. Muhurta Chintamani ke parihar niyam bhi kai doshon ko naram karte hain — isliye kewal gun-sankhya par faisla na karein.",
     ],
   },
@@ -374,7 +375,7 @@ const PILLAR: PillarSection[] = [
     h2: "Doosre vivah ka muhurat",
     paras: [
       "Vivah ka muhurat panchang se chuna jaata hai — tithi, nakshatra, yog aur lagna shuddh hone chahiye. Doosre vivah ke liye bhi wahi niyam lagte hain. Shubh tithi [Vivah Muhurat](/vivah-muhurat) mein dekh sakte hain.",
-      "Manglik ke liye vishesh muhurat [manglik vivah muhurat 2026](/blog/manglik-vivah-muhurat-2026) mein hain.",
+      "Manglik ke liye vishesh muhurat manglik vivah muhurat 2026 mein hain.",
     ],
   },
   {
@@ -382,7 +383,7 @@ const PILLAR: PillarSection[] = [
     h2: "Vivah rekha — hast rekha kya kehti hai",
     paras: [
       "Hast rekha mein chhoti ungli ke neeche ki **vivah rekha** vivah ke sanket deti hai. Do ya adhik spasht rekhayein kabhi ek se zyada mahatvapurna sambandh ka sanket maani jaati hain. Ye kundali ka vikalp nahi, ek alag parampara hai.",
-      "Vivah rekha ka arth [vivah rekha ka matlab](/blog/vivah-rekha-marriage-line-matlab) aur [marriage line meaning](/blog/marriage-line-vivah-rekha-meaning) mein hai.",
+      "Vivah rekha ka arth vivah rekha ka matlab aur marriage line meaning mein hai.",
     ],
   },
   {
@@ -390,7 +391,7 @@ const PILLAR: PillarSection[] = [
     h2: "Doosra vivah aur kaanoon — Bharat mein",
     paras: [
       "Bharat mein Hindu Vivah Adhiniyam ke anusar ek samay mein ek hi vivah maanya hai. **Doosra vivah pehle vivah ke kaanooni roop se samaapt hone ke baad** hi ho sakta hai. Isliye ye calculator \"talaak\" nahi, doosre vivah ki sambhavna dekhta hai.",
-      "Vyaktigat salaah ke liye [marriage astrologer](/blog/marriage-astrologer-near-me-online) se baat kar sakte hain.",
+      "Vyaktigat salaah ke liye marriage astrologer se baat kar sakte hain.",
     ],
   },
   {
@@ -398,7 +399,7 @@ const PILLAR: PillarSection[] = [
     h2: "Hamara tareeka generic calculators se alag kyun",
     paras: [
       "Kai calculator \"9va ghar = doosra vivah\" jaise saamanya niyam lagate hain. Trikaal Vaani **seedhe Parashar ke BPHS 18.19** aur Bhrigu Sutram ke shlok se chalta hai — har ank ke saath uska shlok bhi dikhata hai. Jahan granth chup hai, wahan hum saaf likhte hain ki ye parampara hai.",
-      "Teen bade doshon ka tulnatmak adhyayan [Mangal vs Kaal Sarp vs Pitra dosh](/blog/mangal-dosh-vs-kaal-sarp-vs-pitra-dosh) mein hai.",
+      "Teen bade doshon ka tulnatmak adhyayan Mangal vs Kaal Sarp vs Pitra dosh mein hai.",
       "Hum har niyam ke saath shlok ka hawala dete hain — BPHS 18.19, Bhrigu 8.20, Phaladipika 10.5. Aap kisi bhi jyotishi se pooch sakte hain ki ye niyam granth mein hai ya nahi. Jahan koi niyam parampara se aata hai (jaise dasha wala), wahan hum saaf \"parampara\" likhte hain — granth ka naam galat nahi lete.",
     ],
   },
@@ -407,7 +408,7 @@ const PILLAR: PillarSection[] = [
     h2: "Granth hamari reedh — AI nahi, shlok",
     paras: [
       "Is calculator ka har vaakya granth se hai — koi AI apni taraf se bhavishyavani nahi likhta. Kundali Swiss Ephemeris (Lahiri Ayanamsha) se banti hai, aur phal BPHS, Bhrigu Sutram, Phaladipika aur Jataka Parijata ke shlokon se. Is paddhati ke nirmata **Rohiit Gupta** (Chief Vedic Architect) hain.",
-      "Mangal dosh ke sach aur bhram [kya Mangal dosh asli hai](/blog/is-mangal-dosh-real-or-fake) mein hain.",
+      "Mangal dosh ke sach aur bhram kya Mangal dosh asli hai mein hain.",
     ],
   },
   {
@@ -415,7 +416,7 @@ const PILLAR: PillarSection[] = [
     h2: "Is calculator ki seemayein — kya nahi batata",
     paras: [
       "Ye calculator **yog ki prabalta** batata hai — ye nahi batata ki kis vyakti se vivah hoga, ya pehla vivah kab aur kaise samaapt hoga. Ye bhavishya ki nishchit tareekh bhi nahi deta. Granth sambhavna batata hai, antim faisla nahi.",
-      "Prem vivah ka yog [prem vivah ka yog](/learn/will-i-have-love-marriage) mein, aur manglik vivah ke bhram [kya manglik vivah khatarnak hai](/blog/manglik-marriage-dangerous) mein.",
+      "Prem vivah ka yog prem vivah ka yog mein, aur manglik vivah ke bhram kya manglik vivah khatarnak hai mein.",
       "Jyotish sambhavna ka shastra hai. Ek hi yog do alag logon par alag asar karta hai, kyunki poori kundali, dasha aur jeevan ke faisle alag hote hain. Isliye is calculator ko ek disha-soochak ki tarah dekhein — antim faisla apni samajh aur zaroorat pade to kisi anubhavi jyotishi ki salaah se lein.",
     ],
   },
@@ -467,8 +468,6 @@ const COMPARE = [
 ];
 
 const READ_MORE = [
-  { href: "/blog/kundali-mein-vivah-yog", t: "कुंडली में विवाह योग — पूरा गाइड" },
-  { href: "/learn/why-is-my-marriage-delayed", t: "विवाह में देरी क्यों" },
   { href: "/blog/7th-house-weak-marriage-delay-reasons", t: "सातवाँ भाव कमज़ोर — कारण" },
   { href: "/blog/what-is-rahu", t: "राहु क्या है" },
 ];

@@ -2,7 +2,8 @@
 
 // ============================================================
 // File: app/calculators/free-health-prediction-calculator/page.tsx
-// Version: v1.3 (19 Oct 2026) — competitor brand names removed from visible copy (Rohiit rule 18 Oct 2026). Content/logic otherwise unchanged.
+// Version: v1.4 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+// (previous) Version: v1.3 (19 Oct 2026) — competitor brand names removed from visible copy (Rohiit rule 18 Oct 2026). Content/logic otherwise unchanged.
 // (previous) Version: v1.2 — "kin angon ka dhyan aur kab" (ang + samay, muft) ka zikr — 22 Sep 2026
 // Version: v1.1 — 'Related reading' heading: vivah → swasthya (template ka bacha text) — 22 Sep 2026
 // Version: v1.0 — Health Prediction (Jeevan-shakti) Calculator — 22 Sep 2026
@@ -70,7 +71,7 @@ const PILLAR: PillarSection[] = [
     h2: "Health Prediction by Date of Birth — ye calculator kaise kaam karta hai",
     paras: [
       "Ye calculator aapki **janm-tithi, samay aur sthan** se Swiss Ephemeris par kundali banata hai aur sehat ko saat classical niyamon par tolta hai — **lagna, lagna-swami, Surya, Chandra, 6va swami, 8va swami aur lagna par shubh drishti**. Har niyam ka shlok saath mein dikhta hai, koi chhupa formula nahi.",
-      "Nateeje mein teen cheezein milti hain: 100 mein **Jeevan-shakti score**, **areas to watch** (BPHS 4.4 kalapurusha) aur aapki **prakriti** (BPHS 4.5). Sehat ki poori jaankari ke liye hamara [Health Astrology guide](/blog/vedic-health-astrology-kundli-guide) bhi padhein — calculator usi ka vyavaharik roop hai.",
+      "Nateeje mein teen cheezein milti hain: 100 mein **Jeevan-shakti score**, **areas to watch** (BPHS 4.4 kalapurusha) aur aapki **prakriti** (BPHS 4.5). Sehat ki poori jaankari ke liye hamara Health Astrology guide bhi padhein — calculator usi ka vyavaharik roop hai.",
       "Sabse zaroori baat pehle: **pehli prathmikta doctor ki jaanch**. Ye tool granth ki baat batata hai, bimari ka nidaan (diagnosis) nahi karta.",
     ],
   },
@@ -123,7 +124,7 @@ const PILLAR: PillarSection[] = [
     h2: "Surya kamzor ho to kya hota hai? — jeevan-shakti ka karak",
     paras: [
       "BPHS adhyay 3 mein Surya ko **aatma** kaha gaya hai — sharir ki jeevan-shakti aur haddiyon ka karak. Surya achhi raashi mein aur dusthana se bahar ho to shakti achhi maani jaati hai.",
-      "Calculator Surya ko 15 ank deta hai: raashi ke darje ke 10 aur ghar ke 5 (6, 8, 12 mein na ho to). Surya ka ratna Manik hai, par pehna jaaye ya nahi ye kundali par nirbhar hai — [Should I Wear Manik](/calculators/free-should-i-wear-manik) jaanch aur [Manik ke fayde-nuksaan](/blog/manik-ruby-benefits-side-effects-hindi) padh lijiye.",
+      "Calculator Surya ko 15 ank deta hai: raashi ke darje ke 10 aur ghar ke 5 (6, 8, 12 mein na ho to). Surya ka ratna Manik hai, par pehna jaaye ya nahi ye kundali par nirbhar hai — Should I Wear Manik jaanch aur Manik ke fayde-nuksaan padh lijiye.",
       "Surya kundali mein 6, 8 ya 12 mein ho to use 'dusthana ka Surya' kaha jaata hai — jeevan-shakti mein utaar-chadhaav ka sanket. Surya neech (Tula) mein ho to raashi ka bal bhi kam. Par Surya uchcha (Mesh) ya swa-raashi (Simha) mein ho to ye sharir ki taakat ka bada sahara hai.",
     ],
   },
@@ -132,7 +133,7 @@ const PILLAR: PillarSection[] = [
     h2: "Chandra aur mann ki sehat — mental health astrology",
     paras: [
       "Chandra **mann** ka karak hai (BPHS 3) aur sharir ke taral tatva ka bhi. Badhta hua (poorn) Chandra achha maana jaata hai, ghatta hua (ksheen) kamzor. Isliye calculator Chandra ki raashi ke 10 aur paksha ke 5 ank deta hai.",
-      "Mann ki sehat par vistaar se [Kundli aur Mansik Swasthya](/blog/manasik-swasthya-kundli-se) aur [Chandra Mahadasha aur Mental Health](/blog/chandra-mahadasha-mental-health) padhiye. Chandra ka ratna Moti hai — pehle [Should I Wear Moti](/calculators/free-should-i-wear-moti) se jaanchiye, aur [Moti ke fayde-nuksaan](/blog/moti-pearl-benefits-side-effects-hindi) padhiye.",
+      "Mann ki sehat par vistaar se Kundli aur Mansik Swasthya aur [Chandra Mahadasha aur Mental Health](/blog/chandra-mahadasha-mental-health) padhiye. Chandra ka ratna Moti hai — pehle Should I Wear Moti se jaanchiye, aur Moti ke fayde-nuksaan padhiye.",
       "Chandra ka bal paksha se bhi badalta hai. Shukla paksha ki ashtami ke baad Chandra poorn maana jaata hai aur Krishna paksha ki ashtami ke baad ksheen. Isliye ek hi raashi mein Chandra hone par bhi do logon ke ank alag aa sakte hain — janm ka din maayne rakhta hai.",
     ],
   },
@@ -141,7 +142,7 @@ const PILLAR: PillarSection[] = [
     h2: "6th house in astrology — rog bhav kya batata hai",
     paras: [
       "Chhatha bhav **rog, ripu aur rin** — teenon ka bhav hai. BPHS adhyay 17 poora isi bhav par hai. Yahan grah aur 6va swami batate hain ki kin cheezon par dhyan rakhna hai.",
-      "Par dhyan dijiye — **6ve bhav ka mazboot hona sehat ke liye seedha achha nahi**. Yahi sabse badi galti hai jo saamanya tools karte hain. Asli niyam agle section mein hai. 6ve swami ka doosra roop — karz aur virodh — [6th lord aur karz](/blog/sixth-lord-debt-pattern-astrology) mein samjhaya gaya hai.",
+      "Par dhyan dijiye — **6ve bhav ka mazboot hona sehat ke liye seedha achha nahi**. Yahi sabse badi galti hai jo saamanya tools karte hain. Asli niyam agle section mein hai. 6ve swami ka doosra roop — karz aur virodh — 6th lord aur karz mein samjhaya gaya hai.",
       "6ve bhav mein Mangal ya Shani jaise paap grah parampara mein 'shatru-nashak' maane jaate hain — ye rog se ladne ki shakti bhi dete hain. Isliye akela 6va bhav dekh kar nishkarsh nikaalna galat hai; 6va swami kahan hai, ye dekhna zaroori hai. Calculator yahi karta hai.",
     ],
   },
@@ -150,7 +151,7 @@ const PILLAR: PillarSection[] = [
     h2: "Harsha yoga — 6va swami dusthana mein kyun achha hai",
     paras: [
       "Phaladipika adhyay 6 (Santhanam ne BPHS ki tika mein ise uddhrit kiya hai) kehta hai: **6va swami 6, 8 ya 12 mein ho aur 6ve bhav par paap grah ho, to Harsha yoga** banta hai — jatak ka sharir mazboot hota hai aur wo shatruon par jeet paata hai.",
-      "Isliye calculator 6ve swami ko dusthana mein hone par **poore 10 ank** deta hai (paap grah ke bina 7), aur 6ve swami ke lagna mein aane par 0 — kyunki tab rog ka maalik sharir ke ghar mein baith jaata hai. Ye ulta lagta hai, par granth yahi kehta hai. Naukri mein 6-10 ka takraav [yahan](/blog/tenth-sixth-lord-boss-conflict-astrology) padhiye.",
+      "Isliye calculator 6ve swami ko dusthana mein hone par **poore 10 ank** deta hai (paap grah ke bina 7), aur 6ve swami ke lagna mein aane par 0 — kyunki tab rog ka maalik sharir ke ghar mein baith jaata hai. Ye ulta lagta hai, par granth yahi kehta hai. Naukri mein 6-10 ka takraav yahan padhiye.",
     ],
   },
   {
@@ -158,7 +159,7 @@ const PILLAR: PillarSection[] = [
     h2: "8th house aur aayu — Sarala yoga",
     paras: [
       "Aathva bhav **aayu** ka bhav hai. Phaladipika 6 ke anusar **8va swami 6, 8 ya 12 mein ho to Sarala yoga** banta hai — jatak deerghayu, nidar aur samriddh hota hai. Calculator yahan poore 10 ank deta hai.",
-      "8va swami lagna mein ho to sehat par dhyan ka sanket maana gaya hai — 0 ank. Hum aayu ka saal kabhi nahi batate; ye sirf bal ka anumaan hai. 8ve aur 12ve bhav ke karmic arth ke liye [8th-12th house karmic bond](/blog/past-life-karmic-bond-8th-12th-house-astrology) padhiye.",
+      "8va swami lagna mein ho to sehat par dhyan ka sanket maana gaya hai — 0 ank. Hum aayu ka saal kabhi nahi batate; ye sirf bal ka anumaan hai. 8ve aur 12ve bhav ke karmic arth ke liye 8th-12th house karmic bond padhiye.",
     ],
   },
   {
@@ -198,8 +199,8 @@ const PILLAR: PillarSection[] = [
     id: "vaat-pitta-kaph-kundali-se",
     h2: "Vaat, pitta, kaph — kundali se prakriti (BPHS 4.5)",
     paras: [
-      "BPHS 4.5 raashiyon ki prakriti batata hai, aur lagna ki raashi se aapki prakriti nikalti hai. **Pitta:** [Mesh](/blog/best-gemstones-for-aries-lagna), [Simha](/blog/best-gemstones-for-leo-lagna), [Dhanu](/blog/best-gemstones-for-sagittarius-lagna). **Vaat:** [Vrishabh](/blog/best-gemstones-for-taurus-lagna), [Kanya](/blog/best-gemstones-for-virgo-lagna), [Makar](/blog/best-gemstones-for-capricorn-lagna).",
-      "**Mishra:** [Mithun](/blog/best-gemstones-for-gemini-lagna), [Tula](/blog/best-gemstones-for-libra-lagna), [Kumbh](/blog/best-gemstones-for-aquarius-lagna). **Kaph:** [Kark](/blog/best-gemstones-for-cancer-lagna), [Vrischik](/blog/best-gemstones-for-scorpio-lagna), [Meen](/blog/best-gemstones-for-pisces-lagna). Har link us lagna ke ratna guide par jaata hai.",
+      "BPHS 4.5 raashiyon ki prakriti batata hai, aur lagna ki raashi se aapki prakriti nikalti hai. **Pitta:** Mesh, Simha, Dhanu. **Vaat:** Vrishabh, Kanya, Makar.",
+      "**Mishra:** Mithun, Tula, Kumbh. **Kaph:** Kark, Vrischik, Meen. Har link us lagna ke ratna guide par jaata hai.",
       "Prakriti jaankar khaan-paan aur dincharya samajhne mein madad milti hai — par ilaaj hamesha vaidya ya doctor ki salaah se.",
       "Pitta prakriti mein garmi, tez paachan aur jaldi gussa aam lakshan maane jaate hain; vaat mein rookhapan, bechaini aur jodon ki takleef; kaph mein bhaaripan, sardi-zukaam aur dheema paachan; mishra mein in sab ka mel. Ye sirf pravritti hai — asli sharir ki prakriti vaidya nadi dekh kar batata hai.",
     ],
@@ -217,7 +218,7 @@ const PILLAR: PillarSection[] = [
     id: "kundli-mein-bimari-kaise-dekhein",
     h2: "Kundli mein bimari kaise dekhein — poora guide",
     paras: [
-      "Kundali mein sehat dekhne ka kram hai: lagna aur lagna-swami, phir Surya-Chandra, phir 6-8 bhav aur unke swami, phir dasha. Ye poora tareeka hamare Hindi guide [कुंडली में बीमारी कैसे देखें](/blog/kundli-mein-bimari-kaise-dekhein) mein vistaar se hai.",
+      "Kundali mein sehat dekhne ka kram hai: lagna aur lagna-swami, phir Surya-Chandra, phir 6-8 bhav aur unke swami, phir dasha. Ye poora tareeka hamare Hindi guide कुंडली में बीमारी कैसे देखें mein vistaar se hai.",
       "Calculator ye kram apne aap chalata hai aur har kadam ka nateeja dikhata hai, taaki aapko khud ganana na karni pade.",
     ],
   },
@@ -260,15 +261,15 @@ const PILLAR: PillarSection[] = [
     h2: "Kaun si mahadasha sehat par asar daalti hai?",
     paras: [
       "Jis grah ki dasha chal rahi hai wo agar 6ve ya 8ve bhav ka swami hai ya wahan baitha hai, to us samay sehat par dhyan zaroori maana jaata hai. Ye grah par nirbhar hai, 'bura grah' par nahi.",
-      "Vistaar se padhiye: [Shani Mahadasha](/blog/shani-mahadasha-effects-guide), [Rahu Mahadasha](/blog/rahu-mahadasha-effects-guide), [Ketu Mahadasha](/blog/ketu-mahadasha-vairagya-symptoms), [Mangal Mahadasha](/blog/mangal-mahadasha-energy-anger), [Surya Mahadasha](/blog/surya-mahadasha-government-job), [Guru Mahadasha](/blog/guru-mahadasha-wisdom-growth) aur [Budh Mahadasha](/blog/budh-mahadasha-career-mercury). Rahu ki antardasha ka asar [yahan](/blog/rahu-antardasha-confusion-symptoms) hai.",
+      "Vistaar se padhiye: [Shani Mahadasha](/blog/shani-mahadasha-effects-guide), [Rahu Mahadasha](/blog/rahu-mahadasha-effects-guide), [Ketu Mahadasha](/blog/ketu-mahadasha-vairagya-symptoms), Mangal Mahadasha, [Surya Mahadasha](/blog/surya-mahadasha-government-job), [Guru Mahadasha](/blog/guru-mahadasha-wisdom-growth) aur [Budh Mahadasha](/blog/budh-mahadasha-career-mercury). Rahu ki antardasha ka asar [yahan](/blog/rahu-antardasha-confusion-symptoms) hai.",
     ],
   },
   {
     id: "sade-sati-aur-sehat",
     h2: "Sade sati aur sehat — kya Shani hamesha bura?",
     paras: [
-      "Sade sati mein thakaan aur chinta ki baat aam hai, par [kya Sade Sati hamesha buri hai](/blog/is-sade-sati-always-bad)? Nahi — asar dasha aur kundali par nirbhar hai. Sehat, career aur paise par asar [yahan](/blog/sade-sati-career-money-health-marriage) samjhaya gaya hai.",
-      "Aapki sade sati chal rahi hai ya nahi, [Sade Sati Calculator](/calculators/free-sade-sati-calculator) se jaaniye, aur [Sade Sati ke upay](/blog/sade-sati-remedies) padhiye.",
+      "Sade sati mein thakaan aur chinta ki baat aam hai, par kya Sade Sati hamesha buri hai? Nahi — asar dasha aur kundali par nirbhar hai. Sehat, career aur paise par asar yahan samjhaya gaya hai.",
+      "Aapki sade sati chal rahi hai ya nahi, [Sade Sati Calculator](/calculators/free-sade-sati-calculator) se jaaniye, aur Sade Sati ke upay padhiye.",
     ],
   },
   {
@@ -276,14 +277,14 @@ const PILLAR: PillarSection[] = [
     h2: "Rahu-Ketu aur sehat",
     paras: [
       "Rahu-Ketu kisi raashi ke swami nahi, par jis ghar mein baithte hain wahan asar dete hain. Isliye areas to watch mein unke ghar ke ang aate hain.",
-      "Kaal Sarp yog ke sanket [yahan](/blog/kaal-sarp-dosh-signs-symptoms) aur jaanch [Kaal Sarp Dosh Calculator](/calculators/free-kaal-sarp-dosh-calculator) se. 2026 ke Rahu-Ketu gochar par [ye lekh](/blog/is-rahu-ketu-transit-2026-dangerous) padhiye.",
+      "Kaal Sarp yog ke sanket yahan aur jaanch [Kaal Sarp Dosh Calculator](/calculators/free-kaal-sarp-dosh-calculator) se. 2026 ke Rahu-Ketu gochar par [ye lekh](/blog/is-rahu-ketu-transit-2026-dangerous) padhiye.",
     ],
   },
   {
     id: "mangal-aur-chot",
     h2: "Mangal aur chot — 1st aur 8th ghar",
     paras: [
-      "Mangal ko chot, khoon aur sujan se joda jaata hai. Lagna ya 8ve ghar ka Mangal parampara mein dhyan ka sanket hai — isliye [1st house Mangal](/blog/mangal-dosh-1st-house-effects) aur [8th house Mangal](/blog/mangal-dosh-8th-house-effects) ke lekh padhne layak hain.",
+      "Mangal ko chot, khoon aur sujan se joda jaata hai. Lagna ya 8ve ghar ka Mangal parampara mein dhyan ka sanket hai — isliye 1st house Mangal aur 8th house Mangal ke lekh padhne layak hain.",
       "Mangal dosh ki poori jaanch [Manglik Dosh Calculator](/calculators/free-manglik-dosh-calculator) se, aur ye asal mein hai kya — [yahan](/blog/what-is-mangal-dosha).",
     ],
   },
@@ -332,7 +333,7 @@ const PILLAR: PillarSection[] = [
     id: "sehat-ke-liye-ratna",
     h2: "Sehat ke liye ratna — pehle kundali jaanchiye",
     paras: [
-      "Surya ke liye Manik, Chandra ke liye Moti, Mangal ke liye Moonga — par galat grah ka ratna nuksaan bhi kar sakta hai. Isliye pehle jaanch: [Moonga pehnein ya nahi](/calculators/free-should-i-wear-moonga) aur [Moonga ke fayde-nuksaan](/blog/moonga-red-coral-benefits-side-effects-hindi).",
+      "Surya ke liye Manik, Chandra ke liye Moti, Mangal ke liye Moonga — par galat grah ka ratna nuksaan bhi kar sakta hai. Isliye pehle jaanch: Moonga pehnein ya nahi aur Moonga ke fayde-nuksaan.",
       "Lagna ke hisaab se sahi ratna upar prakriti wale section ke links mein hai.",
     ],
   },
@@ -340,7 +341,7 @@ const PILLAR: PillarSection[] = [
     id: "pitra-dosh-aur-sehat",
     h2: "Pitra dosh aur sehat",
     paras: [
-      "Parampara mein pitra dosh ko parivaar mein baar-baar ki takleef se joda jaata hai. [Pitra dosh ke sanket](/blog/signs-of-pitra-dosh), [8th house pitra dosh](/blog/pitra-dosh-in-8th-house) aur [1st house pitra dosh](/blog/pitra-dosh-in-1st-house) padhiye.",
+      "Parampara mein pitra dosh ko parivaar mein baar-baar ki takleef se joda jaata hai. Pitra dosh ke sanket, 8th house pitra dosh aur 1st house pitra dosh padhiye.",
       "Jaanch [Pitra Dosh Calculator](/calculators/free-pitra-dosh-calculator) se muft hai.",
     ],
   },
@@ -348,7 +349,7 @@ const PILLAR: PillarSection[] = [
     id: "health-horoscope-2026",
     h2: "Health horoscope 2026 — gochar kab maayne rakhta hai",
     paras: [
-      "Saal bhar ka rashifal sabke liye ek jaisa hota hai. Asal asar tab aata hai jab gochar aapki chal rahi dasha ke saath mel khaye. [Shani gochar 2026](/blog/saturn-transit-2026) isi nazar se padhiye.",
+      "Saal bhar ka rashifal sabke liye ek jaisa hota hai. Asal asar tab aata hai jab gochar aapki chal rahi dasha ke saath mel khaye. Shani gochar 2026 isi nazar se padhiye.",
       "Apni raashi [Rashi Calculator](/calculators/free-rashi-calculator) se jaaniye.",
     ],
   },
@@ -457,11 +458,7 @@ const COMPARE = [
   { f: "Har ank ke saath shlok ka hawala", tv: "Haan", as: "Nahi", at: "Nahi" },
 ];
 
-const READ_MORE = [
-  { href: "/blog/vedic-health-astrology-kundli-guide", t: "Health Astrology — Complete Guide" },
-  { href: "/blog/kundli-mein-bimari-kaise-dekhein", t: "कुंडली में बीमारी कैसे देखें" },
-  { href: "/blog/manasik-swasthya-kundli-se", t: "कुंडली और मानसिक स्वास्थ्य" },
-  { href: "/blog/sade-sati-career-money-health-marriage", t: "Sade Sati — Health par asar" },
+const READ_MORE: { href: string; t: string }[] = [
 ];
 
 const MORE_CALC = [
@@ -660,6 +657,7 @@ export default function FreeHealthPredictionCalculatorPage() {
           </section>
 
           {/* ── Related reading ──────────────────────────────────────── */}
+          {READ_MORE.length > 0 && (
           <section className="rounded-2xl p-5 mb-6"
             style={{ background: '#0B0F1A', border: '1px solid rgba(255,255,255,0.07)' }}>
             <h2 className="text-2xl font-serif font-bold mb-4" style={{ color: GOLD }}>
@@ -673,6 +671,7 @@ export default function FreeHealthPredictionCalculatorPage() {
               ))}
             </ul>
           </section>
+          )}
 
           {/* ── Other calculators ────────────────────────────────────── */}
           <section className="rounded-2xl p-5"

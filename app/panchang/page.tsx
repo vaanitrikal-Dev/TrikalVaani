@@ -2,7 +2,12 @@
 // 🔱 TRIKAL VAANI — CEO PROTECTION HEADER
 // ════════════════════════════════════════════════════════════════════
 // File:    app/panchang/page.tsx
-// Version: v2.6 (18 Oct 2026)
+// Version: v2.7 (12 Dec 2026) — no links to removed pages (Rohiit approved 12 Dec 2026):
+//   /panchang/<date> and /panchang/<date>/<festival> answer 410 Gone since middleware v1.3,
+//   the life-domain pages (/career …) since middleware v1.4. So: today's CTA → /#birth-form,
+//   upcoming festivals shown as plain rows (the /events calendar link stays), the
+//   "पिछले दिनों का पंचांग" archive list removed, life-area chips → live service/calculator pages.
+// (previous) Version: v2.6 (18 Oct 2026)
 // Changes vs v2.5 (Rohiit, 18 Oct 2026 — festival calendar under Panchang):
 //   1. Site menu: <SiteNav /> added. This page had no menu at all, so the
 //      Panchang ▾ dropdown (SiteNav v3.1) led to a page you could not leave.
@@ -264,7 +269,7 @@ export default async function PanchangHubPage() {
     upcomingFestivals = (data ?? []) as FestivalRow[];
   } catch {}
 
-  const last7 = getLast7Days(today);
+  // v2.7: last-7-days archive removed (dated panchang pages are 410 Gone)
 
   const schema = {
     "@context": "https://schema.org",
@@ -324,7 +329,7 @@ export default async function PanchangHubPage() {
               </div>
               <div className="px-6 py-4 bg-amber-50">
                 <Link
-                  href={`/panchang/${today}`}
+                  href="/#birth-form"
                   className="inline-block rounded-lg bg-amber-600 text-white px-5 py-2.5 text-sm font-semibold hover:bg-amber-700 transition-colors"
                 >
                   पूरी जानकारी + व्यक्तिगत भविष्यवाणी →
@@ -353,9 +358,8 @@ export default async function PanchangHubPage() {
                     const diff = daysFromToday(f.date, today);
                     const label = diff === 0 ? "आज" : diff === 1 ? "कल" : `${diff} दिन बाद`;
                     return (
-                      <Link
+                      <div
                         key={`${f.date}-${f.festival_slug}`}
-                        href={`/panchang/${f.date}/${f.festival_slug}`}
                         className="flex items-center justify-between rounded-xl border border-gray-100 bg-white px-4 py-3 hover:border-amber-200 hover:bg-amber-50 transition-colors group"
                       >
                         <div>
@@ -373,7 +377,7 @@ export default async function PanchangHubPage() {
                             {label}
                           </span>
                         </div>
-                      </Link>
+                      </div>
                     );
                   })
                 )}
@@ -389,26 +393,6 @@ export default async function PanchangHubPage() {
 
             {/* Recent Panchang Archive */}
             <section>
-              <h2 className="text-xl font-bold text-gray-900 mb-4">📅 पिछले दिनों का पंचांग</h2>
-              <div className="space-y-2">
-                {last7.map((d) => (
-                  <Link
-                    key={d}
-                    href={`/panchang/${d}`}
-                    className="flex items-center justify-between rounded-xl border border-gray-100 bg-white px-4 py-3 hover:border-amber-200 hover:bg-amber-50 transition-colors group"
-                  >
-                    <span className="font-medium text-gray-800 text-sm group-hover:text-amber-700">
-                      {formatShort(d)}
-                    </span>
-                    {d === today && (
-                      <span className="text-xs bg-amber-100 text-amber-700 font-semibold px-2 py-1 rounded-full">
-                        आज
-                      </span>
-                    )}
-                  </Link>
-                ))}
-              </div>
-
               <div className="mt-6 rounded-xl bg-gradient-to-r from-amber-600 to-orange-600 p-5 text-white">
                 <h3 className="font-bold text-base">अपनी व्यक्तिगत भविष्यवाणी पाएं</h3>
                 <p className="text-amber-100 text-sm mt-1">
@@ -444,8 +428,8 @@ export default async function PanchangHubPage() {
             </p>
             <div className="flex flex-wrap gap-2">
               {[
-                ["करियर", "/career"], ["धन", "/wealth"], ["विवाह", "/marriage"],
-                ["स्वास्थ्य", "/health"], ["अध्यात्म", "/spirituality"], ["कानूनी", "/legal"],
+                ["करियर", "/services/career-pivot"], ["धन", "/services/wealth-reading"], ["विवाह", "/kundali-milan"],
+                ["स्वास्थ्य", "/calculators/free-health-prediction-calculator"], ["अध्यात्म", "/services/spiritual-purpose"],
               ].map(([label, href]) => (
                 <Link
                   key={href}

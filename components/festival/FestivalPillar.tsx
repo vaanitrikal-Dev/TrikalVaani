@@ -2,7 +2,19 @@
 // 🔱 TRIKAAL VAANI — CEO PROTECTION HEADER
 // ════════════════════════════════════════════════════════════════════════════
 // File:     components/festival/FestivalPillar.tsx
-// Version:  v3.1 (6 Nov 2026) — ONE PAGE, ALL CITIES (Rohiit's idea, approved 6 Nov 2026)
+// Version:  v3.2 (12 Dec 2026) — NO FALSE REVIEW STAMP (Rohiit: "Remove all my false review stamps")
+//
+// ── v3.2 ───────────────────────────────────────────────────────────────────
+// All festival_content rows carry reviewed_at = 18 Oct 2026 (bulk stamp) but
+// reviewed = false — Rohiit never reviewed these Gemini pages. So the footer
+// "Reviewed by Rohiit Gupta", the "Last reviewed" date and the JSON-LD
+// lastReviewed/reviewedBy now show ONLY when festival_content.reviewed = true
+// (realReviewedAt). Footer otherwise keeps only the engine sentence.
+// Also: the "Panchang for this day" link (/panchang/<date>, 410 since
+// middleware v1.3) is removed, and "Coming up" lists only festivals inside the
+// 92-day window (later ones answer 404). Data untouched. Nothing else changed.
+//
+// PREVIOUS: v3.1 (6 Nov 2026) — ONE PAGE, ALL CITIES (Rohiit's idea, approved 6 Nov 2026)
 //
 // ── v3.1 ───────────────────────────────────────────────────────────────────
 // Google thin-content manual action (6 Nov 2026). The national page becomes the
@@ -164,6 +176,7 @@ import SiteNav from "@/components/layout/SiteNav";
 import { callVM } from "@/lib/callVM";
 import CalculatorLinks from "@/components/seo/CalculatorLinks";
 import { isCityPageIndexable } from "@/lib/city-index-keep"; // v3.1
+import { isFestivalInIndexWindow } from "@/lib/index-policy"; // v3.2
 import citiesData from "@/app/data/cities.json";
 import { Infobox, TableOfContents, Glossary, References, CiteText } from "@/components/wiki/WikiBlocks";
 import {
@@ -201,6 +214,8 @@ export type Content = {
   hero_image?: unknown;
   // v3.0 — when Rohiit last reviewed this page (ISO timestamptz, null = not yet)
   reviewed_at?: string | null;
+  // v3.2 — true only when Rohiit really reviewed the row (all false on 12 Dec 2026)
+  reviewed?: boolean | null;
   seo_title: string | null; seo_description: string | null;
   direct_answer: string | null; quick_actions: string[] | null;
   significance: string | null;
@@ -256,6 +271,11 @@ function asObjList<T>(v: unknown): T[] {
 
 // v3.0 — same formatter as app/blog/[slug]/page.tsx: "18 Oct 2026, 3:11 PM IST".
 // Null for a missing or unparseable value, so the footer then shows no date.
+// v3.2 — the review date counts only when the row is really reviewed.
+function realReviewedAt(c: Content | null | undefined): string | null {
+  return c && c.reviewed === true && typeof c.reviewed_at === 'string' ? c.reviewed_at : null;
+}
+
 function formatReviewedIST(iso: string | null | undefined): string | null {
   if (!iso || typeof iso !== 'string') return null;
   const d = new Date(iso);
@@ -391,7 +411,8 @@ const L = {
     allIndia: (f: string) => `${f} (All-India)`,
     panchangDay: "Panchang for this day", allFestivals: "All festivals",
     calendar: "Festival Calendar",
-    footer: `Dates and timings computed by Trikaal Vaani's own engine. Reviewed by ${AUTHOR_NAME}, ${AUTHOR_TITLE}.`,
+    footer: "Dates and timings computed by Trikaal Vaani's own engine.",
+    reviewedBy: ` Reviewed by ${AUTHOR_NAME}, ${AUTHOR_TITLE}.`, // v3.2 — only when reviewed
     lastReviewed: "Last reviewed",
     knownAs: (st: string, f: string) => `In ${st}, ${f} is known as`,
   },
@@ -455,7 +476,8 @@ const L = {
     allIndia: (f: string) => `${f} (पूरे भारत)`,
     panchangDay: "इस दिन का पंचांग", allFestivals: "सभी त्योहार",
     calendar: "त्योहार कैलेंडर",
-    footer: `तारीख और समय की गणना त्रिकाल वाणी के अपने इंजन से। समीक्षा: ${AUTHOR_NAME}, ${AUTHOR_TITLE}।`,
+    footer: "तारीख और समय की गणना त्रिकाल वाणी के अपने इंजन से।",
+    reviewedBy: ` समीक्षा: ${AUTHOR_NAME}, ${AUTHOR_TITLE}।`, // v3.2 — only when reviewed
     lastReviewed: "अंतिम समीक्षा",
     knownAs: (st: string, f: string) => `${st} में ${f} को कहा जाता है`,
   },
@@ -1060,9 +1082,9 @@ function buildFestivalSchema(opts: {
       dateModified: new Date().toISOString().split("T")[0],
       mainEntityOfPage: {
         "@type": "WebPage", "@id": url,
-        // v3.0: only when Rohiit has actually reviewed the page
-        ...(content?.reviewed_at && formatReviewedIST(content.reviewed_at)
-          ? { lastReviewed: content.reviewed_at, reviewedBy: { "@id": `${SITE_URL}/#rohiit-gupta` } }
+        // v3.0/v3.2: only when Rohiit has actually reviewed the page (reviewed = true)
+        ...(realReviewedAt(content) && formatReviewedIST(realReviewedAt(content))
+          ? { lastReviewed: realReviewedAt(content), reviewedBy: { "@id": `${SITE_URL}/#rohiit-gupta` } }
           : {}),
       },
       author: {
@@ -1211,7 +1233,7 @@ export default async function FestivalPillar(
     : null;
 
   const faqs = asObjList<{ q: string; a: string }>(content?.faqs);
-  const reviewedLabel = formatReviewedIST(content?.reviewed_at); // v3.0
+  const reviewedLabel = formatReviewedIST(realReviewedAt(content)); // v3.0, v3.2 reviewed = true only
 
   // v2.5 — self-canonical URL for this exact route, and the graph built from it.
   const canonicalUrl = `${SITE_URL}${festivalHref(
@@ -1766,11 +1788,12 @@ export default async function FestivalPillar(
         </section>
       )}
 
-      {upcoming.length > 0 && (
+      {upcoming.some(o => isFestivalInIndexWindow(o.date)) && ( // v3.2
         <section className="my-12 border-t border-amber-900/40 pt-8">
           <h2 className="mb-6 text-2xl md:text-3xl font-bold text-amber-300" id={tid(`${t.comingUp(placeName)}`)}>{t.comingUp(placeName)}</h2>
           <ul className="grid gap-4 sm:grid-cols-2">
             {upcoming
+              .filter(o => isFestivalInIndexWindow(o.date)) // v3.2 — pages beyond 92 days answer 404
               .filter(o => !(o.festival_scope === "regional" && o.home_states?.length &&
                              city && !o.home_states.includes(city.state)))
               .map(o => (
@@ -1789,7 +1812,6 @@ export default async function FestivalPillar(
         <ul className="grid gap-3 sm:grid-cols-2 text-amber-300">
           {city && <li><Link href={`/${city.slug}/panchang`} className="hover:text-amber-300 transition">{t.panchangFor(placeName)}</Link></li>}
           {city && <li><Link href={festivalHref(lang, null, f.festival_slug, content?.page_slug ?? null)} className="hover:text-amber-300 transition">{t.allIndia(name)}</Link></li>}
-          <li><Link href={`/panchang/${f.date}`} className="hover:text-amber-300 transition">{t.panchangDay}</Link></li>
           <li><Link href="/events" className="hover:text-amber-300 transition">{t.allFestivals}</Link></li>
         </ul>
       </section>
@@ -1798,11 +1820,12 @@ export default async function FestivalPillar(
 
         <footer className="mt-16 border-t border-amber-900/40 pt-8 text-sm text-slate-400">
           {t.footer}
-          {/* v3.0: date only when festival_content.reviewed_at is set */}
+          {/* v3.2: "Reviewed by" + date only when festival_content.reviewed = true */}
           {reviewedLabel && (
             <>
+              {t.reviewedBy}
               {" · "}{t.lastReviewed}:{" "}
-              <time dateTime={content?.reviewed_at ?? undefined}>{reviewedLabel}</time>
+              <time dateTime={realReviewedAt(content) ?? undefined}>{reviewedLabel}</time>
             </>
           )}
         </footer>
@@ -1812,4 +1835,4 @@ export default async function FestivalPillar(
   );
 }
 
-// END — components/festival/FestivalPillar.tsx v3.1 | Trikaal Vaani | Rohiit Gupta
+// END — components/festival/FestivalPillar.tsx v3.2 | Trikaal Vaani | Rohiit Gupta

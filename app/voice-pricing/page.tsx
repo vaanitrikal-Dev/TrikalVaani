@@ -3,7 +3,8 @@
  * TRIKAL VAANI — Voice Pricing SEO Landing Page
  * CEO & Chief Vedic Architect: Rohiit Gupta
  * File: app/voice-pricing/page.tsx
- * VERSION: 2.2 — hreflang hi-IN → /hi/voice-pricing removed (404) (27 Nov 2026, Rohiit approved). Nothing else changed.
+ * VERSION: 2.3 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+ * (previous) VERSION: 2.2 — hreflang hi-IN → /hi/voice-pricing removed (404) (27 Nov 2026, Rohiit approved). Nothing else changed.
  * PREVIOUS: VERSION 2.1 — Site menu added (18 Oct 2026)
  * SIGNED: ROHIIT GUPTA, CEO
  *
@@ -320,9 +321,6 @@ export default function VoicePricingPage() {
             <div className="flex flex-wrap gap-4 justify-center mt-4 text-xs">
               <a href="/founder" className="underline" style={{ color: '#D4AF37' }}>
                 About Rohiit Gupta →
-              </a>
-              <a href="/learn" className="underline" style={{ color: '#D4AF37' }}>
-                Learn Vedic astrology →
               </a>
               <a href="/" className="underline" style={{ color: '#D4AF37' }}>
                 Free Kundli &amp; calculators →

@@ -2,7 +2,8 @@
 
 // ============================================================
 // File: app/calculators/free-foreign-spouse-calculator/page.tsx
-// Version: v2.5 (15 Nov 2026) — Radar report #15 PUSH: +1 H2, +1 FAQ (Ketu in the 7th house,
+// Version: v2.6 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+// (previous) Version: v2.5 (15 Nov 2026) — Radar report #15 PUSH: +1 H2, +1 FAQ (Ketu in the 7th house,
 //   Chamatkara Chintamani 10.7, quoted as written; the verse does not mention a foreign spouse).
 //   7th-lord-in-12th, what-indicates and calculator-free intents already answered — skipped.
 //   Link: /learn/navamsa-chart-guide. dateModified 2026-11-15.
@@ -158,7 +159,7 @@ const SECTIONS: FsSection[] = [
     paras: [
       'Ye calculator **chhe alag blocks** par score banata hai, aur har block ke peeche ek classical niyam hai — koi ek "yog haan/na" nahi. **7th house aur uska swami** (jeevansaathi ka bhaav), **Navamsa D-9 ki pushti**, **Rahu ka 7th se sambandh**, **12th house ka jud\'av** (door desh ka bhaav), **Shukra aur Darakaraka**, aur **abhi chal rahi Dasha**. Score ke saath har point ki wajah aur asli number bhi dikhta hai.',
       'Kundali banane ke liye teen cheezein chahiye — janm tithi, **sateek janm samay**, aur janm sthan. Samay par zor isliye hai kyunki **7th house aur poora Navamsa dono lagna se bante hain**, aur lagna har do ghante mein badal jaata hai. Pandrah minute ki galti 7th house ka swami badal sakti hai, aur uske saath poora jawab.',
-      'Poora shastriya aadhar [विदेशी जीवनसाथी ज्योतिष — NRI विवाह योग](/blog/foreign-spouse-marriage-settlement-astrology-hindi) mein hai, aur angrezi mein [Foreign Spouse Astrology — NRI Marriage Yog](/blog/foreign-spouse-marriage-settlement-astrology) par. Videsh mein basne ka yog alag cheez hai — uske liye [विदेश बसना कैलकुलेटर](/calculators/free-foreign-settlement-calculator) hai.',
+      'Poora shastriya aadhar विदेशी जीवनसाथी ज्योतिष — NRI विवाह योग mein hai, aur angrezi mein Foreign Spouse Astrology — NRI Marriage Yog par. Videsh mein basne ka yog alag cheez hai — uske liye [विदेश बसना कैलकुलेटर](/calculators/free-foreign-settlement-calculator) hai.',
       'Ek baat jo score padhne se pehle jaan lena zaroori hai: **ye chhe blocks barabar weight nahi rakhte.** Rahu ka 7th se seedha sambandh aur Navamsa ki pushti sabse bhaari hain; Shukra ka sanket sabse halka. Isliye do log jinka total score lagbhag ek jaisa ho, unki wajah bilkul alag ho sakti hai — aur breakdown wahi dikhata hai. Sirf number dekh kar nikal jaana is page ka sabse kam upyogi tareeka hai.',
       'Aur ek seema jo har jyotishiya tool par lagu hoti hai: **ye yog ki prabalta naapta hai, ghatna ki nishchitta nahi.** Prabal yog wale bahut se logon ki shaadi apne hi samaj mein hoti hai, aur kamzor yog wale bahut se log videsh mein bas jaate hain. Kundali pravritti batati hai; faisle aap lete hain, aur paristhitiyan bhi apna hissa dalti hain.',
     ],
@@ -167,9 +168,9 @@ const SECTIONS: FsSection[] = [
     id: 'what-indicates',
     h2: 'What Indicates a Foreign Spouse in Astrology? — Signs in the Birth Chart',
     paras: [
-      'Classically, five things point to a spouse from outside your own community, region or country. **Rahu connected to the 7th house** is the most quoted of them — Rahu is the karaka of the foreign, the unfamiliar and the culturally other, so its presence in or aspect on the marriage house is the single strongest classical indicator. The mechanism is set out in [Rahu Ketu and foreign settlement](/blog/rahu-ketu-foreign-settlement-astrology).',
+      'Classically, five things point to a spouse from outside your own community, region or country. **Rahu connected to the 7th house** is the most quoted of them — Rahu is the karaka of the foreign, the unfamiliar and the culturally other, so its presence in or aspect on the marriage house is the single strongest classical indicator. The mechanism is set out in Rahu Ketu and foreign settlement.',
       '**The 7th lord placed in the 12th, 9th or 3rd house** is the second — all three are houses of distance, and the 12th in particular is the house of foreign lands. **The 12th lord connected to the 7th** works the same way from the other direction. **Venus** — the natural karaka of marriage — sitting in a dual sign or connected to Rahu adds to it. And **Darakaraka**, the Jaimini spouse significator, placed in the 9th or 12th is a direct pointer that the spouse comes from far away.',
-      'What none of these do is guarantee anything. They describe a **pattern of likelihood**, not an outcome, and their strength is graded rather than binary — which is why the calculator returns a score with reasons rather than a yes or a no. The house-by-house reference is at [Houses of foreign settlement astrology](/blog/houses-foreign-settlement-astrology-reference) and the planet-by-planet one at [Planets for foreign settlement](/blog/planets-foreign-settlement-astrology-reference-hindi).',
+      'What none of these do is guarantee anything. They describe a **pattern of likelihood**, not an outcome, and their strength is graded rather than binary — which is why the calculator returns a score with reasons rather than a yes or a no. The house-by-house reference is at Houses of foreign settlement astrology and the planet-by-planet one at Planets for foreign settlement.',
       'One correction worth making, because it costs people money. **A single indicator is not a yog.** Rahu in the 7th on its own is extremely common — it appears in roughly one chart in twelve by placement alone, before aspects are counted. If that were sufficient, one person in twelve would marry a foreigner, which is obviously not what happens. The classical requirement is **convergence**: two or three independent indicators agreeing, and the Navamsa confirming rather than contradicting them.',
       'This is also why the score is out of a total rather than a yes or no. A chart with Rahu in the 7th and nothing else scores low and should. A chart with the 7th lord in the 12th, Darakaraka in the 9th and the Navamsa placing the 7th lord in a movable sign scores high, and the reasons are printed so you can check them against your own chart rather than take them on trust.',
     ],
@@ -180,7 +181,7 @@ const SECTIONS: FsSection[] = [
     paras: [
       'Often, yes — and this is one of the cleanest combinations in the whole subject. The **7th house is the spouse; the 12th house is distant lands, and also what lies outside your familiar world.** When the lord of the 7th sits in the 12th, the classical reading is that the spouse is found away from home: another country, another state, or simply outside your own community.',
       'But two qualifications matter, and skipping them is where most free tools go wrong. First, **the Navamsa has to confirm it.** If the D-9 places the 7th lord comfortably at home, the Rasi placement weakens considerably. Second, **the 12th house is not only foreign lands** — it also signifies expenditure, isolation and loss, so a badly afflicted 7th lord there can indicate distance in the relationship rather than distance in geography. A strong 7th lord in the 12th and a weak one read very differently.',
-      'The honest position: this placement raises the probability meaningfully, and the calculator scores it accordingly — but it never decides the answer alone. Deeper reading is in [बारहवां भाव और विदेश](/blog/12th-house-foreign-settlement-astrology-hindi), and if the concern is marriage delay rather than a foreign match, [7th house weak — 11 symptoms](/blog/7th-house-weak-marriage-delay-reasons) is the more useful page.',
+      'The honest position: this placement raises the probability meaningfully, and the calculator scores it accordingly — but it never decides the answer alone. Deeper reading is in बारहवां भाव और विदेश, and if the concern is marriage delay rather than a foreign match, [7th house weak — 11 symptoms](/blog/7th-house-weak-marriage-delay-reasons) is the more useful page.',
     ],
   },
   {
@@ -188,7 +189,7 @@ const SECTIONS: FsSection[] = [
     h2: "What Brihat Parashara Hora Shastra Says About the 7th Lord in the 12th House",
     paras: [
       "Brihat Parashara Hora Shastra (adhyaya 24, shlok 84) gives this placement one verse: **दारेशे व्ययगे जातो दरिद्रः कृपणोऽपि वा** — the native may be short of money or tight-fisted, the wife is fond of spending, and the living may come from cloth. **The verse does not mention a foreign spouse or another country.** It reads the 12th house (foreign lands and expenses) as outflow. And it is one placement read alone: a strong, well-aspected 7th lord shows far less of it.",
-      "**Practice reading, not the verse:** the foreign-spouse meaning comes from later practice, which treats the 12th as distance from the birthplace. The calculator above scores it that way, as one block of six. The fuller basis is in [विदेशी जीवनसाथी की भविष्यवाणी](/learn/foreign-spouse-prediction).",
+      "**Practice reading, not the verse:** the foreign-spouse meaning comes from later practice, which treats the 12th as distance from the birthplace. The calculator above scores it that way, as one block of six. The fuller basis is in विदेशी जीवनसाथी की भविष्यवाणी.",
     ],
   },
   {
@@ -197,7 +198,7 @@ const SECTIONS: FsSection[] = [
     paras: [
       'Ye is poore page ki sabse zaroori baat hai: **shaadi rasi chart se nahi, Navamsa (D-9) se padhi jaati hai** — bilkul waise jaise career Dasamsa (D-10) se padha jaata hai. Rasi chart ka 7th house **vaada** dikhata hai; Navamsa batati hai ki wo vaada **nibhega ya nahi**. Jo tool sirf 7th house dekh kar jawab de de, wo aadha kaam kar raha hai — aur zyadatar muft tools yahi karte hain.',
       'Navamsa mein kya dekha jaata hai: **7th house ka swami D-9 mein kahan gaya**, kya wo wahan bhi door ke bhaavon (9th, 12th) se juda hai, **Rahu ki D-9 mein sthiti**, aur **Darakaraka** — Jaimini paddhati ka wo graha jiski degree saat grahon mein sabse kam ho, jo jeevansaathi ka pratinidhi maana jaata hai. Darakaraka ka 9th ya 12th mein hona seedha ishara hai ki jeevansaathi door se aayega.',
-      'Jab Rasi aur Navamsa **dono** ek hi ishara dein, tabhi yog ko prabal maana jaata hai — aur upar wala calculator dono ko alag-alag score karta hai taaki aapko dikhe ki pushti mili ya nahi. Saare divisional charts (D1, D4, D9, D10, D24) ka kaam [दशांश कुंडली और विदेश](/blog/divisional-charts-foreign-settlement-astrology-hindi) mein samjhaya gaya hai.',
+      'Jab Rasi aur Navamsa **dono** ek hi ishara dein, tabhi yog ko prabal maana jaata hai — aur upar wala calculator dono ko alag-alag score karta hai taaki aapko dikhe ki pushti mili ya nahi. Saare divisional charts (D1, D4, D9, D10, D24) ka kaam दशांश कुंडली और विदेश mein samjhaya gaya hai.',
       'Navamsa ke baare mein ek aam galatfehmi: log samajhte hain ki D-9 koi "alag kundali" hai. Aisa nahi hai — **Navamsa usi janm-kundali ka nauva vibhajan hai**, har rashi ko nau hisson mein baant kar banaya gaya. Isliye wo Rasi chart se alag jaankari nahi deta, balki **usi jaankari ki gehrai** deta hai: Rasi kya vaada karti hai, aur Navamsa kitna us vaade ko sahara deti hai.',
       'Vyavhaar mein sabse zyada kaam ki sthiti wo hoti hai jahan **dono aapas mein sahmat na hon** — Rasi mein prabal videshi yog, par Navamsa mein 7th ka swami sthir aur ghar par. Aise chart mein aksar rishta videshi shuru hota hai par nibhata sthaniya hi hai, ya videsh jaakar wapas lautna padta hai. Ye baarikee sirf D-9 dekhne se milti hai, aur yahi wo cheez hai jo zyadatar muft tools chhod dete hain.',
     ],
@@ -208,7 +209,7 @@ const SECTIONS: FsSection[] = [
     paras: [
       '**राहु** को विदेश का कारक कहा जाता है, और यह सही है — पर आधा सही। राहु का असली अर्थ है **जो अपना नहीं है**: अनजान, बाहरी, अलग संस्कृति का। इसीलिए सातवें भाव से राहु का सम्बन्ध सिर्फ "विदेशी पति/पत्नी" नहीं, बल्कि **अपनी जाति, भाषा, धर्म या क्षेत्र से बाहर का जीवनसाथी** भी बताता है। व्यवहार में भारत में यह दूसरा रूप कहीं ज़्यादा आम है, और यही वह बात है जो ज़्यादातर टूल छोड़ देते हैं।',
       '**दारकारक** जैमिनी पद्धति का शब्द है और इसे समझना आसान है: **सात ग्रहों में जिसकी डिग्री सबसे कम हो, वही दारकारक है** — और वह जीवनसाथी का प्रतिनिधि माना जाता है। यह पराशर पद्धति के सातवें भाव से अलग और स्वतंत्र संकेत है, इसीलिए जब दोनों एक ही बात कहें तो योग बहुत मज़बूत माना जाता है। दारकारक का नवम या द्वादश भाव में होना सीधा इशारा है कि जीवनसाथी दूर से आएगा।',
-      'एक व्यावहारिक चेतावनी: **अकेला राहु काफी नहीं है।** सातवें भाव में राहु सिर्फ स्थिति से ही लगभग हर बारहवें व्यक्ति की कुंडली में मिलता है, दृष्टियाँ गिनने से पहले ही। अगर इतना काफी होता तो हर बारहवाँ व्यक्ति विदेशी से विवाह करता, जो स्पष्ट रूप से नहीं होता। शास्त्रीय शर्त **मेल** की है — दो या तीन स्वतंत्र संकेत एक ही दिशा में, और नवमांश उनका खंडन न करे। पूरा विश्लेषण [राहु-केतु और विदेश](/blog/rahu-ketu-foreign-settlement-astrology-hindi) में है।',
+      'एक व्यावहारिक चेतावनी: **अकेला राहु काफी नहीं है।** सातवें भाव में राहु सिर्फ स्थिति से ही लगभग हर बारहवें व्यक्ति की कुंडली में मिलता है, दृष्टियाँ गिनने से पहले ही। अगर इतना काफी होता तो हर बारहवाँ व्यक्ति विदेशी से विवाह करता, जो स्पष्ट रूप से नहीं होता। शास्त्रीय शर्त **मेल** की है — दो या तीन स्वतंत्र संकेत एक ही दिशा में, और नवमांश उनका खंडन न करे। पूरा विश्लेषण राहु-केतु और विदेश में है।',
     ],
   },
   {
@@ -216,7 +217,7 @@ const SECTIONS: FsSection[] = [
     h2: 'Foreign Settlement After Marriage — Astrology and Calculator',
     paras: [
       "Marrying someone from abroad and **settling abroad yourself after marriage** are two different yogs, and a chart can carry one without the other. The foreign-spouse yog is read from the **7th house, its lord, Rahu, Darakaraka and the Navamsa**. Settlement after marriage adds a second layer: the **12th house** (residence away from birthplace), the **4th house** (home and roots — an afflicted or weak 4th loosens them), and the **9th** (long journeys). When the 7th lord connects to the 12th **and** the 4th lord is weak or tied to the 12th, the classical reading is that marriage itself becomes the route abroad.",
-      "Timing comes from the Dasha: settlement usually happens in the period of a planet linked to both the 7th and the 12th, or of Rahu when it touches either. Run this calculator for the spouse side, then the [Foreign Settlement Calculator](/calculators/free-foreign-settlement-calculator) for the residence side — together they answer the after-marriage question better than either alone. The full combined reading is in [Foreign Spouse Astrology — NRI Marriage Yog](/blog/foreign-spouse-marriage-settlement-astrology).",
+      "Timing comes from the Dasha: settlement usually happens in the period of a planet linked to both the 7th and the 12th, or of Rahu when it touches either. Run this calculator for the spouse side, then the [Foreign Settlement Calculator](/calculators/free-foreign-settlement-calculator) for the residence side — together they answer the after-marriage question better than either alone. The full combined reading is in Foreign Spouse Astrology — NRI Marriage Yog.",
     ],
   },
   {
@@ -241,7 +242,7 @@ const SECTIONS: FsSection[] = [
     paras: [
       'सीधा और असहज जवाब: **कुंडली से किसी एक देश का नाम निकालना ईमानदारी से मुमकिन नहीं है।** न शास्त्र में देशों की सूची है, न कोई ऐसा नियम जो "कनाडा" और "ऑस्ट्रेलिया" में फर्क कर सके। जो टूल या ज्योतिषी आपको सीधा देश बता दे, वह अनुमान बेच रहा है — और यह बात हमारे अपने व्यापार के खिलाफ जाती है, फिर भी सच है।',
       'जो **सचमुच** निकाला जा सकता है वह दो चीजें हैं। पहली, **दिशा** — 7th house के स्वामी की राशि और उसका तत्व परंपरा में एक दिशा से जोड़े जाते हैं, और वह दिशा result में दी जाती है। दूसरी, और ज्यादा उपयोगी, **"अपने समाज से बाहर" का इशारा** — यानी जीवनसाथी आपकी जाति, भाषा, धर्म या क्षेत्र से बाहर का होगा या नहीं। व्यवहार में ज्यादातर "विदेशी जीवनसाथी" योग असल में यही निकलते हैं।',
-      'पूरा तर्क, और परंपरा में देश-दिशा का सम्बन्ध कहाँ तक जाता है, यह [मैं किस देश में बसूंगा?](/blog/which-country-foreign-settlement-astrology-hindi) में खोला गया है। और अगर सवाल **कब** का है — वीजा, PR, या शादी का समय — तो वह दशा का विषय है: [दशा और गोचर का समय](/blog/dasha-transit-foreign-settlement-astrology-hindi) और [वीजा, PR व ग्रीन कार्ड ज्योतिष](/blog/visa-pr-green-card-foreign-settlement-astrology-hindi) उसी के लिए हैं।',
+      'पूरा तर्क, और परंपरा में देश-दिशा का सम्बन्ध कहाँ तक जाता है, यह मैं किस देश में बसूंगा? में खोला गया है। और अगर सवाल **कब** का है — वीजा, PR, या शादी का समय — तो वह दशा का विषय है: दशा और गोचर का समय और वीजा, PR व ग्रीन कार्ड ज्योतिष उसी के लिए हैं।',
     ],
   },
   {
@@ -250,7 +251,7 @@ const SECTIONS: FsSection[] = [
     paras: [
       'यह खंड इसलिए है क्योंकि इस पेज पर आने वाले बहुत से लोग असल में **एक ठोस रिश्ता सामने रखकर** आते हैं, कोई सामान्य सवाल लेकर नहीं। और वहाँ कुंडली की भूमिका सीमित है, यह साफ कहना चाहिए।',
       'ज्योतिष जो बता सकता है: क्या आपकी कुंडली में **विदेशी जीवनसाथी का योग** है, वह **कितना प्रबल** है, और चल रही **दशा** उसे सहारा दे रही है या नहीं। ज्योतिष जो **नहीं** बता सकता: सामने वाला व्यक्ति भरोसेमंद है या नहीं, उसकी नौकरी और वीज़ा की स्थिति क्या है, या शादी के बाद आप उस देश में खुश रहेंगे या नहीं। ये जाँच के विषय हैं, गणना के नहीं।',
-      'इसलिए क्रम यह रखिए: पहले **कागज़ात और तथ्य** जाँचिए — यह किसी भी NRI रिश्ते में पहली प्राथमिकता है। फिर, अगर रिश्ता आगे बढ़े, तो **दोनों कुंडलियाँ मिलाइए** — [कुंडली मिलान](/kundali-milan) में अष्टकूट के 36 गुण, मांगलिक दोष और दोनों के सातवें भाव व नवमांश का आपसी मिलान देखा जाता है। यह पेज उसका विकल्प नहीं, उससे पहले का कदम है। और वीज़ा-PR की ज्योतिषीय बनाम कानूनी हकीकत [वीजा, PR व ग्रीन कार्ड ज्योतिष](/blog/visa-pr-green-card-foreign-settlement-astrology-hindi) में अलग से खोली गई है।',
+      'इसलिए क्रम यह रखिए: पहले **कागज़ात और तथ्य** जाँचिए — यह किसी भी NRI रिश्ते में पहली प्राथमिकता है। फिर, अगर रिश्ता आगे बढ़े, तो **दोनों कुंडलियाँ मिलाइए** — [कुंडली मिलान](/kundali-milan) में अष्टकूट के 36 गुण, मांगलिक दोष और दोनों के सातवें भाव व नवमांश का आपसी मिलान देखा जाता है। यह पेज उसका विकल्प नहीं, उससे पहले का कदम है। और वीज़ा-PR की ज्योतिषीय बनाम कानूनी हकीकत वीजा, PR व ग्रीन कार्ड ज्योतिष में अलग से खोली गई है।',
     ],
   },
   {
@@ -267,8 +268,8 @@ const SECTIONS: FsSection[] = [
     h2: 'Score aa gaya — ab kya karein',
     paras: [
       '**Score achha aaya:** iska matlab sirf itna hai ki videshi jeevansaathi ke classical yog aapki kundali mein prabal hain. Ye **nahi** batata ki jis vyakti ki baat chal rahi hai, unke saath nibhegi ya nahi — uske liye **dono** kundaliyan milani padti hain. [Kundali Milan](/kundali-milan) mein Ashtakoot ke 36 gun, Manglik dosh aur dono ke 7th house va Navamsa ka aapsi milaan dekha jaata hai. Gun-ankon ka asli matlab [36 Guna Milan](/blog/36-guna-milan-explained) mein hai.',
-      '**Score kam aaya:** iska matlab **bilkul nahi** hai ki shaadi nahi hogi. Shaadi ka yog alag cheez hai aur wo poori tarah maujood ho sakta hai — ye calculator sirf "videshi" wale pehlu ko naapta hai. Agar vivah mein vilamb ho raha hai to wajah kahin aur hai: [मांगलिक दोष](/calculators/free-manglik-dosh-calculator) ya chal rahi [दशा](/calculators/free-dasha-calculator), dono muft check kar lijiye. Saatve bhaav ka mangal alag se [सातवें भाव में मंगल दोष](/blog/mangal-dosh-7th-house-effects-hindi) mein hai.',
-      'Aur agar aapka asli sawaal shaadi nahi, **videsh mein basna** hai, to wo alag yog hai aur alag tool: [विदेश बसना कैलकुलेटर](/calculators/free-foreign-settlement-calculator) aur poora [Foreign Settlement hub](/foreign-settlement). Dono aksar saath chalte hain par ek doosre par nirbhar nahi hain.',
+      '**Score kam aaya:** iska matlab **bilkul nahi** hai ki shaadi nahi hogi. Shaadi ka yog alag cheez hai aur wo poori tarah maujood ho sakta hai — ye calculator sirf "videshi" wale pehlu ko naapta hai. Agar vivah mein vilamb ho raha hai to wajah kahin aur hai: [मांगलिक दोष](/calculators/free-manglik-dosh-calculator) ya chal rahi [दशा](/calculators/free-dasha-calculator), dono muft check kar lijiye. Saatve bhaav ka mangal alag se सातवें भाव में मंगल दोष mein hai.',
+      'Aur agar aapka asli sawaal shaadi nahi, **videsh mein basna** hai, to wo alag yog hai aur alag tool: [विदेश बसना कैलकुलेटर](/calculators/free-foreign-settlement-calculator) aur poora Foreign Settlement hub. Dono aksar saath chalte hain par ek doosre par nirbhar nahi hain.',
     ],
   },
   {
@@ -308,7 +309,7 @@ const SECTIONS: FsSection[] = [
     h2: "विदेशी लड़के से शादी का योग — लड़की की कुंडली में क्या देखें?",
     paras: [
       "लड़की की कुंडली में पति का विचार **सप्तम भाव** (7th house = शादी और साथी) से होता है। बृहत् पराशर होरा शास्त्र (अध्याय 80, श्लोक 4) कहता है **सप्तमे पतिसौभाग्यं** — सातवाँ भाव पति का सौभाग्य दिखाता है। उसी अध्याय का श्लोक 17 जोड़ता है **चरभे च प्रवासी स्यात्** — सप्तम में चर राशि (मेष, कर्क, तुला, मकर) हो तो पति प्रवासी, यानी घर से दूर रहने या यात्रा करने वाला होता है। श्लोक \"विदेशी\" शब्द नहीं कहता; दूरी को विदेश पढ़ना बाद की परंपरा है।",
-      "इसलिए अकेली चर राशि फ़ैसला नहीं करती। विदेशी लड़के का योग तब मज़बूत माना जाता है जब साथ में **राहु** का सप्तम से सम्बन्ध हो, **सप्तमेश** 12th (दूर देश) या 9th (लम्बी यात्रा) भाव में हो, और नवमांश (D-9) भी वही दिखाए। ऊपर दिए calculator में राहु, सप्तमेश, 12th भाव और नवमांश के अंक अलग-अलग दिखते हैं। अपनी जाति या समाज से बाहर विवाह का पहलू [अंतरजातीय विवाह की संभावना](/learn/chances-of-inter-caste-marriage) में अलग से है।",
+      "इसलिए अकेली चर राशि फ़ैसला नहीं करती। विदेशी लड़के का योग तब मज़बूत माना जाता है जब साथ में **राहु** का सप्तम से सम्बन्ध हो, **सप्तमेश** 12th (दूर देश) या 9th (लम्बी यात्रा) भाव में हो, और नवमांश (D-9) भी वही दिखाए। ऊपर दिए calculator में राहु, सप्तमेश, 12th भाव और नवमांश के अंक अलग-अलग दिखते हैं। अपनी जाति या समाज से बाहर विवाह का पहलू अंतरजातीय विवाह की संभावना में अलग से है।",
     ],
   },
   {
@@ -316,7 +317,7 @@ const SECTIONS: FsSection[] = [
     h2: "Physical Appearance of Spouse in Astrology — What the Classical Texts Actually Say",
     paras: [
       "Brihat Parashara Hora Shastra describes the spouse's **nature and attractiveness**, not height, complexion or a face. For a woman's chart it reads the sign or Navamsa of the **7th house (marriage and partner)**: in a sign of Venus the husband is **कान्तः** — handsome and well liked (adhyaya 80, shlok 23); in Cancer, **कान्तः कामी मृदुः** — attractive, affectionate and gentle (shlok 25); in a sign of Mercury, learned and skilled in the arts (shlok 22); in a sign of Jupiter, virtuous and self-controlled (shlok 23).",
-      "For a man's chart, adhyaya 33, shlok 47 (**द्यूने चन्द्रगुरु यस्य भार्या तस्यातिसुन्दरी**) says Moon and Jupiter in the 7th from the Karakamsha give a very beautiful wife, and Mercury there a wife skilled in the arts. Chapter 80 adds the limit: **मिश्रे मिश्रफलं वाच्यं** — mixed influences give mixed results, weighed by the strength of sign and Navamsa. The calculator above does not score appearance; how the Navamsa is read is in the [Navamsa chart guide](/learn/navamsa-chart-guide).",
+      "For a man's chart, adhyaya 33, shlok 47 (**द्यूने चन्द्रगुरु यस्य भार्या तस्यातिसुन्दरी**) says Moon and Jupiter in the 7th from the Karakamsha give a very beautiful wife, and Mercury there a wife skilled in the arts. Chapter 80 adds the limit: **मिश्रे मिश्रफलं वाच्यं** — mixed influences give mixed results, weighed by the strength of sign and Navamsa. The calculator above does not score appearance; how the Navamsa is read is in the Navamsa chart guide.",
     ],
   },
   {
@@ -324,7 +325,7 @@ const SECTIONS: FsSection[] = [
     h2: "Does Ketu in the 7th House Indicate a Foreign Spouse?",
     paras: [
       "Not by itself, and the classical verse does not say so. **Ketu** (the south node — detachment and the unusual) in the **7th house (marriage and partner)** is read differently from Rahu. Chamatkara Chintamani (adhyaya 10, shlok 7) opens its Ketu-in-the-7th verse with **शिखी सप्तमे भूयसी मार्गचिन्ता** — Ketu in the 7th brings much concern with journeys — and adds **कीटगः सर्वदालाभकारी**: in Scorpio it is always gainful. The same verse notes strain around the spouse and expenses, but it is one placement, weighed against the 7th lord and the Navamsa. **It never mentions a foreign spouse.**",
-      "**Practice reading, not the verse:** Ketu in the 7th always means Rahu in the 1st, and some practitioners read that axis as a partner from a different background. This calculator gives Ketu no points of its own; its foreign-spouse weight goes to Rahu in or aspecting the 7th, the 7th lord in the 12th or 9th, Darakaraka and Navamsa confirmation. If Ketu sits in your 7th, check those blocks in your result above — if they are quiet, Ketu describes the nature of the bond, not its geography. How the Navamsa weighs it is in the [Navamsa chart guide](/learn/navamsa-chart-guide).",
+      "**Practice reading, not the verse:** Ketu in the 7th always means Rahu in the 1st, and some practitioners read that axis as a partner from a different background. This calculator gives Ketu no points of its own; its foreign-spouse weight goes to Rahu in or aspecting the 7th, the 7th lord in the 12th or 9th, Darakaraka and Navamsa confirmation. If Ketu sits in your 7th, check those blocks in your result above — if they are quiet, Ketu describes the nature of the bond, not its geography. How the Navamsa weighs it is in the Navamsa chart guide.",
     ],
   },
 ];
@@ -332,25 +333,9 @@ const SECTIONS: FsSection[] = [
 type FsLink = { href: string; label: string; note: string };
 
 const HUB_HI: FsLink[] = [
-  { href: '/blog/foreign-spouse-marriage-settlement-astrology-hindi', label: 'विदेशी जीवनसाथी ज्योतिष', note: 'NRI विवाह योग — पूरी गाइड' },
-  { href: '/blog/divisional-charts-foreign-settlement-astrology-hindi', label: 'दशांश कुंडली — D1, D9, D10, D24', note: 'Navamsa यहीं समझिए' },
-  { href: '/blog/rahu-ketu-foreign-settlement-astrology-hindi', label: 'राहु-केतु और विदेश', note: 'सबसे प्रबल संकेत' },
-  { href: '/blog/12th-house-foreign-settlement-astrology-hindi', label: 'बारहवां भाव और विदेश', note: 'दूर देश का भाव' },
-  { href: '/blog/which-country-foreign-settlement-astrology-hindi', label: 'किस देश में बसूंगा?', note: 'ईमानदार जवाब' },
-  { href: '/blog/foreign-settlement-yoga-diagnostic-hindi', label: 'क्या मेरे पास विदेश योग है?', note: 'मुफ्त निदान' },
-  { href: '/blog/dasha-transit-foreign-settlement-astrology-hindi', label: 'दशा और गोचर का समय', note: 'कब — यही असली सवाल' },
-  { href: '/blog/visa-pr-green-card-foreign-settlement-astrology-hindi', label: 'वीजा, PR, ग्रीन कार्ड', note: 'योग बनाम कानूनी हकीकत' },
-  { href: '/blog/sapne-mein-videsh-jana-videshi-shaadi-ka-matlab', label: 'सपने में विदेश या विदेशी शादी', note: 'स्वप्न शास्त्र' },
 ];
 
 const HUB_EN: FsLink[] = [
-  { href: '/blog/foreign-spouse-marriage-settlement-astrology', label: 'Foreign Spouse Astrology', note: 'NRI marriage yog — full guide' },
-  { href: '/blog/houses-foreign-settlement-astrology-reference', label: 'Houses reference', note: '1st, 3rd, 6th, 7th, 10th, 11th' },
-  { href: '/blog/planets-foreign-settlement-astrology-reference-hindi', label: 'Planets reference', note: 'Saturn, Moon, Jupiter, Venus…' },
-  { href: '/blog/rahu-ketu-foreign-settlement-astrology', label: 'Rahu Ketu and foreign settlement', note: 'The strongest indicator' },
-  { href: '/blog/divisional-charts-foreign-settlement-astrology', label: 'Divisional charts', note: 'Why D-9 decides marriage' },
-  { href: '/blog/which-country-foreign-settlement-astrology', label: 'Which country will I settle in?', note: 'What astrology can honestly say' },
-  { href: '/blog/foreign-settlement-yoga-complete-guide', label: 'Foreign Settlement Yoga', note: 'The complete guide' },
   { href: '/blog/7th-house-weak-marriage-delay-reasons', label: '7th house weak — 11 symptoms', note: 'When the issue is delay, not distance' },
   { href: '/blog/36-guna-milan-explained', label: '36 Guna Milan explained', note: 'What the score really means' },
 ];
@@ -476,10 +461,12 @@ export default function FreeForeignSpouseCalculatorPage() {
               Har vishay par alag vistrit lekh — hindi aur angrezi dono mein. Sabse pehle Navamsa wala padhiye, kyunki shaadi wahin se padhi jaati hai.
             </p>
             <div className="grid gap-6 md:grid-cols-2">
+              {HUB_HI.length > 0 && (
               <div>
                 <h3 className="mb-2 pb-1.5 text-sm font-bold border-b" style={{ color: '#e2e8f0', borderColor: 'rgba(212,175,55,0.25)' }}>हिंदी में</h3>
                 <FsHub items={HUB_HI} />
               </div>
+              )}
               <div>
                 <h3 className="mb-2 pb-1.5 text-sm font-bold border-b" style={{ color: '#e2e8f0', borderColor: 'rgba(212,175,55,0.25)' }}>In English</h3>
                 <FsHub items={HUB_EN} />
@@ -491,7 +478,7 @@ export default function FreeForeignSpouseCalculatorPage() {
             <h2 className="text-base font-bold m-0 mb-3" style={{ color: GOLD }}>Aur padhein</h2>
             <ul className="text-sm space-y-2 m-0 p-0" style={{ listStyle: 'none' }}>
               <li><Link href="/kundali-milan" style={{ color: '#94a3b8' }} className="hover:text-slate-200">Kundali Milan — 36 gun aur Manglik dosh</Link></li>
-              <li><Link href="/foreign-settlement" style={{ color: '#94a3b8' }} className="hover:text-slate-200">Foreign Settlement Astrology</Link></li>
+              <li>Foreign Settlement Astrology</li>
               <li><Link href="/calculators/free-foreign-settlement-calculator" style={{ color: '#94a3b8' }} className="hover:text-slate-200">Videsh Settlement Calculator</Link></li>
               <li><Link href="/calculators/free-manglik-dosh-calculator" style={{ color: '#94a3b8' }} className="hover:text-slate-200">Manglik Dosh Calculator</Link></li>
             </ul>

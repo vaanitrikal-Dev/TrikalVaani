@@ -1,4 +1,5 @@
-// TRIKAL VAANI | app/kundali-milan/page.tsx | v2.6 (27 Nov 2026)
+// TRIKAL VAANI | app/kundali-milan/page.tsx | v2.7 (12 Dec 2026)
+// v2.7 (12 Dec 2026): Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden; the rashi-pair grid (12 links to /compatibility/<pair>, 410 Gone) and the "144 pages" sentence removed. Nothing else changed.
 // v2.6 (27 Nov 2026): hreflang hi-IN → /hi/kundali-milan removed (404). Rohiit approved. Nothing else changed.
 // v2.5 (21 Nov 2026): Radar 21 Nov (report 16) PUSH: +2 KM_SECTIONS H2 (कुंडली मिलान इन हिंदी
 //   (20, Hindi); Soulmate compatibility by date of birth (12, English)), +1 FAQ (soulmate),
@@ -351,7 +352,7 @@ const KM_SECTIONS: KmSection[] = [
     h2: 'अष्टकूट के आठ कूट — कौन सा कितना भारी',
     paras: [
       'आठों कूट बराबर नहीं हैं, और यही बात निर्णय बदल देती है। भार इस क्रम में है: **नाड़ी 8, भकूट 7, गण 6, ग्रह मैत्री 5, योनि 4, तारा 3, वश्य 2, वर्ण 1।**',
-      '**नाड़ी (8 अंक)** — तीन नाड़ी होती हैं: आदि, मध्य, अंत्य। दोनों की नाड़ी एक होने पर शून्य अंक मिलते हैं और इसे **नाड़ी दोष** कहा जाता है; परंपरा में इसे संतान और स्वास्थ्य से जोड़ा जाता है। पर एक ज़रूरी छूट भी शास्त्र में ही है: **यदि दोनों का जन्म नक्षत्र एक ही हो पर पाद अलग हों, या दोनों की राशि एक हो, तो नाड़ी दोष निष्प्रभावी माना जाता है।** यह छूट अक्सर छिपा ली जाती है क्योंकि दोष बताकर उपाय बेचना आसान है — विस्तार [नाड़ी दोष के उपाय](/blog/nadi-dosh-remedies) में है।',
+      '**नाड़ी (8 अंक)** — तीन नाड़ी होती हैं: आदि, मध्य, अंत्य। दोनों की नाड़ी एक होने पर शून्य अंक मिलते हैं और इसे **नाड़ी दोष** कहा जाता है; परंपरा में इसे संतान और स्वास्थ्य से जोड़ा जाता है। पर एक ज़रूरी छूट भी शास्त्र में ही है: **यदि दोनों का जन्म नक्षत्र एक ही हो पर पाद अलग हों, या दोनों की राशि एक हो, तो नाड़ी दोष निष्प्रभावी माना जाता है।** यह छूट अक्सर छिपा ली जाती है क्योंकि दोष बताकर उपाय बेचना आसान है — विस्तार नाड़ी दोष के उपाय में है।',
       '**भकूट (7 अंक)** — दोनों की चंद्र राशियों के बीच की दूरी। 6-8, 9-5 और 2-12 की स्थिति में शून्य अंक मिलते हैं। यहाँ भी शास्त्रीय छूट है: **दोनों राशियों के स्वामी एक ही हों या आपस में मित्र हों, तो भकूट दोष रद्द माना जाता है** — [भकूट दोष समझाया गया](/blog/bhakoot-dosh-explained) देखिए। बाकी कूट — गण (स्वभाव: देव, मनुष्य, राक्षस), ग्रह मैत्री (राशि स्वामियों की मित्रता), योनि (प्राकृतिक अनुकूलता), तारा (जन्म नक्षत्र से गिनती), वश्य और वर्ण — कम भार के हैं और अकेले किसी विवाह को रोकने का आधार नहीं माने जाते।',
     ],
   },
@@ -360,8 +361,8 @@ const KM_SECTIONS: KmSection[] = [
     h2: 'मांगलिक और गैर-मांगलिक विवाह — अष्टकूट यह नहीं पकड़ता',
     paras: [
       'यह सबसे ज़रूरी चेतावनी है और इसे साफ कहना चाहिए: **36 गुण मिलान मांगलिक दोष नहीं देखता।** अष्टकूट पूरी तरह चंद्र नक्षत्र पर आधारित है; मांगलिक दोष मंगल की भाव-स्थिति से बनता है। इसलिए **30 गुण वाली जोड़ी में भी एक तरफ प्रबल मांगलिक दोष हो सकता है**, और गुण-पत्रक उसका कोई ज़िक्र नहीं करेगा।',
-      'शास्त्रीय स्थिति यह है: मंगल का पहले, चौथे, सातवें, आठवें या बारहवें भाव में होना मांगलिक माना जाता है। पर **दोष की तीव्रता बहुत अलग-अलग होती है** — और यहीं सबसे ज़्यादा डर बेचा जाता है। कई शास्त्रीय अपवाद हैं: मंगल का अपनी या उच्च राशि में होना, गुरु की दृष्टि, और सबसे आम — **यदि दोनों पक्ष मांगलिक हों तो दोष परस्पर निरस्त माना जाता है।** मिथक और सच का अलगाव [मांगलिक मिथक](/blog/manglik-myths-hindi) में है, और [मांगलिक और गैर-मांगलिक विवाह](/blog/manglik-non-manglik-marriage-hindi) उसी सवाल को सीधे लेता है।',
-      'व्यावहारिक सलाह: **मिलान से पहले दोनों का मांगलिक स्टेटस अलग से जाँच लीजिए** — [मांगलिक दोष कैलकुलेटर](/calculators/free-manglik-dosh-calculator) मुफ्त है और दो मिनट लेता है। अगर दोष निकले तो घबराइए नहीं; [मैं मांगलिक हूँ — अब क्या करूँ](/blog/i-am-manglik-what-to-do-hindi) में शास्त्रीय अपवाद और वास्तविक उपाय दोनों दिए हैं। सप्तम भाव में मंगल की विशेष स्थिति [सातवें भाव में मंगल दोष](/blog/mangal-dosh-7th-house-effects-hindi) में अलग से है।',
+      'शास्त्रीय स्थिति यह है: मंगल का पहले, चौथे, सातवें, आठवें या बारहवें भाव में होना मांगलिक माना जाता है। पर **दोष की तीव्रता बहुत अलग-अलग होती है** — और यहीं सबसे ज़्यादा डर बेचा जाता है। कई शास्त्रीय अपवाद हैं: मंगल का अपनी या उच्च राशि में होना, गुरु की दृष्टि, और सबसे आम — **यदि दोनों पक्ष मांगलिक हों तो दोष परस्पर निरस्त माना जाता है।** मिथक और सच का अलगाव मांगलिक मिथक में है, और मांगलिक और गैर-मांगलिक विवाह उसी सवाल को सीधे लेता है।',
+      'व्यावहारिक सलाह: **मिलान से पहले दोनों का मांगलिक स्टेटस अलग से जाँच लीजिए** — [मांगलिक दोष कैलकुलेटर](/calculators/free-manglik-dosh-calculator) मुफ्त है और दो मिनट लेता है। अगर दोष निकले तो घबराइए नहीं; मैं मांगलिक हूँ — अब क्या करूँ में शास्त्रीय अपवाद और वास्तविक उपाय दोनों दिए हैं। सप्तम भाव में मंगल की विशेष स्थिति सातवें भाव में मंगल दोष में अलग से है।',
     ],
   },
   {
@@ -379,7 +380,7 @@ const KM_SECTIONS: KmSection[] = [
     paras: [
       'बहुत से लोग मिलान इसी उम्मीद से करते हैं, इसलिए साफ कर देना ज़रूरी है: **अष्टकूट समय नहीं बताता।** वह सिर्फ यह बताता है कि दो लोगों की अनुकूलता कैसी है। *कब* का जवाब बिल्कुल अलग जगह से आता है — **चल रही महादशा और अंतर्दशा**, सप्तमेश की स्थिति, और गोचर।',
       'परंपरा में विवाह से सबसे ज़्यादा जुड़ी दशाएँ हैं **शुक्र** (विवाह का नैसर्गिक कारक), **सप्तमेश की दशा**, और **गुरु का सप्तम भाव या चंद्र से गोचर**। अपनी चल रही दशा [दशा कैलकुलेटर](/calculators/free-dasha-calculator) से मुफ्त देखी जा सकती है, और शुक्र की अंतर्दशा का विवाह से संबंध [शुक्र अंतर्दशा और विवाह योग](/blog/shukra-antardasha-vivah-yog) में है।',
-      'अगर विवाह में देरी हो रही है, तो कारण अक्सर तीन में से एक होता है — और तीनों जाँचे जा सकते हैं: **कमजोर सप्तम भाव** ([सप्तम भाव कमजोर होने के 11 लक्षण](/blog/7th-house-weak-marriage-delay-reasons)), **पितृ दोष** ([पितृ दोष और विवाह में देरी](/blog/pitra-dosh-marriage-delay-hindi)), या **दशा का अनुकूल न होना** ([विवाह में देरी क्यों](/learn/why-is-my-marriage-delayed))। और जब जोड़ी तय हो जाए, तब विवाह की शुभ तिथि के लिए [विवाह मुहूर्त](/vivah-muhurat) अलग औज़ार है।',
+      'अगर विवाह में देरी हो रही है, तो कारण अक्सर तीन में से एक होता है — और तीनों जाँचे जा सकते हैं: **कमजोर सप्तम भाव** ([सप्तम भाव कमजोर होने के 11 लक्षण](/blog/7th-house-weak-marriage-delay-reasons)), **पितृ दोष** (पितृ दोष और विवाह में देरी), या **दशा का अनुकूल न होना** (विवाह में देरी क्यों)। और जब जोड़ी तय हो जाए, तब विवाह की शुभ तिथि के लिए [विवाह मुहूर्त](/vivah-muhurat) अलग औज़ार है।',
     ],
   },
   {
@@ -395,7 +396,7 @@ const KM_SECTIONS: KmSection[] = [
     h2: 'राशि नाम से गुण मिलान — 36 में से सिर्फ़ 15 अंक ही क्यों गिने जा सकते हैं',
     paras: [
       'राशि नाम से कुंडली मिलान में नाम के पहले अक्षर से **नाम राशि** मानी जाती है, और उसी से गुण गिने जाते हैं। पर आठ में से केवल चार कूट राशि पर चलते हैं — **वर्ण (1), वश्य (2), ग्रह मैत्री (5) और भकूट (7)**, कुल 15 अंक। बाकी चार — **तारा (3), योनि (4), गण (6) और नाड़ी (8)**, कुल 21 अंक — चंद्र नक्षत्र से निकलते हैं, जो नाम के अक्षर से पक्का तय नहीं होता। इसलिए नाम से विवाह गुण मिलान फ्री में करें तो उसे 15 अंकों का शुरुआती संकेत मानिए, 36 गुण का फैसला नहीं।',
-      'सबसे भारी कूट, **नाड़ी (8 अंक)**, नाम राशि से जाँचा ही नहीं जा सकता — यही इस तरीके की सबसे बड़ी सीमा है। दूसरी बात: नाम राशि और **जन्म राशि** (जन्म के समय चंद्रमा की राशि) अक्सर अलग निकलती हैं, क्योंकि ज़्यादातर नाम नक्षत्र देखकर नहीं रखे जाते। जन्म तिथि पता हो तो असली चंद्र राशि [राशि कैलकुलेटर](/calculators/free-rashi-calculator) पर मुफ्त देख लीजिए; जन्म समय और स्थान भी हों तो ऊपर का फ़ॉर्म पूरे 36 गुण अलग-अलग गिनता है। किसी राशि-जोड़ी का स्वभाव [मेष – सिंह](/compatibility/mesh-simha) जैसे राशि-जोड़ी पेजों पर है।',
+      'सबसे भारी कूट, **नाड़ी (8 अंक)**, नाम राशि से जाँचा ही नहीं जा सकता — यही इस तरीके की सबसे बड़ी सीमा है। दूसरी बात: नाम राशि और **जन्म राशि** (जन्म के समय चंद्रमा की राशि) अक्सर अलग निकलती हैं, क्योंकि ज़्यादातर नाम नक्षत्र देखकर नहीं रखे जाते। जन्म तिथि पता हो तो असली चंद्र राशि [राशि कैलकुलेटर](/calculators/free-rashi-calculator) पर मुफ्त देख लीजिए; जन्म समय और स्थान भी हों तो ऊपर का फ़ॉर्म पूरे 36 गुण अलग-अलग गिनता है। किसी राशि-जोड़ी का स्वभाव मेष – सिंह जैसे राशि-जोड़ी पेजों पर है।',
     ],
   },
   {
@@ -403,7 +404,7 @@ const KM_SECTIONS: KmSection[] = [
     h2: 'Marriage Matching by Name and Date of Birth — Free, but Which One Counts?',
     paras: [
       '**Free marriage matching by name and date of birth** works like this here: the names only label the report — the score comes from the **date, exact time and place of birth**. Those three give each person a Moon nakshatra and rashi, and all eight koots, 36 guna in total, are counted from the two nakshatras. A name alone cannot give a nakshatra reliably, because many first letters belong to more than one nakshatra, and most modern names are not chosen by nakshatra at all.',
-      'If only the date of birth is known, the Moon sign is usually right but the nakshatra can be off — the Moon crosses one nakshatra in about a day — so treat the guna total as an estimate. The form above is free, needs no sign-up and shows every koot separately. The Hindi explanation of name-based matching is in the [नाम से कुंडली मिलान](#naam-se-kundali-milan) section above, the method and its limits are in [kundli matching online](/learn/kundli-matching-online), and your own nakshatra is on the [nakshatra calculator](/calculators/free-nakshatra-calculator).',
+      'If only the date of birth is known, the Moon sign is usually right but the nakshatra can be off — the Moon crosses one nakshatra in about a day — so treat the guna total as an estimate. The form above is free, needs no sign-up and shows every koot separately. The Hindi explanation of name-based matching is in the [नाम से कुंडली मिलान](#naam-se-kundali-milan) section above, the method and its limits are in kundli matching online, and your own nakshatra is on the [nakshatra calculator](/calculators/free-nakshatra-calculator).',
     ],
   },
   {
@@ -411,7 +412,7 @@ const KM_SECTIONS: KmSection[] = [
     h2: 'Love Compatibility by Date of Birth and Name',
     paras: [
       '**Love compatibility by date of birth and name** uses the same Ashtakoot score as an arranged match — Vedic astrology has no separate love formula. The koots that speak most to an emotional bond are **Graha Maitri** (how the two Moon-sign lords get along, 5 points), **Gana** (temperament, 6), **Yoni** (natural compatibility, 4) and **Bhakoot** (7). Enter both birth details in the form above: the free result shows each of these koots on its own, so you can see where the two of you match and where you differ.',
-      'A love match also needs what Ashtakoot does not see: Venus, the 5th house (5th = romance and children) and the 7th house (7th = marriage and partner) in each chart, and Mangal Dosh. Whether a relationship is likely to end in marriage is read from those houses — see [will I have a love marriage?](/learn/will-i-have-love-marriage) and the free [love or arranged marriage calculator](/calculators/free-love-or-arranged-marriage-calculator). A low guna total is not a verdict on a relationship you have already chosen; read which koot is low before worrying.',
+      'A love match also needs what Ashtakoot does not see: Venus, the 5th house (5th = romance and children) and the 7th house (7th = marriage and partner) in each chart, and Mangal Dosh. Whether a relationship is likely to end in marriage is read from those houses — see will I have a love marriage? and the free [love or arranged marriage calculator](/calculators/free-love-or-arranged-marriage-calculator). A low guna total is not a verdict on a relationship you have already chosen; read which koot is low before worrying.',
     ],
   },
   {
@@ -494,7 +495,7 @@ const KM_SECTIONS: KmSection[] = [
     paras: [
       '**राशि मिलान और गुण मिलान एक चीज़ नहीं हैं**, और इन्हें मिला देना आम गलती है। राशि अनुकूलता 12 चंद्र राशियों के आपसी स्वभाव पर आधारित है — तत्व, स्वामी ग्रह और परस्पर मित्रता। **अष्टकूट 27 नक्षत्रों पर आधारित है**, जो ढाई गुना बारीक है। इसलिए राशि से मिली अनुकूलता एक मोटा संकेत है, अंतिम उत्तर नहीं।',
       'फिर राशि जोड़ी देखना उपयोगी कब है? **जब जन्म समय उपलब्ध न हो।** केवल जन्म तिथि से चंद्र राशि लगभग सही निकल आती है, जबकि नक्षत्र और पाद के लिए समय चाहिए। ऐसी स्थिति में राशि जोड़ी शुरुआती छानबीन के लिए ठीक है — पर उस पर विवाह का फैसला नहीं लिया जाता।',
-      'हमारे पास **सभी 144 राशि जोड़ियों** के अलग पेज हैं, हर एक में उस जोड़ी का स्वभाव, ताकत और घर्षण-बिंदु। कुछ उदाहरण नीचे दिए हैं, और असली अंक के लिए ऊपर वाला अष्टकूट टूल चलाइए — क्योंकि वही 36 गुण गिनता है।',
+      'असली अंक के लिए ऊपर वाला अष्टकूट टूल चलाइए — क्योंकि वही 36 गुण गिनता है।',
     ],
   },
 ];
@@ -503,37 +504,12 @@ type KmLink = { href: string; label: string; note: string };
 
 const KM_HUB: KmLink[] = [
   { href: '/blog/36-guna-milan-explained', label: '36 गुण मिलान समझाया गया', note: 'आठों कूट, अंक सहित' },
-  { href: '/blog/nadi-dosh-remedies', label: 'नाड़ी दोष और उपाय', note: 'सबसे भारी कूट — और उसकी छूट' },
   { href: '/blog/bhakoot-dosh-explained', label: 'भकूट दोष', note: '6-8, 9-5, 2-12 और रद्द होने की शर्त' },
-  { href: '/blog/manglik-non-manglik-marriage-hindi', label: 'मांगलिक और गैर-मांगलिक विवाह', note: 'अष्टकूट यह नहीं पकड़ता' },
-  { href: '/blog/manglik-myths-hindi', label: 'मांगलिक मिथक', note: 'डर बनाम शास्त्र' },
-  { href: '/blog/i-am-manglik-what-to-do-hindi', label: 'मैं मांगलिक हूँ — अब क्या करूँ', note: 'शास्त्रीय अपवाद' },
-  { href: '/blog/love-marriage-kundali-matching', label: 'Love marriage and kundali matching', note: 'When the family asks for gun milan' },
   { href: '/blog/7th-house-weak-marriage-delay-reasons', label: 'सप्तम भाव कमजोर — 11 लक्षण', note: 'देरी का सबसे आम कारण' },
-  { href: '/blog/pitra-dosh-marriage-delay-hindi', label: 'पितृ दोष और विवाह में देरी', note: 'कम जाँचा जाने वाला कारण' },
   { href: '/blog/shukra-antardasha-vivah-yog', label: 'शुक्र अंतर्दशा और विवाह योग', note: 'कब — दशा से' },
-  { href: '/learn/marriage-compatibility-analysis', label: 'Marriage compatibility analysis', note: 'The full reference' },
-  { href: '/learn/kundli-matching-online', label: 'Kundli matching online', note: 'Method and limits' },
-  { href: '/learn/why-is-my-marriage-delayed', label: 'Why is my marriage delayed?', note: 'Three causes, all checkable' },
-  { href: '/learn/will-i-have-love-marriage', label: 'Will I have a love marriage?', note: '5th and 7th house' },
-  { href: '/learn/chances-of-inter-caste-marriage', label: 'Inter-caste marriage chances', note: 'Rahu and the 7th' },
-  { href: '/learn/marriage-after-30-prediction', label: 'Marriage after 30', note: 'Late is not delayed' },
 ];
 
-const KM_PAIRS = [
-  { slug: 'mesh-simha', label: 'मेष – सिंह' },
-  { slug: 'vrishabha-kanya', label: 'वृषभ – कन्या' },
-  { slug: 'mithun-tula', label: 'मिथुन – तुला' },
-  { slug: 'kark-vrishchika', label: 'कर्क – वृश्चिक' },
-  { slug: 'simha-dhanu', label: 'सिंह – धनु' },
-  { slug: 'kanya-makar', label: 'कन्या – मकर' },
-  { slug: 'tula-kumbh', label: 'तुला – कुंभ' },
-  { slug: 'vrishchika-meen', label: 'वृश्चिक – मीन' },
-  { slug: 'dhanu-mesh', label: 'धनु – मेष' },
-  { slug: 'makar-vrishabha', label: 'मकर – वृषभ' },
-  { slug: 'kumbh-mithun', label: 'कुंभ – मिथुन' },
-  { slug: 'meen-kark', label: 'मीन – कर्क' },
-];
+// 12 Dec 2026: KM_PAIRS (12 rashi-pair links) removed — /compatibility/* answers 410 Gone.
 
 function KmRich({ text, k }: { text: string; k: string }) {
   const parts = text.split(/(\[[^\]]+\]\([^)]+\)|\*\*[^*]+\*\*)/g);
@@ -798,17 +774,7 @@ export default function KundaliMilanPage() {
                     </p>
                   ))}
 
-                  {sec.id === 'rashi-compatibility' && (
-                    <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5 mt-5">
-                      {KM_PAIRS.map((p) => (
-                        <Link key={p.slug} href={`/compatibility/${p.slug}`}
-                          className="rounded-xl px-3 py-2.5 text-center text-sm transition hover:opacity-90"
-                          style={{ background: GOLD_RGBA(0.06), border: `1px solid ${GOLD_RGBA(0.2)}`, color: GOLD }}>
-                          {p.label}
-                        </Link>
-                      ))}
-                    </div>
-                  )}
+                  {/* 12 Dec 2026: the rashi-pair grid linked to /compatibility/<pair>, which answers 410 Gone since middleware v1.3 — grid removed */}
                 </div>
               ))}
             </div>

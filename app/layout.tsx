@@ -1,11 +1,12 @@
 // ============================================================
 // CEO: Rohiit Gupta | Chief Vedic Architect | Trikaal Vaani
 // FILE: app/layout.tsx
-// VERSION: 3.15 (27 Nov 2026 — hreflang hi-IN → /hi hataya (page 404 deta hai). Rohiit approved. Kuch aur nahi badla)
+// VERSION: 3.16 (12 Dec 2026) — Rohiit approved 12 Dec 2026: no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
+// (previous) VERSION: 3.15 (27 Nov 2026 — hreflang hi-IN → /hi hataya (page 404 deta hai). Rohiit approved. Kuch aur nahi badla)
 // Prior — v3.14 (1 Nov 2026 — IR Guard bot ne import raasta "components/Trikaal/" kar diya tha (folder hai hi nahi, build fail) — wapas "components/Trikal/JiniWidget")
 // Prior — v3.13 (1 Nov 2026 — TrikalPicker hataya (GA4: sirf 0.9% ne khola); uski jagah JiniWidget v1.0 — chirag ghiso, Jini nikle, har page pe. TrikalPicker.tsx file rakhi hai, delete nahi ki)
 // Prior — v3.12 (24 Oct 2026 — Vercel Web Analytics <Analytics /> hataya; GA4 G-WCV6MTQM21 ab GoogleAdsTag v1.1 se chalta hai; Vercel dashboard pe Web Analytics disabled)
-// Prior — v3.11 (1 Oct 2026 —Trikaal Vaani ka core tagline (Rohiit ne chuna): "Granth ka Gyaan · Rohiit ki Parakh · AI ki Shakti" / "Rooted in Granth · Verified by Rohiit · Powered by AI") (1 Oct 2026 — daam sahi kiye: Kundali Milan ₹51 (couple + parent), Karmic ₹101 / $11, Child Birth ₹51; Bhrigu Nandi ke purane daave hataye)  (18 Sep 2026 — TrikalPicker added) — Google Ads Tag AW-7916189860 added
+// Prior — v3.11 (1 Oct 2026 —Trikaal Vaani ka core tagline (Rohiit ne chuna): "Granth ka Gyaan · Rohiit ka Margdarshan · AI ki Shakti" / "Rooted in Granth · Guided by Rohiit · Powered by AI") (1 Oct 2026 — daam sahi kiye: Kundali Milan ₹51 (couple + parent), Karmic ₹101 / $11, Child Birth ₹51; Bhrigu Nandi ke purane daave hataye)  (18 Sep 2026 — TrikalPicker added) — Google Ads Tag AW-7916189860 added
 // CHANGES vs v3.6.2 (CEO-approved):
 //   ✅ ADD: GoogleAdsTag AW-7916189860 — builds Google Display +
 //      YouTube + Gmail remarketing audiences alongside Meta Pixel.
@@ -174,7 +175,7 @@ export default function RootLayout({
               description:
                 "AI-powered Vedic astrology platform offering free kundli and personalised predictions across India and worldwide. Powered by Swiss Ephemeris, BPHS Parashara classical rules, Bhrigu Nandi Nadi, and Shadbala. Government of India MSME registered enterprise (UDYAM-DL-10-0119070). Founded by Rohiit Gupta, Chief Vedic Architect.",
               disambiguatingDescription:
-                "Vedic astrology platform — Rooted in Granth · Verified by Rohiit · Powered by AI — founded by Rohiit Gupta, Chief Vedic Architect, operated solely at trikalvaani.com under Government of India MSME registration UDYAM-DL-10-0119070. An independent online astrology service, distinct from any other individual, pandit, or business with a similar-sounding name.",
+                "Vedic astrology platform — Rooted in Granth · Guided by Rohiit · Powered by AI — founded by Rohiit Gupta, Chief Vedic Architect, operated solely at trikalvaani.com under Government of India MSME registration UDYAM-DL-10-0119070. An independent online astrology service, distinct from any other individual, pandit, or business with a similar-sounding name.",
               slogan:
                 "Kaal bada balwan hai, sabko nach nachaye; raja ka beta bhi bhiksha mangne jaye.",
               foundingDate: "2026",

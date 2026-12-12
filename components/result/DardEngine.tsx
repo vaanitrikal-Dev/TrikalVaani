@@ -1,4 +1,5 @@
 'use client';
+// 🔱 TRIKAAL VAANI | components/result/DardEngine.tsx | v1.1 (12 Dec 2026) — Rohiit approved 12 Dec 2026: "Vedic insight verified by Rohiit Gupta" → "Vedic method by Rohiit Gupta" (results are computed, not hand-verified each time). Nothing else changed.
 
 import { useState } from 'react';
 import { HeartCrack, TriangleAlert as AlertTriangle, Sparkles, TrendingUp, Chrome as Home, Banknote, Baby, Users, Sunset, Crown, MoonStar, Loader as Loader2, ChevronRight, Heart, RefreshCw, CircleCheck as CheckCircle2, Circle as XCircle, Briefcase } from 'lucide-react';
@@ -587,7 +588,7 @@ function AnalysisPanel({
       )}
 
       <p className="text-xs text-center" style={{ color: GOLD_RGBA(0.35) }}>
-        Vedic insight verified by{' '}
+        Vedic method by{' '}
         <span className="font-semibold" style={{ color: GOLD_RGBA(0.65) }}>Rohiit Gupta</span>
         , Chief Vedic Architect.
       </p>

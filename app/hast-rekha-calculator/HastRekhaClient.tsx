@@ -2,7 +2,8 @@
 
 // ============================================================
 // File: app/hast-rekha-calculator/HastRekhaClient.tsx
-// Version: 3.4 (28 Oct 2026 — RESULT DIKHAO, BAHANA NAHI + 45s ANALYSIS) | 3.3 (28 Oct 2026 — JEEVAN KE SAWAAL + SHAADI KAB + SAAF PHOTO) | 3.2 (27 Oct 2026 — SHUBH VARSH JANM TITHI) | 3.1 (27 Oct 2026 — RETRY LINK) | 3.0 (27 Oct 2026 — HAST REKHA v3: GRANTH-AADHARIT, BINA AI) | v2.6 (11 Oct 2026 — GOOGLE PLAY BILLING) | v2.4 (29 Aug 2026 — INTERNATIONAL PAYMENT)
+// Version: 3.5 (12 Dec 2026) — Rohiit approved 12 Dec 2026: no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
+// (previous) Version: 3.4 (28 Oct 2026 — RESULT DIKHAO, BAHANA NAHI + 45s ANALYSIS) | 3.3 (28 Oct 2026 — JEEVAN KE SAWAAL + SHAADI KAB + SAAF PHOTO) | 3.2 (27 Oct 2026 — SHUBH VARSH JANM TITHI) | 3.1 (27 Oct 2026 — RETRY LINK) | 3.0 (27 Oct 2026 — HAST REKHA v3: GRANTH-AADHARIT, BINA AI) | v2.6 (11 Oct 2026 — GOOGLE PLAY BILLING) | v2.4 (29 Aug 2026 — INTERNATIONAL PAYMENT)
 // CEO: Rohiit Gupta | Chief Vedic Architect | Trikaal Vaani
 //
 // CHANGE v3.4 (28 Oct 2026) — Rohiit: "Sirf result dikhao, question mat pucho, photo ka bahana
@@ -232,8 +233,8 @@ function HastRekhaFooter() {
     <footer className="border-t mt-8" style={{ borderColor: GOLD_RGBA(0.1) }}>
       <div className="max-w-4xl mx-auto px-5 py-8 text-center text-xs text-slate-500">
         <p style={{ color: GOLD, letterSpacing: '0.3em', textTransform: 'uppercase' }}>Trikaal Vaani</p>
-        <p className="mt-2 text-[#D4AF37] font-semibold">Granth ka Gyaan · Rohiit ki Parakh · AI ki Shakti</p>
-        <p className="mt-1">Rooted in Granth · Verified by Rohiit · Powered by AI · Rohiit Gupta, Chief Vedic Architect</p>
+        <p className="mt-2 text-[#D4AF37] font-semibold">Granth ka Gyaan · Rohiit ka Margdarshan · AI ki Shakti</p>
+        <p className="mt-1">Rooted in Granth · Guided by Rohiit · Powered by AI · Rohiit Gupta, Chief Vedic Architect</p>
         <p className="mt-1">MSME · UDYAM-DL-10-0119070 · trikalvaani.com</p>
         <p className="mt-3 text-slate-600 italic max-w-lg mx-auto">
           Hast Rekha report granth Hastasanjeevanam ke niyamon par aadharit hai —

@@ -2,7 +2,8 @@
  * TRIKAAL VAANI — trikalvaani.com
  * Chief Vedic Architect: Rohiit Gupta
  * FILE TO PASTE → app/services/child-destiny/page.tsx
- * Version: 5.3 (19 Oct 2026) — Rohiit 19 Oct: "don't restrict yourself, add what people are searching".
+ * Version: 5.4 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+ * (previous) Version: 5.3 (19 Oct 2026) — Rohiit 19 Oct: "don't restrict yourself, add what people are searching".
  *   The santan (conception) H2s held back in v5.2 are now ADDED, written safely: +8 H2, +2 FAQ.
  *   santan-yog-calculator-hi, jaldi-santan-upay, putra-yog-kundali (+ putra prapti yog 2026 / by DOB),
  *   jadi-booti-ayurvedic, pregnant-prediction-2026, marriage-child-prediction, santan-hast-rekha,
@@ -161,7 +162,7 @@ const V6_SECTIONS: V6Section[] = [
       'Bachche ka har prashn **panchma bhaav** se guzarta hai. Shastra mein wo santan, buddhi, vidya aur poorv janm ke punya ka bhaav hai.',
       'Teen cheezein dekhi jaati hain: **panchma mein kaun baitha hai**, **uska swami kahan hai** (kendra ya trikona mein ho to sthiti anukool; chhathe, aathve ya barahve mein ho to prayaas zyada), aur **uska bal** Shadbala se.',
       'Ek sudhar jo zaroori hai: **khaali panchma bhaav kamzor nahi hota.** Bhaav ka phal uske **swami** se chalta hai. Bahut se tez bachchon ka panchma khaali hota hai par uska swami bahut mazboot.',
-      'Poora sidhant [Fifth lord aur bachche ki aptitude](/blog/fifth-lord-child-aptitude-astrology) mein hai — yahan dobara nahi likha.',
+      'Poora sidhant Fifth lord aur bachche ki aptitude mein hai — yahan dobara nahi likha.',
     ],
   },
   {
@@ -171,7 +172,7 @@ const V6_SECTIONS: V6Section[] = [
       'Panchma bhaav ke baad sabse zyada vazan **Guru** ka hai, kyunki shastra mein wahi **Putrakaraka** hai — santan ka kaarak.',
       'Bachche ke chart mein Guru teen cheezein dikhata hai: **gyaan aur seekhne ki gehrai**, **naitikta aur samajh**, aur **bade logon se milne wala sahara** — guru, shikshak, ya koi bada jo raah dikhaye.',
       'Balwan Guru wale bachche prayah sawal poochhte hain, "kyun" jaanna chahte hain, aur unhe achhe shikshak apne aap mil jaate hain. Kamzor ya peedit Guru ke saath wahi bachcha tez ho sakta hai par uski disha der se banti hai.',
-      'Guru ka poora vishay [Jupiter Putrakaraka aur child destiny](/blog/jupiter-putrakaraka-child-destiny-astrology) mein khola gaya hai.',
+      'Guru ka poora vishay Jupiter Putrakaraka aur child destiny mein khola gaya hai.',
     ],
   },
   {
@@ -201,7 +202,7 @@ const V6_SECTIONS: V6Section[] = [
       'Maa-baap jo yog sabse zyada dhoondhte hain, wo yahi hai — aur wo asli hai.',
       '**Saraswati Yoga** tab banta hai jab **Budh, Guru aur Shukra** teeno kendra, trikona ya dwitiya bhaav mein achhi sthiti mein hon. Shastra kehta hai aisa vyakti vidya, kala aur vaani mein nipun hota hai.',
       'Iske saath kuch aur vidya-yog bhi dekhe jaate hain: **Budhaditya** (Surya aur Budh ka sath — tez buddhi), aur **Gaj Kesari** (Guru Chandra se kendra mein — samajh aur sammaan).',
-      'Par ek zaroori chetavni: **yog ka hona hi kaafi nahi hai.** Ye yog aam hain, aur asli sawaal ye hai ki unhe banane wale graha kitne balwan hain. Poora vishay [Saraswati Yoga](/blog/saraswati-yoga-child-education-astrology) mein hai.',
+      'Par ek zaroori chetavni: **yog ka hona hi kaafi nahi hai.** Ye yog aam hain, aur asli sawaal ye hai ki unhe banane wale graha kitne balwan hain. Poora vishay Saraswati Yoga mein hai.',
     ],
   },
   {
@@ -211,7 +212,7 @@ const V6_SECTIONS: V6Section[] = [
       'Ye reading ka sabse vyavharik hissa hai aur maa-baap ke liye turant kaam ka.',
       'Har bachcha kisi na kisi graha ke daur mein hota hai, aur wo daur uske vyavhaar par seedha asar daalta hai. **Ketu ki dasha** mein bachcha andar ki taraf mud jaata hai aur akela rehna pasand karta hai. **Rahu ki dasha** mein bechaini aur nayi cheezon ki taraf khinchav badhta hai. **Shani ki dasha** mein sab kuch dheema aur bhaari lagta hai. **Guru ki dasha** mein padhai aur samajh dono khulti hai.',
       'Ye jaan lena kyun badalta hai sab kuch: **jo maa-baap ko "achanak badal gaya" lagta hai, wo prayah dasha ka badalna hota hai** — aur wo apne samay par khatm hota hai.',
-      'Bachche ki dasha [Dasha Calculator](/calculators/free-dasha-calculator) par free dikh jaati hai, aur uska vistaar [Dasha timing aur child development](/blog/dasha-timing-child-development-astrology) mein.',
+      'Bachche ki dasha [Dasha Calculator](/calculators/free-dasha-calculator) par free dikh jaati hai, aur uska vistaar Dasha timing aur child development mein.',
     ],
   },
   {
@@ -241,7 +242,7 @@ const V6_SECTIONS: V6Section[] = [
       'Bade bachchon ke liye ye asli sawaal ban jaata hai, aur uske apne bhaav hain.',
       'Dekhe jaate hain: **panchma** (buddhi aur abhyaas), **navam** (bhagya aur uchch shiksha), **dasham** (pad), aur **chhathaa bhaav** — kyunki pratiyogita chhathe bhaav ka vishay hai aur balwan chhathaa bhaav pariksha mein jitaata hai.',
       'Iske saath **Surya** (sarkari sewa aur adhikaar ka kaarak) aur **chal rahi dasha** — kyunki pariksha ek nishchit samay ka kaam hai aur wahi sabse zyada mayne rakhta hai.',
-      'Sarkari sewa ka poora aur behtar vishleshan alag pages par hai — [Government Job & UPSC](/learn/government-job-chances) aur [IAS Astrology Calculator](/calculators/free-ias-astrology-calculator), jo free hai.',
+      'Sarkari sewa ka poora aur behtar vishleshan alag pages par hai — Government Job & UPSC aur [IAS Astrology Calculator](/calculators/free-ias-astrology-calculator), jo free hai.',
     ],
   },
   {
@@ -251,7 +252,7 @@ const V6_SECTIONS: V6Section[] = [
       'Ye prashn aajkal bahut aata hai aur uske bhaav alag hain.',
       'Videsh ka sambandh **baarahve bhaav** (door ka sthaan) aur **navam** (lambi yatra aur uchch shiksha) se hai. Iske saath **Rahu** — jo videsh aur asaamanya raston ka kaarak maana jaata hai.',
       'Anukool yog: **panchma ya navam ka swami barahve se juda ho**, ya Rahu ka navam se sambandh ho. Aisa chart prayah desh ke bahar padhai ya kaam ki taraf le jaata hai.',
-      'Aur samay dasha se aata hai — prayah **Rahu ya navam ke swami ki dasha** mein wo raasta khulta hai. Vistaar se [Foreign career aur education](/blog/foreign-career-education-astrology) mein, aur jaanch [Foreign Settlement Calculator](/calculators/free-foreign-settlement-calculator) par, free.',
+      'Aur samay dasha se aata hai — prayah **Rahu ya navam ke swami ki dasha** mein wo raasta khulta hai. Vistaar se Foreign career aur education mein, aur jaanch [Foreign Settlement Calculator](/calculators/free-foreign-settlement-calculator) par, free.',
     ],
   },
   {
@@ -389,7 +390,7 @@ const V6_SECTIONS: V6Section[] = [
       'Ye antar saaf kar dena chahiye kyunki log dono ko mila dete hain.',
       '**Santan Yog** ka sawaal hai "kya mujhe santan hogi" — aur wo **maa-baap ke panchma bhaav** se padha jaata hai. Wo ek alag prashn hai aur uske liye alag tool hai.',
       '**Ye reading** us bachche ke liye hai jo aa chuka hai — aur wo **bachche ke apne chart** se padhi jaati hai. Do alag chart, do alag sawaal.',
-      'Agar aapka sawaal pehla wala hai to [Santan Yog Calculator](/calculators/free-santan-yog-calculator) free hai, aur uska poora vishay [Child Birth Prediction](/learn/child-birth-prediction) par.',
+      'Agar aapka sawaal pehla wala hai to [Santan Yog Calculator](/calculators/free-santan-yog-calculator) free hai, aur uska poora vishay Child Birth Prediction par.',
     ],
   },
   {
@@ -461,7 +462,7 @@ const V6_SECTIONS: V6Section[] = [
     h2: 'संतान योग हस्त रेखा — हथेली में संतान रेखा',
     paras: [
       'समुद्रिक शास्त्र में संतान की रेखाएँ छोटी उंगली के नीचे, विवाह रेखा के ऊपर की खड़ी पतली रेखाएँ मानी जाती हैं, और शुक्र पर्वत (अंगूठे का आधार) का भराव भी देखा जाता है। पर **रेखाओं से संतान की संख्या या लिंग पक्का नहीं बताया जा सकता** — यह गाइड जानबूझकर ऐसा दावा नहीं करती।',
-      'विस्तार [संतान रेखा — क्या बता सकती है, क्या नहीं](/blog/hast-rekha-gyan-samudrik-shastra-margdarshika) और [महिलाओं के हाथ की रेखाएं](/blog/mahilaon-ke-haath-ki-rekhayen-santan-vivah-career) में है। अपनी हथेली की फ़ोटो से मुफ़्त जाँच [हस्त रेखा कैलकुलेटर](/hast-rekha-calculator) पर।',
+      'विस्तार संतान रेखा — क्या बता सकती है, क्या नहीं और महिलाओं के हाथ की रेखाएं में है। अपनी हथेली की फ़ोटो से मुफ़्त जाँच [हस्त रेखा कैलकुलेटर](/hast-rekha-calculator) पर।',
     ],
   },
   {
@@ -497,8 +498,8 @@ const V6_SECTIONS: V6Section[] = [
     id: 'aage-kya',
     h2: 'Aage kya padhein',
     paras: [
-      '**Poora vishay** — [Child destiny aur future astrology](/blog/childs-destiny-future-astrology), Hindi mein [बच्चे का भविष्य](/blog/childs-destiny-future-astrology-hindi), aur [Fifth lord aur aptitude](/blog/fifth-lord-child-aptitude-astrology).',
-      '**Gehri baatein** — [Jupiter Putrakaraka](/blog/jupiter-putrakaraka-child-destiny-astrology), [Saraswati Yoga](/blog/saraswati-yoga-child-education-astrology), [Dasha timing aur child development](/blog/dasha-timing-child-development-astrology), aur [Education Prediction](/learn/education-prediction-astrology).',
+      '**Poora vishay** — Child destiny aur future astrology, Hindi mein बच्चे का भविष्य, aur Fifth lord aur aptitude.',
+      '**Gehri baatein** — Jupiter Putrakaraka, Saraswati Yoga, Dasha timing aur child development, aur Education Prediction.',
       '**Muft jaanch** — [Kundali Calculator](/calculators/free-janam-kundali-calculator), [Nakshatra Calculator](/calculators/free-nakshatra-calculator), [Dasha Calculator](/calculators/free-dasha-calculator), [Baby Name by Nakshatra](/calculators/free-baby-name-by-nakshatra), aur [Santan Yog Calculator](/calculators/free-santan-yog-calculator).',
     ],
   },
@@ -555,15 +556,6 @@ const V6_SECTIONS: V6Section[] = [
 ];
 
 const V6_HUB_READ: V6Link[] = [
-  { href: '/blog/childs-destiny-future-astrology', label: 'Child destiny aur future', note: 'Poora vishay' },
-  { href: '/blog/childs-destiny-future-astrology-hindi', label: 'बच्चे का भविष्य', note: 'हिंदी में पूरा' },
-  { href: '/blog/fifth-lord-child-aptitude-astrology', label: 'Fifth lord aur aptitude', note: 'Jhukav ka aadhaar' },
-  { href: '/blog/jupiter-putrakaraka-child-destiny-astrology', label: 'Jupiter Putrakaraka', note: 'Santan ka kaarak' },
-  { href: '/blog/saraswati-yoga-child-education-astrology', label: 'Saraswati Yoga', note: 'Vidya ka yog' },
-  { href: '/blog/dasha-timing-child-development-astrology', label: 'Dasha aur child development', note: 'Daur ka asar' },
-  { href: '/learn/education-prediction-astrology', label: 'Education Prediction', note: 'Shiksha ka vishleshan' },
-  { href: '/learn/child-birth-prediction', label: 'Child Birth Prediction', note: 'Maa-baap ka prashn' },
-  { href: '/blog/foreign-career-education-astrology', label: 'Videsh mein padhai', note: 'Barahvaan aur navam' },
 ];
 
 const V6_HUB_CALC: V6Link[] = [
@@ -574,7 +566,6 @@ const V6_HUB_CALC: V6Link[] = [
   { href: '/calculators/free-baby-name-by-nakshatra', label: 'Baby Name by Nakshatra', note: 'Naam ka akshar' },
   { href: '/calculators/free-santan-yog-calculator', label: 'Santan Yog Calculator', note: 'Alag prashn' },
   { href: '/calculators/free-ias-astrology-calculator', label: 'IAS Astrology Calculator', note: 'Pratiyogi pariksha' },
-  { href: '/learn/government-job-chances', label: 'Government Job & UPSC', note: 'Bade bachchon ke liye' },
   { href: '/calculators/free-foreign-settlement-calculator', label: 'Foreign Settlement', note: 'Videsh ka yog' },
 ];
 
@@ -642,10 +633,12 @@ function V6Content() {
           Ye page bachche ke apne chart ka hai. Sidhant, shiksha aur santan-yog ke poore vishay alag pages par hain.
         </p>
         <div className="grid gap-6 md:grid-cols-2">
+          {V6_HUB_READ.length > 0 && (
           <div>
             <h3 className="mb-2 pb-1.5 text-sm font-bold border-b border-[#D4AF37]/25 text-slate-200">Padhne ke liye</h3>
             <V6Hub items={V6_HUB_READ} />
           </div>
+          )}
           <div>
             <h3 className="mb-2 pb-1.5 text-sm font-bold border-b border-[#D4AF37]/25 text-slate-200">Muft calculators</h3>
             <V6Hub items={V6_HUB_CALC} />

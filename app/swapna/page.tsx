@@ -1,5 +1,6 @@
 // 🔱 TRIKAAL VAANI | app/swapna/page.tsx | v2.3 (21 Nov 2026)
-// Version: v2.4 (27 Nov 2026) — hreflang hi-IN → /hi/swapna removed (404). Rohiit approved. Nothing else changed.
+// Version: v2.5 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden; no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
+// (previous) Version: v2.4 (27 Nov 2026) — hreflang hi-IN → /hi/swapna removed (404). Rohiit approved. Nothing else changed.
 // Version (previous): v2.3 (21 Nov 2026) — Radar 21 Nov (report 16) PUSH: +1 H2 (Kya subah ke bure sapne sach hote hain), +1 FAQ, +2 verses re-used on new section (Brihad Yogayatra 16.30 bhor ka sapna jaldi phal, 16.32 dusvapna shanti; Guard: opening line aligned with 16.30)
 // Version (previous): v2.2 (15 Nov 2026)
 // ----------------------------------------------------------------------------
@@ -105,34 +106,10 @@ const C = {
 };
 
 // ── data ────────────────────────────────────────────────────────────────────
-const COMMON_DREAMS = [
-  { href: '/swapna/snake', ic: '🐍', en: 'Snake', hn: 'साँप का सपना' },
-  { href: '/swapna/water', ic: '🌊', en: 'Water', hn: 'पानी का सपना' },
-  { href: '/swapna/teeth', ic: '🦷', en: 'Teeth falling', hn: 'दाँत टूटना' },
-  { href: '/swapna/own_death', ic: '🕯️', en: 'Death', hn: 'मृत्यु का सपना' },
-  { href: '/swapna/deceased_relative', ic: '👤', en: 'A deceased loved one', hn: 'मृत स्वजन' },
-  { href: '/swapna/falling', ic: '🌀', en: 'Falling', hn: 'गिरना' },
-  { href: '/swapna/gold', ic: '🪙', en: 'Gold', hn: 'सोना' },
-  { href: '/swapna/deity_general', ic: '🛕', en: 'A deity', hn: 'भगवान के दर्शन' },
-  { href: '/swapna/wedding', ic: '💍', en: 'A wedding', hn: 'शादी का सपना' },
-  { href: '/swapna/flying', ic: '🕊️', en: 'Flying', hn: 'उड़ना' },
-  { href: '/swapna/pregnancy', ic: '🤰', en: 'Pregnancy', hn: 'गर्भ का सपना' },
-  { href: '/swapna/fire', ic: '🔥', en: 'Fire', hn: 'आग का सपना' },
+const COMMON_DREAMS: { href: string; ic: string; en: string; hn: string }[] = [
 ];
 
-const REALMS = [
-  { href: '/swapna/category/snake', label: '🐍 Serpents', hn: 'सर्प' },
-  { href: '/swapna/category/death', label: '🕯️ Death & ancestors', hn: 'मृत्यु' },
-  { href: '/swapna/category/deity', label: '🛕 Deities', hn: 'देवता' },
-  { href: '/swapna/category/water', label: '🌊 Water', hn: 'जल' },
-  { href: '/swapna/category/body', label: '🧍 The body', hn: 'शरीर' },
-  { href: '/swapna/category/animal', label: '🦌 Animals', hn: 'पशु' },
-  { href: '/swapna/category/conflict', label: '⚔️ Conflict', hn: 'संघर्ष' },
-  { href: '/swapna/category/life_event', label: '💍 Life events', hn: 'जीवन-घटनाएँ' },
-  { href: '/swapna/category/celestial', label: '☀️ Sky & elements', hn: 'आकाश' },
-  { href: '/swapna/category/food', label: '🍚 Food', hn: 'भोजन' },
-  { href: '/swapna/category/sexual', label: '❤️ Intimacy', hn: 'निकटता' },
-  { href: '/swapna/category/bodily_function', label: '💧 Body signs', hn: 'शारीरिक' },
+const REALMS: { href: string; label: string; hn: string }[] = [
 ];
 
 const SOURCES = [
@@ -230,7 +207,7 @@ const HI_SECTIONS: SwSection[] = [
     paras: [
       'यह सबसे ज्यादा पूछा जाने वाला सवाल है, और इसका जवाब उतना सीधा नहीं जितना लोग चाहते हैं। परंपरा में **कोई सपना अपने आप में अशुभ नहीं होता** — अशुभ वह होता है जो किसी बाधा की ओर इशारा करे, और इशारा चेतावनी है, दंड नहीं।',
       'मोटे तौर पर परंपरा में **शुभ** माने जाते हैं: देवी-देवताओं के दर्शन, बहता साफ पानी, सोना, फल-फूल, हाथी, गाय, और मंदिर। **सावधानी के संकेत** माने जाते हैं: गंदा या रुका हुआ पानी, दाँत गिरना, पीछा किया जाना, और आग का बेकाबू होना। पर यहीं एक ज़रूरी पलटाव है — **मृत्यु का सपना परंपरा में अशुभ नहीं माना जाता।** वह अक्सर किसी पुराने चरण के अंत और नए के आरंभ का संकेत होता है, और यही वह बात है जिससे सबसे ज्यादा लोग बेवजह डरते हैं।',
-      'दूसरा नियम जो डर कम करता है: **दोहराव मायने रखता है।** एक बार आया सपना अक्सर दिन भर के विचारों का असर होता है; **बार-बार आने वाला सपना** ही संकेत माना जाता है। पूरी पहचान-सूची [शुभ या अशुभ सपना? पूरी पहचान गाइड](/blog/shubh-ashubh-sapne-ka-matlab-vedic-jyotish) में है।',
+      'दूसरा नियम जो डर कम करता है: **दोहराव मायने रखता है।** एक बार आया सपना अक्सर दिन भर के विचारों का असर होता है; **बार-बार आने वाला सपना** ही संकेत माना जाता है। पूरी पहचान-सूची शुभ या अशुभ सपना? पूरी पहचान गाइड में है।',
     ],
   },
   {
@@ -238,8 +215,8 @@ const HI_SECTIONS: SwSection[] = [
     h2: 'सबसे ज़्यादा देखे जाने वाले सपने और उनके अर्थ',
     paras: [
       '**साँप** सबसे ज़्यादा खोजा जाने वाला सपना है, और सबसे ज़्यादा गलत समझा जाने वाला भी। परंपरा में साँप कुंडलिनी, गुप्त शक्ति और छिपे हुए शत्रु — तीनों का प्रतीक है, और कौन सा अर्थ लागू होगा यह इस पर निर्भर करता है कि साँप ने क्या किया: [सपने में साँप देखना](/blog/sapne-mein-saanp-dekhna-ka-matlab)।',
-      '**मृत स्वजन का दिखना** दूसरा सबसे आम है और सबसे ज़्यादा भावुक। यहाँ शास्त्र बहुत विशिष्ट है — **वे क्या कर रहे थे यह मायने रखता है**: कुछ माँग रहे थे, कुछ दे रहे थे, चुप थे, या नाराज़ थे। हर स्थिति का अलग अर्थ है, और यह [सपने में मृत रिश्तेदार की हरकत](/blog/sapne-mein-mrit-vyakti-ka-kaam-ka-matlab) में खोला गया है। **दाँत गिरना** तीसरा है — इसे परंपरा में परिवार और प्रतिष्ठा से जोड़ा जाता है, न कि किसी की मृत्यु से, जो सबसे आम डर है: [सपने में दाँत गिरना](/blog/sapne-mein-daant-girna-ka-matlab)।',
-      'बाकी अक्सर पूछे जाने वाले: [पानी, नदी, गंगा](/blog/sapne-mein-pani-nadi-ganga-dekhne-ka-matlab) · [मृत्यु देखना](/blog/sapne-mein-mrityu-dekhna-ka-matlab) · [गणेश, लक्ष्मी, शिव](/blog/sapne-mein-ganesh-lakshmi-shiv-dekhne-ka-matlab) · [पैसा या सोना](/blog/sapne-mein-paisa-sona-dekhne-ka-matlab) · [पीछा किया जाना](/blog/sapne-mein-peecha-kiya-jana-ka-matlab) · [शादी, सगाई, तलाक़](/blog/sapne-mein-shaadi-sagai-talaaq-ka-matlab) · [गर्भावस्था या बच्चा](/blog/sapne-mein-garbhavastha-bacha-dekhne-ka-matlab)।',
+      '**मृत स्वजन का दिखना** दूसरा सबसे आम है और सबसे ज़्यादा भावुक। यहाँ शास्त्र बहुत विशिष्ट है — **वे क्या कर रहे थे यह मायने रखता है**: कुछ माँग रहे थे, कुछ दे रहे थे, चुप थे, या नाराज़ थे। हर स्थिति का अलग अर्थ है, और यह सपने में मृत रिश्तेदार की हरकत में खोला गया है। **दाँत गिरना** तीसरा है — इसे परंपरा में परिवार और प्रतिष्ठा से जोड़ा जाता है, न कि किसी की मृत्यु से, जो सबसे आम डर है: सपने में दाँत गिरना।',
+      'बाकी अक्सर पूछे जाने वाले: पानी, नदी, गंगा · [मृत्यु देखना](/blog/sapne-mein-mrityu-dekhna-ka-matlab) · गणेश, लक्ष्मी, शिव · पैसा या सोना · पीछा किया जाना · शादी, सगाई, तलाक़ · गर्भावस्था या बच्चा।',
     ],
   },
   {
@@ -284,44 +261,16 @@ type SwLink = { href: string; label: string; note: string };
 
 const BLOG_HI: SwLink[] = [
   { href: '/blog/swapna-shastra-sapne-ka-matlab-hindi', label: 'स्वप्न शास्त्र — पूरा गाइड', note: 'यहाँ से शुरू करें' },
-  { href: '/blog/shubh-ashubh-sapne-ka-matlab-vedic-jyotish', label: 'शुभ या अशुभ सपना?', note: 'पहचान की पूरी सूची' },
   { href: '/blog/sapne-ka-sahi-samay-brahma-muhurat-astrology', label: 'सपने का सही समय', note: 'ब्रह्म मुहूर्त और प्रहर' },
   { href: '/blog/sapne-mein-saanp-dekhna-ka-matlab', label: 'सपने में साँप', note: 'सबसे ज़्यादा खोजा गया' },
-  { href: '/blog/sapne-mein-mrit-vyakti-ka-kaam-ka-matlab', label: 'मृत रिश्तेदार की हरकत', note: 'वे क्या कर रहे थे — यही अर्थ है' },
   { href: '/blog/sapne-mein-mrityu-dekhna-ka-matlab', label: 'सपने में मृत्यु', note: 'यह अशुभ नहीं होता' },
-  { href: '/blog/sapne-mein-daant-girna-ka-matlab', label: 'सपने में दाँत गिरना', note: 'परिवार और प्रतिष्ठा' },
-  { href: '/blog/sapne-mein-pani-nadi-ganga-dekhne-ka-matlab', label: 'पानी, नदी, गंगा', note: 'मन और चंद्रमा' },
-  { href: '/blog/sapne-mein-ganesh-lakshmi-shiv-dekhne-ka-matlab', label: 'गणेश, लक्ष्मी, शिव', note: 'देव-दर्शन का अर्थ' },
-  { href: '/blog/sapne-mein-paisa-sona-dekhne-ka-matlab', label: 'पैसा या सोना', note: 'हमेशा धन नहीं' },
-  { href: '/blog/sapne-mein-peecha-kiya-jana-ka-matlab', label: 'पीछा किया जाना', note: 'किससे भाग रहे हैं' },
-  { href: '/blog/sapne-mein-pariksha-naukri-career-ka-matlab', label: 'परीक्षा, नौकरी, करियर', note: 'दशम भाव का संकेत' },
-  { href: '/blog/sapne-mein-shaadi-sagai-talaaq-ka-matlab', label: 'शादी, सगाई, तलाक़', note: 'सप्तम भाव' },
-  { href: '/blog/sapne-mein-garbhavastha-bacha-dekhne-ka-matlab', label: 'गर्भावस्था या बच्चा', note: 'पंचम भाव' },
-  { href: '/blog/sapne-mein-ghar-makan-dekhne-ka-matlab', label: 'घर या मकान', note: 'चतुर्थ भाव' },
-  { href: '/blog/sapne-mein-videsh-jana-videshi-shaadi-ka-matlab', label: 'विदेश या विदेशी शादी', note: 'द्वादश भाव' },
-  { href: '/blog/sapne-mein-awaaz-na-nikalna-hil-na-pana-ka-matlab', label: 'हिल न पाना, चिल्ला न पाना', note: 'सबसे डरावना, सबसे कम अशुभ' },
-  { href: '/blog/swapna-shastra-near-me-online-hindi', label: 'स्वप्न शास्त्र मेरे पास', note: 'ऑनलाइन व्याख्या' },
 ];
 
 const BLOG_EN: SwLink[] = [
   { href: '/blog/swapna-shastra-vedic-dream-interpretation-guide', label: 'Swapna Shastra — the full guide', note: 'The pillar' },
-  { href: '/blog/shubh-ashubh-dream-meaning-vedic-astrology', label: 'Shubh or ashubh?', note: 'How to tell' },
   { href: '/blog/dream-timing-brahma-muhurat-astrology', label: 'Dream timing', note: 'Why the hour changes the meaning' },
   { href: '/blog/snake-in-dream-meaning-hindu-astrology', label: 'Snake in a dream', note: 'Three meanings, not one' },
-  { href: '/blog/dead-relative-dream-actions-meaning-astrology', label: 'A deceased relative', note: 'What their action means' },
   { href: '/blog/death-in-dream-meaning-hindu-astrology', label: 'Death in a dream', note: 'Not the omen you fear' },
-  { href: '/blog/water-dreams-meaning-hindu-astrology', label: 'Water dreams', note: 'River, Ganga, flood' },
-  { href: '/blog/deity-dreams-meaning-hindu-astrology', label: 'Deity dreams', note: 'Ganesha, Shiva, Lakshmi' },
-  { href: '/blog/teeth-falling-out-dream-meaning-vedic-astrology', label: 'Teeth falling out', note: 'Family and standing' },
-  { href: '/blog/being-chased-dream-meaning-vedic-astrology', label: 'Being chased', note: 'What you are avoiding' },
-  { href: '/blog/money-gold-dream-meaning-vedic-astrology', label: 'Money or gold', note: 'Rarely about money' },
-  { href: '/blog/exam-job-career-dream-meaning-vedic-astrology', label: 'Exam, job, career', note: '10th house signals' },
-  { href: '/blog/marriage-wedding-dream-meaning-vedic-astrology', label: 'Marriage or wedding', note: '7th house' },
-  { href: '/blog/pregnancy-baby-dream-meaning-vedic-astrology', label: 'Pregnancy or baby', note: '5th house' },
-  { href: '/blog/house-home-dream-meaning-vedic-astrology', label: 'House or home', note: '4th house' },
-  { href: '/blog/body-dreams-meaning-hindu-astrology', label: 'Falling, flying, naked', note: 'Body dreams' },
-  { href: '/blog/unable-to-move-speak-scream-dream-meaning-vedic-astrology', label: 'Unable to move or scream', note: 'The most frightening one' },
-  { href: '/blog/swapna-shastra-near-me-online', label: 'Swapna Shastra near me', note: 'Reading online' },
 ];
 
 function SwRich({ text, k }: { text: string; k: string }) {
@@ -427,6 +376,7 @@ export default function SwapnaPage() {
           </section>
 
           {/* ── COMMON DREAMS (internal-link hub) ─────────────────────── */}
+          {COMMON_DREAMS.length > 0 && (
           <section className="px-4 py-16">
             <div className="max-w-5xl mx-auto">
               <p className="text-center text-[11.5px] font-bold uppercase" style={{ letterSpacing: '0.4em', color: C.goldSoft }}>Most-Searched</p>
@@ -446,8 +396,10 @@ export default function SwapnaPage() {
               </div>
             </div>
           </section>
+          )}
 
           {/* ── 12 REALMS ─────────────────────────────────────────────── */}
+          {REALMS.length > 0 && (
           <section className="px-4 pb-16">
             <div className="max-w-5xl mx-auto">
               <p className="text-center text-[11.5px] font-bold uppercase" style={{ letterSpacing: '0.4em', color: C.goldSoft }}>The Full Map</p>
@@ -465,6 +417,7 @@ export default function SwapnaPage() {
               </div>
             </div>
           </section>
+          )}
 
           {/* ── EEAT: author + sources ────────────────────────────────── */}
           <section className="px-4 py-16">
@@ -555,7 +508,7 @@ export default function SwapnaPage() {
                   सपने में मरे हुए इंसान या पूर्वज को ज़िंदा देखना — क्या मतलब है
                 </h2>
                 <p className="mt-3 text-[1rem] leading-relaxed" style={{ color: C.s4 }} lang="hi">
-                  <SwRich k="v21-mrit-0" text="सपने में किसी मरे हुए स्वजन या पूर्वज को ज़िंदा, बात करते या घर में घूमते देखना परंपरा में डर का नहीं, **पितृ स्मरण** का संकेत माना जाता है। अर्थ इस पर टिका है कि वे क्या कर रहे थे — मुस्कुराते या आशीर्वाद देते दिखें तो इसे शुभ माना जाता है; कुछ माँगते या उदास दिखें तो इसे याद और दान की ओर इशारा माना जाता है, किसी अनहोनी का नहीं। प्रतीक का पूरा अर्थ [मृत स्वजन का सपना](/swapna/deceased_relative) पेज पर है, और ज़िंदा दिखने वाली स्थिति पर विस्तार [सपने में मरे हुए को ज़िंदा देखना](/blog/sapne-mein-mare-hue-ko-jinda-dekhna-ka-matlab) में।" />
+                  <SwRich k="v21-mrit-0" text="सपने में किसी मरे हुए स्वजन या पूर्वज को ज़िंदा, बात करते या घर में घूमते देखना परंपरा में डर का नहीं, **पितृ स्मरण** का संकेत माना जाता है। अर्थ इस पर टिका है कि वे क्या कर रहे थे — मुस्कुराते या आशीर्वाद देते दिखें तो इसे शुभ माना जाता है; कुछ माँगते या उदास दिखें तो इसे याद और दान की ओर इशारा माना जाता है, किसी अनहोनी का नहीं। प्रतीक का पूरा अर्थ मृत स्वजन का सपना पेज पर है, और ज़िंदा दिखने वाली स्थिति पर विस्तार सपने में मरे हुए को ज़िंदा देखना में।" />
                 </p>
                 <p className="mt-3 text-[1rem] leading-relaxed" style={{ color: C.s4 }} lang="hi">
                   <b className="font-medium text-white">सरल उपाय — पितृ स्मरण</b><br />
@@ -576,7 +529,7 @@ export default function SwapnaPage() {
                   <SwRich k="v22-matapita-0" text="सपने में स्वर्गीय माँ या पिता को देखना परंपरा में **स्नेह और मार्गदर्शन** का संकेत माना जाता है, किसी अनहोनी का नहीं। कुंडली में माँ का कारक **चंद्रमा** और **चौथा भाव** (माता, घर, मन की शांति) है, और पिता का कारक **सूर्य** और **नौवाँ भाव** (पिता, पूर्वज, भाग्य)। इसलिए माँ का दिखना अक्सर घर या मन की बेचैनी से, और पिता का दिखना किसी बड़े फ़ैसले या ज़िम्मेदारी से जोड़कर पढ़ा जाता है। **बृहद्योगयात्रा** के अनुसार सपने में पितर, देवता या मित्र जो कहें, उसे सच्चा संकेत माना गया है — इसलिए उन्होंने क्या कहा, यही सबसे ज़रूरी है; जागते ही लिख लें। यह संकेत है, तय घटना नहीं; उसका समय आपकी दशा से देखा जाता है।" />
                 </p>
                 <p className="mt-3 text-[1rem] leading-relaxed" style={{ color: C.s4 }} lang="hi">
-                  <SwRich k="v22-matapita-1" text="वे उदास या कुछ माँगते दिखें, तो ऊपर बताया गया सात दिन का [पितृ स्मरण उपाय](/swapna#mare-hue-ko-zinda-dekhna) ही काफ़ी है — कोई महँगी पूजा ज़रूरी नहीं। पितरों से जुड़ा योग आसान भाषा में समझना हो तो [पितृ दोष क्या है](/learn/pitra-dosha) पढ़ें।" />
+                  <SwRich k="v22-matapita-1" text="वे उदास या कुछ माँगते दिखें, तो ऊपर बताया गया सात दिन का [पितृ स्मरण उपाय](/swapna#mare-hue-ko-zinda-dekhna) ही काफ़ी है — कोई महँगी पूजा ज़रूरी नहीं। पितरों से जुड़ा योग आसान भाषा में समझना हो तो पितृ दोष क्या है पढ़ें।" />
                 </p>
                 <p className="mt-2 rounded-lg px-3 py-2 font-serif text-[0.88rem]" style={{ color: C.s5, background: C.panel2, borderLeft: `2px solid ${C.line2}` }}>
                   बृहद्योगयात्रा, अध्याय 16, श्लोक 23 — <span lang="sa">कामिन्यां धनलब्धिर् अम्बुतरणे शोकस्य नाशो भवेद् धर्षो रोदितशोचितादिषु तथा दाहे विवृद्धिर् मता। गोशृङ्गिद्विजदेवतापितृसुहृद्भूपाश् च शंसन्ति यत् स्वप्ने तन् नियमाद् भवत्य् अवितथं नेष्टं शुभं वा फलम्॥</span>
@@ -603,7 +556,7 @@ export default function SwapnaPage() {
                   सबसे भाग्यशाली सपना कौन सा माना जाता है?
                 </h2>
                 <p className="mt-3 text-[1rem] leading-relaxed" style={{ color: C.s4 }} lang="hi">
-                  <SwRich k="v21-bhagya-0" text="शास्त्र किसी एक सपने को “सबसे भाग्यशाली” नहीं कहता, पर कुछ प्रतीकों को सबसे ऊँचे फल वाला बताता है। **बृहद्योगयात्रा** के अनुसार सपने में **सफ़ेद घोड़ा, रथ, ध्वज, छत्र, पंखा, कमल, रत्न या श्रेष्ठ हाथी** मिलना, और “अभय”, “जय” या “भोजन करो” जैसे शब्द सुनना बहुत बड़े, राज्य-स्तर के फल देने वाले कहे गए हैं। परंपरा में देवी-देवता, गुरु या माता-पिता का आशीर्वाद देते दिखना भी इसी श्रेणी में गिना जाता है — देखें [देव-आशीर्वाद का सपना](/swapna/deity_blessing)। फल कब और कितना मिलेगा, यह आपकी चल रही दशा पर टिका है; इसकी गारंटी शास्त्र भी नहीं देता।" />
+                  <SwRich k="v21-bhagya-0" text="शास्त्र किसी एक सपने को “सबसे भाग्यशाली” नहीं कहता, पर कुछ प्रतीकों को सबसे ऊँचे फल वाला बताता है। **बृहद्योगयात्रा** के अनुसार सपने में **सफ़ेद घोड़ा, रथ, ध्वज, छत्र, पंखा, कमल, रत्न या श्रेष्ठ हाथी** मिलना, और “अभय”, “जय” या “भोजन करो” जैसे शब्द सुनना बहुत बड़े, राज्य-स्तर के फल देने वाले कहे गए हैं। परंपरा में देवी-देवता, गुरु या माता-पिता का आशीर्वाद देते दिखना भी इसी श्रेणी में गिना जाता है — देखें देव-आशीर्वाद का सपना। फल कब और कितना मिलेगा, यह आपकी चल रही दशा पर टिका है; इसकी गारंटी शास्त्र भी नहीं देता।" />
                 </p>
                 <p className="mt-2 rounded-lg px-3 py-2 font-serif text-[0.88rem]" style={{ color: C.s5, background: C.panel2, borderLeft: `2px solid ${C.line2}` }}>
                   बृहद्योगयात्रा, अध्याय 16, श्लोक 20 — <span lang="sa">सिततुरगरथध्वजातपत्रव्यजनसरोजमणिद्विपेन्द्रलाभाः। अभय जय च भुंक्ष्व चेति शब्दाः परिणतराज्यफलप्रदाः प्रदिष्टाः॥</span>
@@ -618,7 +571,7 @@ export default function SwapnaPage() {
                   <SwRich k="v21-khud-0" text="सपने में खुद को दूर से देखना, या किसी अनजान जगह पर अकेले पाना, परंपरा में **आत्म-चिंतन और बदलाव** का संकेत माना जाता है, किसी अनहोनी का नहीं। कुंडली की भाषा में अपना रूप **पहला भाव** (लग्न = शरीर, स्वभाव, पहचान) है, और अनजान जगह **बारहवाँ भाव** (दूर देश, खर्च, नींद, एकांत)। इसीलिए ऐसे सपनों को नौकरी, शहर या जीवन के किसी नए दौर से जोड़कर पढ़ा जाता है। जगह शांत लगी तो इसे नए अवसर का, और डर लगा तो अनिश्चितता का भाव माना जाता है।" />
                 </p>
                 <p className="mt-3 text-[1rem] leading-relaxed" style={{ color: C.s4 }} lang="hi">
-                  <SwRich k="v21-khud-1" text="रास्ता भटकने या खो जाने का अर्थ [खो जाने का सपना](/swapna/lost) पेज पर है, और खुद को रोते देखने पर अलग से [यह लेख](/blog/sapne-mein-khud-ko-rote-hue-dekhna-ka-matlab) है।" />
+                  <SwRich k="v21-khud-1" text="रास्ता भटकने या खो जाने का अर्थ खो जाने का सपना पेज पर है, और खुद को रोते देखने पर अलग से यह लेख है।" />
                 </p>
               </div>
 
@@ -666,7 +619,7 @@ export default function SwapnaPage() {
                   स्वप्न फल लिस्ट — सपनों का मतलब और उनका फल एक जगह
                 </h2>
                 <p className="mt-3 text-[1rem] leading-relaxed" style={{ color: C.s4 }} lang="hi">
-                  <SwRich k="v21-list-0" text="बहुत से लोग स्वप्न फल की PDF सूची ढूँढते हैं। हमारे पास कोई PDF नहीं है, और छपी हुई सूची की एक सीमा भी है — उसमें एक प्रतीक का एक ही अर्थ होता है, जबकि शास्त्र में अर्थ इस पर भी बदलता है कि प्रतीक ने क्या किया और सपना किस प्रहर में आया। इसी पेज पर ऊपर **बारह श्रेणियों वाली सूची** में हर सपना अपनी श्रेणी के साथ ऑनलाइन है — जैसे [मृत्यु व पूर्वज वाले सपने](/swapna/category/death)। सबसे तेज़ तरीका: ऊपर वाले टूल में अपने शब्दों में सपना लिखिए, शास्त्रीय फल वहीं मुफ़्त मिल जाएगा।" />
+                  <SwRich k="v21-list-0" text="बहुत से लोग स्वप्न फल की PDF सूची ढूँढते हैं। हमारे पास कोई PDF नहीं है, और छपी हुई सूची की एक सीमा भी है — उसमें एक प्रतीक का एक ही अर्थ होता है, जबकि शास्त्र में अर्थ इस पर भी बदलता है कि प्रतीक ने क्या किया और सपना किस प्रहर में आया। इसी पेज पर ऊपर **बारह श्रेणियों वाली सूची** में हर सपना अपनी श्रेणी के साथ ऑनलाइन है — जैसे मृत्यु व पूर्वज वाले सपने। सबसे तेज़ तरीका: ऊपर वाले टूल में अपने शब्दों में सपना लिखिए, शास्त्रीय फल वहीं मुफ़्त मिल जाएगा।" />
                 </p>
               </div>
 

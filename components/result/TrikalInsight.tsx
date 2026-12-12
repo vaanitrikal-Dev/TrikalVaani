@@ -1,4 +1,5 @@
 'use client';
+// 🔱 TRIKAAL VAANI | components/result/TrikalInsight.tsx | v1.1 (12 Dec 2026) — Rohiit approved 12 Dec 2026: "Vedic insight verified by Rohiit Gupta" → "Vedic method by Rohiit Gupta" (results are computed, not hand-verified each time). Nothing else changed.
 
 import { Sparkles, Flame, Zap } from 'lucide-react';
 
@@ -144,7 +145,7 @@ export default function TrikalInsight({
       </div>
 
       <p className="text-xs text-center" style={{ color: GOLD_RGBA(0.35) }}>
-        Vedic insight verified by{' '}
+        Vedic method by{' '}
         <span className="font-semibold" style={{ color: GOLD_RGBA(0.65) }}>Rohiit Gupta</span>
         , Chief Vedic Architect.
       </p>

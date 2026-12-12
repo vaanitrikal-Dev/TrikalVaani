@@ -2,7 +2,8 @@
 
 // ============================================================
 // File: app/calculators/free-lagna-bal-calculator/page.tsx
-// Version: 2.2 (19 Oct 2026) — competitor brand names removed from visible copy (Rohiit rule 18 Oct 2026). Content/logic otherwise unchanged.
+// Version: 2.3 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+// (previous) Version: 2.2 (19 Oct 2026) — competitor brand names removed from visible copy (Rohiit rule 18 Oct 2026). Content/logic otherwise unchanged.
 // (previous) Version: 2.1 (1 Oct 2026 — "📜 Granth ke Upay — BPHS 84" dabba (components/calculators/GranthUpayBox); upay heading "(Parashar)" -> "(Parampara)") (05 Sep 2026) — Free Lagna Bal Calculator
 // API: /api/calc/kundali (calcType: 'lagna-bal')  [route v1.6+]
 // Logic: lagna lord placement + strength (= personality strength)
@@ -297,7 +298,7 @@ const SECTIONS: LbSection[] = [
     paras: [
       '"Lagna swami mazboot hai" ek raay hai. **Shadbala ek maap hai** — chhe alag drishtikonon se graha ka bal, aur usi graha ke apne classical minimum ke saamne tola hua.',
       'Chhe bal hain **Sthana** (sthaan), **Dig** (dishaa), **Kala** (samay), **Cheshta** (gati), **Naisargika** (swabhavik) aur **Drik** (drishti). Result inka ratio dikhata hai — **1.00 se upar matlab graha apna phal dene mein saksham hai**, neeche matlab sahara chahiye.',
-      'Ye antar isliye mayne rakhta hai ki **har graha ka minimum alag hai** — Budh ka 7.0 Rupa, Shani ka 5.0. Isliye barabar Rupa hone par bhi ek balwan aur doosra kamzor ho sakta hai. Poora sidhant [Shadbala — planetary strength](/learn/shadbala-planetary-strength-vedic-astrology) mein hai, aur saaton grahon ka bal ek saath dekhna ho to [Weak Planet Finder](/calculators/free-weak-planet-finder) free hai.',
+      'Ye antar isliye mayne rakhta hai ki **har graha ka minimum alag hai** — Budh ka 7.0 Rupa, Shani ka 5.0. Isliye barabar Rupa hone par bhi ek balwan aur doosra kamzor ho sakta hai. Poora sidhant Shadbala — planetary strength mein hai, aur saaton grahon ka bal ek saath dekhna ho to [Weak Planet Finder](/calculators/free-weak-planet-finder) free hai.',
     ],
   },
   {
@@ -369,7 +370,7 @@ const SECTIONS: LbSection[] = [
     paras: [
       'Ye PASF mein bar-bar aate hain aur inhe janm lagna samajh liya jaata hai. Dono alag prayog ke liye hain.',
       '**Indu Lagna** dhan ke vishleshan ke liye nikala jaata hai. Navam aur ekadash bhaavon ke swamiyon ko unke nishchit kala ank die jaate hain, unka jod bara se bhaag kar shesh Chandra se gina jaata hai. Jo rashi aati hai wahi Indu Lagna. Ise dhan-sthiti ka ek sahayak sanket maana jaata hai.',
-      '**Tara Lagna** nakshatra-aadhaarit ek anya paddhati hai, jo kuch paramparaon mein prayog hoti hai. Dono ke baare mein saaf rakhna zaroori hai: **ye janm lagna ka vikalp nahi hain.** Kundali ka dhancha janm lagna se hi banta hai; ye vishesh lagna uske upar ek atirikt parat hain. Dhan ke prashn ke liye [Dhan Yoga Analysis](/learn/dhan-yoga-analysis) zyada seedha page hai.',
+      '**Tara Lagna** nakshatra-aadhaarit ek anya paddhati hai, jo kuch paramparaon mein prayog hoti hai. Dono ke baare mein saaf rakhna zaroori hai: **ye janm lagna ka vikalp nahi hain.** Kundali ka dhancha janm lagna se hi banta hai; ye vishesh lagna uske upar ek atirikt parat hain. Dhan ke prashn ke liye Dhan Yoga Analysis zyada seedha page hai.',
     ],
   },
   {
@@ -396,7 +397,7 @@ const SECTIONS: LbSection[] = [
     paras: [
       'Career ka bhaav dasham hai, lagna nahi — par lagna ka bal wahan bhi pahunchta hai, aur wajah samajhne layak hai.',
       '**Lagna aapki apni kshamta hai** — wo urja jo aap kisi bhi kshetra mein laga sakte hain. Dasham bhaav wo kshetra batata hai. Balwan lagnesh ke saath saamanya dasham bhi kaam de jaata hai, kyunki vyakti mein tikne aur laut kar khade hone ki taakat hoti hai. Kamzor lagnesh ke saath achha dasham bhi poora phal nahi de paata, kyunki avsar aane par urja saath nahi deti.',
-      'Isliye career ke prashn mein **dono dekhne chahiye** — lagna ka bal aur dasham ki sthiti. Career ka poora vishleshan [Career Prediction Astrology](/learn/career-prediction-astrology) aur [Best career from your birth chart](/learn/best-career-birth-chart) par hai; sarkari sewa ka prashn ho to [Government Job & UPSC](/learn/government-job-chances).',
+      'Isliye career ke prashn mein **dono dekhne chahiye** — lagna ka bal aur dasham ki sthiti. Career ka poora vishleshan Career Prediction Astrology aur Best career from your birth chart par hai; sarkari sewa ka prashn ho to Government Job & UPSC.',
     ],
   },
   {
@@ -423,7 +424,7 @@ const SECTIONS: LbSection[] = [
     paras: [
       'Upay lagna ke liye nahi, **lagna swami** ke liye hote hain — kyunki bhaav ka phal uske swami se chalta hai. Ye antar zaroori hai, warna upay galat graha par lag jaata hai.',
       'Char maarg hain, aur teen mein paisa nahi lagta. **Mantra** — lagna swami ka beej ya vedic mantra, niyamit jaap. **Vaar aur vrat** — us graha ke din sanyam. **Daan** — us graha se judi vastu ka daan, usi din. **Devta** — us graha ke adhishthata devta ki upasana.',
-      'Chautha maarg **ratna** hai, aur yahan ek zaroori chetavni hai. Lagna swami ka ratna prayah anukool maana jaata hai kyunki lagnesh kabhi marak nahi hota — par uska dohra swamitva dekhna zaroori hai, kyunki wo kisi doosre bhaav ka bhi swami hoga. Jaanch ke liye [Gemstone Suitability Calculator](/calculators/free-gemstone-suitability-calculator) free hai, aur vidhi [How to wear a gemstone](/learn/how-to-wear-gemstone-vedic) mein.',
+      'Chautha maarg **ratna** hai, aur yahan ek zaroori chetavni hai. Lagna swami ka ratna prayah anukool maana jaata hai kyunki lagnesh kabhi marak nahi hota — par uska dohra swamitva dekhna zaroori hai, kyunki wo kisi doosre bhaav ka bhi swami hoga. Jaanch ke liye [Gemstone Suitability Calculator](/calculators/free-gemstone-suitability-calculator) free hai, aur vidhi How to wear a gemstone mein.',
     ],
   },
   {
@@ -432,7 +433,7 @@ const SECTIONS: LbSection[] = [
     paras: [
       'Ek baat jo kam kahi jaati hai par bahut kaam ki hai: **lagna swami ki Mahadasha prayah jeevan ka sabse pehchan-nirdharak daur hoti hai.**',
       'Wajah saaf hai — lagna aapki apni pehchan, shareer aur disha hai. Jab uska swami dasha chalata hai, to wahi kshetra saamne aate hain: aap kaun hain, kya karna chahte hain, aur duniya aapko kaise dekhti hai. Balwan lagnesh ki dasha mein ye daur khulta hua lagta hai; kamzor lagnesh ki dasha mein yahi daur khud ko dhoondhne wala.',
-      'Isliye ye jaanna kaam ka hai ki wo dasha kab aa rahi hai — ya aa chuki hai. Apni chal rahi dasha [Dasha Calculator](/calculators/free-dasha-calculator) se dekhiye; kram ka sidhant [Mahadasha explained](/learn/mahadasha-explained) mein hai.',
+      'Isliye ye jaanna kaam ka hai ki wo dasha kab aa rahi hai — ya aa chuki hai. Apni chal rahi dasha [Dasha Calculator](/calculators/free-dasha-calculator) se dekhiye; kram ka sidhant Mahadasha explained mein hai.',
     ],
   },
   {
@@ -441,7 +442,7 @@ const SECTIONS: LbSection[] = [
     paras: [
       'Lagna swami sirf ek graha nahi, **kendra ka swami** bhi hai — aur isi kaaran wo kai yogon mein hissa leta hai.',
       '**Raj Yoga** tab banta hai jab kisi kendra (1, 4, 7, 10) ka swami kisi trikona (1, 5, 9) ke swami se sambandh banaye. Lagna dono shreniyon mein aata hai, isliye lagna swami Raj Yoga banane mein sabse aage rehta hai. Par ek imandar baat: **Raj Yoga bahut aam hai** jab har kendra-trikona sambandh gina jaaye, aur uska hona apne aap mein kuch tay nahi karta — asli sawal ye hai ki wo graha itne balwan hain ya nahi ki phal de sakein.',
-      '**Vipreet Raj Yoga** chhathe, aathve aur barahve bhaavon ke swamiyon ke aapsi sambandh se banta hai — yaani kathinai hi unnati ka maadhyam ban jaati hai. Dono ka vistaar [Raj Yoga](/learn/raj-yoga) aur [Vipreet Raj Yoga](/learn/vipreet-raj-yoga) mein hai, aur neech ka dosh kat jaane ki sthiti [Neech Bhang Raj Yoga](/learn/neech-bhang-raj-yoga) mein.',
+      '**Vipreet Raj Yoga** chhathe, aathve aur barahve bhaavon ke swamiyon ke aapsi sambandh se banta hai — yaani kathinai hi unnati ka maadhyam ban jaati hai. Dono ka vistaar Raj Yoga aur Vipreet Raj Yoga mein hai, aur neech ka dosh kat jaane ki sthiti Neech Bhang Raj Yoga mein.',
     ],
   },
   {
@@ -513,7 +514,7 @@ const SECTIONS: LbSection[] = [
     paras: [
       'Ye seema is page ke apne vyapaar ke khilaf jaati hai, par likhi jaani chahiye.',
       'Lagna bal batata hai ki **aap kitni taakat se apna phal le sakte hain** — ye nahi batata ki **kya** milega ya **kab** milega. Wo prashn baaki bhaavon, yogon aur dasha se jude hain.',
-      'Poore chitra ke liye teen cheezein aur chahiye: **baaki bhaavon ka bal** ([Kundali Strength Calculator](/calculators/free-kundali-strength-calculator)), **yog** ([Raj Yoga](/learn/raj-yoga)), aur **dasha ka kram** ([Dasha Calculator](/calculators/free-dasha-calculator)). Lagna bal in sabko taakat ki matra deta hai — disha nahi.',
+      'Poore chitra ke liye teen cheezein aur chahiye: **baaki bhaavon ka bal** ([Kundali Strength Calculator](/calculators/free-kundali-strength-calculator)), **yog** (Raj Yoga), aur **dasha ka kram** ([Dasha Calculator](/calculators/free-dasha-calculator)). Lagna bal in sabko taakat ki matra deta hai — disha nahi.',
     ],
   },
   {
@@ -540,7 +541,7 @@ const SECTIONS: LbSection[] = [
     paras: [
       'Do sthitiyaan aisi hain jo lagnesh ke bal ko badal deti hain aur dono aksar galat samjhi jaati hain.',
       '**Ast (combust)** — lagnesh Surya ke bahut paas aa jaaye. Har graha ki apni seema hai: Chandra 12 degree, Mangal 17, Budh 14, Guru 11, Shukra 10, Shani 15. Ast lagnesh ka arth prayah ye lagaya jaata hai ki vyakti apni pehchan doosron ki chhaya mein banata hai — pita, sanstha ya adhikari ke — aur apni alag pehchan der se banti hai.',
-      '**Vakri (retrograde)** ka mamla ulta hai. Shadbala ke hisaab se **vakri graha ko Cheshta Bala sabse zyada milta hai** — yaani vakri hona bal badhata hai. Arth ke star par ise andar ki taraf mudi hui urja se joda jaata hai: vyakti apne hi tareeke se chalta hai. Dono ka vistaar [Planetary dignity](/learn/planetary-dignity-exaltation-debilitation) mein hai.',
+      '**Vakri (retrograde)** ka mamla ulta hai. Shadbala ke hisaab se **vakri graha ko Cheshta Bala sabse zyada milta hai** — yaani vakri hona bal badhata hai. Arth ke star par ise andar ki taraf mudi hui urja se joda jaata hai: vyakti apne hi tareeke se chalta hai. Dono ka vistaar Planetary dignity mein hai.',
     ],
   },
   {
@@ -575,8 +576,8 @@ const SECTIONS: LbSection[] = [
     h2: 'Aage kya padhein',
     paras: [
       'Apna lagna hi nahi pata — [Lagna Calculator](/calculators/free-lagna-calculator) se shuru kijiye, phir yahan wapas aaiye. Poori kundali free banani ho to [Kundali Calculator](/calculators/free-janam-kundali-calculator).',
-      'Bal ka vishay aage badhana ho — saaton grahon ka bal [Weak Planet Finder](/calculators/free-weak-planet-finder), graha-wise vibhajan [Graha Bal Calculator](/calculators/free-graha-bal-calculator), bhaav ka bal [Kundali Strength Calculator](/calculators/free-kundali-strength-calculator), aur sidhant [Shadbala](/learn/shadbala-planetary-strength-vedic-astrology).',
-      'Kisi khaas kshetra ka prashn ho — vivah ke liye [Shadi Kab Hogi](/calculators/free-shadi-kab-hogi-calculator), career ke liye [Career Prediction](/learn/career-prediction-astrology), aur chal rahi dasha ke liye [Dasha Calculator](/calculators/free-dasha-calculator).',
+      'Bal ka vishay aage badhana ho — saaton grahon ka bal [Weak Planet Finder](/calculators/free-weak-planet-finder), graha-wise vibhajan [Graha Bal Calculator](/calculators/free-graha-bal-calculator), bhaav ka bal [Kundali Strength Calculator](/calculators/free-kundali-strength-calculator), aur sidhant Shadbala.',
+      'Kisi khaas kshetra ka prashn ho — vivah ke liye [Shadi Kab Hogi](/calculators/free-shadi-kab-hogi-calculator), career ke liye Career Prediction, aur chal rahi dasha ke liye [Dasha Calculator](/calculators/free-dasha-calculator).',
     ],
   },
 ];
@@ -584,15 +585,6 @@ const SECTIONS: LbSection[] = [
 type LbLink = { href: string; label: string; note: string };
 
 const HUB_LEARN: LbLink[] = [
-  { href: '/learn/shadbala-planetary-strength-vedic-astrology', label: 'Shadbala — planetary strength', note: 'Bal naapne ka sidhant' },
-  { href: '/learn/planets-in-astrology', label: 'Planets in Astrology', note: 'Har graha ka kaarakattva' },
-  { href: '/learn/planetary-dignity-exaltation-debilitation', label: 'Dignity — uchch aur neech', note: 'Neech vs kamzor' },
-  { href: '/learn/mahadasha-explained', label: 'Mahadasha explained', note: 'Lagnesh ki dasha' },
-  { href: '/learn/raj-yoga', label: 'Raj Yoga', note: 'Lagnesh ki bhoomika' },
-  { href: '/learn/vipreet-raj-yoga', label: 'Vipreet Raj Yoga', note: '6, 8, 12 se banta yog' },
-  { href: '/learn/neech-bhang-raj-yoga', label: 'Neech Bhang Raj Yoga', note: 'Jab neech ka dosh kate' },
-  { href: '/learn/career-prediction-astrology', label: 'Career Prediction Astrology', note: 'Lagna aur dasham' },
-  { href: '/learn/how-to-wear-gemstone-vedic', label: 'Ratna pehanne ki vidhi', note: 'Faisle ke baad' },
 ];
 
 const HUB_CALC: LbLink[] = [
@@ -1076,10 +1068,12 @@ export default function FreeLagnaBalCalculatorPage() {
               Apna lagna hi nahi pata to pehle Lagna Calculator chalayiye. Bal ka vishay aage badhana ho to Weak Planet Finder agla kadam hai. Sab free.
             </p>
             <div className="grid gap-6 md:grid-cols-2">
+              {HUB_LEARN.length > 0 && (
               <div>
                 <h3 className="mb-2 pb-1.5 text-sm font-bold border-b" style={{ color: '#e2e8f0', borderColor: 'rgba(212,175,55,0.25)' }}>Sidhant samjhiye</h3>
                 <LbHub items={HUB_LEARN} />
               </div>
+              )}
               <div>
                 <h3 className="mb-2 pb-1.5 text-sm font-bold border-b" style={{ color: '#e2e8f0', borderColor: 'rgba(212,175,55,0.25)' }}>Aur bhi free calculators</h3>
                 <LbHub items={HUB_CALC} />

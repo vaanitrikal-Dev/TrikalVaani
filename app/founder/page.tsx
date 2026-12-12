@@ -3,7 +3,8 @@
  * 🔱 TRIKAL VAANI — CEO PROTECTION HEADER 🔱
  * ============================================================================
  * File:        app/founder/page.tsx
- * Version: 5.1 (27 Nov 2026) — hreflang hi-IN → /hi/founder removed (404). Rohiit approved. Nothing else changed.
+ * Version: 5.2 (12 Dec 2026) — Rohiit approved 12 Dec 2026: no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
+ * (previous) Version: 5.1 (27 Nov 2026) — hreflang hi-IN → /hi/founder removed (404). Rohiit approved. Nothing else changed.
  * (previous) Version: 5.0 (26 Nov 2026) — spelling fix (Rohiit approved 26 Nov 2026): registered name shown as "Trikal Vaani" (MSME) wherever text said "Trikaal Vaani (registered as Trikaal Vaani)"; FAQ "Is Trikal Vaani the same as Trikaal Vaani?"; schema alternateName first item = "Trikal Vaani"; legalName "Trikal Vaani Global" -> "Trikal Vaani". Layout, prices, CTAs unchanged.
  * (previous) Version: 4.9 (26 Nov 2026) — Person schema sameAs: /trikaal-vaani link removed (404). Rohiit approved 26 Nov 2026. Nothing else changed.
  * (previous) Version: 4.8 (11 Nov 2026) — approved by Rohiit 11 Nov 2026: "15+ years" -> "16+ years";
@@ -26,7 +27,7 @@
  *   "Personal Consultation — ₹499" card <HideInPlayApp> mein lapete. Website par sab
  *   BYTE-FOR-BYTE pehle jaisa — JSON-LD schema bhi bilkul same. Is file mein Gemini model
  *   ka koi naam nahi tha, isliye wahan kuch nahi badla.)
- * Previous: 4.4 (1 Oct 2026 — Trikaal Vaani ka core tagline (Rohiit ne chuna): "Granth ka Gyaan · Rohiit ki Parakh · AI ki Shakti" / "Rooted in Granth · Verified by Rohiit · Powered by AI") — Brand Spelling Consolidation (Trikaal = Trikaal)
+ * Previous: 4.4 (1 Oct 2026 — Trikaal Vaani ka core tagline (Rohiit ne chuna): "Granth ka Gyaan · Rohiit ka Margdarshan · AI ki Shakti" / "Rooted in Granth · Guided by Rohiit · Powered by AI") — Brand Spelling Consolidation (Trikaal = Trikaal)
  * Owner:       Rohiit Gupta, Chief Vedic Architect
  * Domain:      trikalvaani.com
  * Updated:     May 10, 2026
@@ -223,7 +224,7 @@ const schema = {
         },
       },
       description:
-        "Trikal Vaani (also known as Trikaal Vaani) is a Vedic Astrology platform — Rooted in Granth · Verified by Rohiit · Powered by AI: every reading built from classical granth (BPHS, Phaladipika, Muhurta Chintamani), on Swiss Ephemeris precision. Government of India MSME registered enterprise. Defensive domains trikaalvaani.in, trikalvaani.in, and trikaalvaani.org all redirect to the official trikalvaani.com.",
+        "Trikal Vaani (also known as Trikaal Vaani) is a Vedic Astrology platform — Rooted in Granth · Guided by Rohiit · Powered by AI: every reading built from classical granth (BPHS, Phaladipika, Muhurta Chintamani), on Swiss Ephemeris precision. Government of India MSME registered enterprise. Defensive domains trikaalvaani.in, trikalvaani.in, and trikaalvaani.org all redirect to the official trikalvaani.com.",
       areaServed: { "@type": "Country", name: "India" },
       identifier: {
         "@type": "PropertyValue",

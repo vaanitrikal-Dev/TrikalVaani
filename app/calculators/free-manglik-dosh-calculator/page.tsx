@@ -2,7 +2,8 @@
 
 // ============================================================
 // File: app/calculators/free-manglik-dosh-calculator/page.tsx
-// Version: 2.5 (8 Nov 2026) — Radar weekly job cycle 2026-11-07: +1 H2 (Date of Birth से मांगलिक कैसे निकालें — Hindi language twin of 'check-by-dob') +1 FAQ
+// Version: 2.6 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden; no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
+// (previous) Version: 2.5 (8 Nov 2026) — Radar weekly job cycle 2026-11-07: +1 H2 (Date of Birth से मांगलिक कैसे निकालें — Hindi language twin of 'check-by-dob') +1 FAQ
 // (previous) Version: 2.4 (19 Oct 2026 — Radar 17 Oct PUSH: +2 H2 'Kya Main Manglik Hoon' + 'मांगलिक कैलकुलेटर', +2 FAQ, competitor-name H2 removed)
 //   Finding: the other PUSH keywords (How is manglik dosh calculated, कैसे पता करें, check online)
 //   already had their own H2 here — the page ranks avg pos ~6 in GSC, so the gap on head
@@ -79,6 +80,7 @@ import Link from 'next/link';
 import SiteNav from '@/components/layout/SiteNav';
 import { buildCalcJsonLd } from '@/lib/seo/calcJsonLd';
 
+import { isPublicBlog } from '@/lib/public-blog'; // 12 Dec 2026 — no links to 404 blog pages
 const GOLD = '#D4AF37';
 const GOLD_RGBA = (a: number) => `rgba(212,175,55,${a})`;
 
@@ -289,7 +291,7 @@ const PILLAR: PillarSection[] = [
     h2: "Mangal Dosha Calculator — How This Free Check Works",
     paras: [
       "A Mangal Dosha calculator has to answer one question first — **which house Mars occupies in your birth chart** — and then a second, more important one: **is that dosha cancelled?** This calculator takes your date, exact time and place of birth, computes Mars with Swiss Ephemeris (Lahiri ayanamsa), builds the houses from your Lagna, checks Mars against the six Manglik houses (1, 2, 4, 7, 8, 12), assigns severity, and then tests the classical cancellation conditions.",
-      "What you get free: the verdict, severity, Mars's house, sign and degree, active cancellations and three remedies. What one chart cannot tell you: whether the marriage match is affected — Manglik is a matching question, and the most common cancellation is that both partners are Manglik. [Kundali Milan](/kundali-milan) checks both charts together. The Hindi walkthrough is in [मंगल दोष कैलकुलेटर गाइड](/blog/mangal-dosh-calculator-hindi).",
+      "What you get free: the verdict, severity, Mars's house, sign and degree, active cancellations and three remedies. What one chart cannot tell you: whether the marriage match is affected — Manglik is a matching question, and the most common cancellation is that both partners are Manglik. [Kundali Milan](/kundali-milan) checks both charts together. The Hindi walkthrough is in मंगल दोष कैलकुलेटर गाइड.",
     ],
   },
   {
@@ -297,7 +299,7 @@ const PILLAR: PillarSection[] = [
     h2: "Manglik Kya Hota Hai? — Seedhe Shabdon Mein",
     paras: [
       "**Manglik woh vyakti hai jiski janm kundali mein Mangal 1st, 2nd, 4th, 7th, 8th ya 12th bhaav mein ho.** Bas itni si paribhasha — rang, roop, swabhav, janm ka din ya mahina is par koi asar nahi daalta. Ise Mangal dosh, Kuja dosh ya Bhauma dosh bhi kehte hain, aur yeh mukhya roop se vivah-milan ka vishay hai, vyaktigat bhagya ka nahi.",
-      "Paribhasha ke saath hi teen baatein jaan lijiye. Pehli — bahut se Manglik logon ki kundali mein **bhang pehle se hota hai** ([bhang ke niyam](#dosh-ki-kaat) isi page par hain). Doosri — **2nd aur 12th bhaav ka dosh kam gambhir** hai. Teesri — **dono paksh Manglik hon to dosh aapas mein kat jaata hai.** Is vishay ke aas-paas bane mithak [मांगलिक के 10 मिथक](/blog/manglik-myths-hindi) mein tode gaye hain.",
+      "Paribhasha ke saath hi teen baatein jaan lijiye. Pehli — bahut se Manglik logon ki kundali mein **bhang pehle se hota hai** ([bhang ke niyam](#dosh-ki-kaat) isi page par hain). Doosri — **2nd aur 12th bhaav ka dosh kam gambhir** hai. Teesri — **dono paksh Manglik hon to dosh aapas mein kat jaata hai.** Is vishay ke aas-paas bane mithak मांगलिक के 10 मिथक mein tode gaye hain.",
     ],
   },
   {
@@ -321,7 +323,7 @@ const PILLAR: PillarSection[] = [
     h2: "Kya Main Manglik Hoon? — 20 Second Mein Pakka Jaaniye",
     paras: [
       "Is sawaal ka pakka jawab sirf **aapki kundali** de sakti hai — naam, rashi, janm ka din ya swabhav se nahi. Upar wale calculator mein janm tithi, **sateek samay** aur sthan daaliye; woh dekhta hai ki Mangal 1, 2, 4, 7, 8 ya 12vein bhaav mein hain ya nahi, aur saath hi **bhang (cancellation)** bhi jaanchta hai. Jawab \"haan\" aaye to yeh bhi dikhega ki dosh kitna gambhir hai aur kahin pehle se kata hua to nahi.",
-      "Teen baatein jo ghabrahat bachaati hain: **(1)** 2nd aur 12th bhaav ka dosh kam gambhir hai; **(2)** bahut se Manglik logon ki kundali mein bhang janm se hota hai; **(3)** dono paksh Manglik hon to dosh aapas mein kat jaata hai (BPHS 80.49). Agar result \"haan\" aaye aur aap pareshan hon, to agla kadam [मैं मांगलिक हूँ — अब क्या करूँ?](/blog/i-am-manglik-what-to-do-hindi) hai — aur rishta saamne ho to [Kundali Milan](/kundali-milan).",
+      "Teen baatein jo ghabrahat bachaati hain: **(1)** 2nd aur 12th bhaav ka dosh kam gambhir hai; **(2)** bahut se Manglik logon ki kundali mein bhang janm se hota hai; **(3)** dono paksh Manglik hon to dosh aapas mein kat jaata hai (BPHS 80.49). Agar result \"haan\" aaye aur aap pareshan hon, to agla kadam मैं मांगलिक हूँ — अब क्या करूँ? hai — aur rishta saamne ho to [Kundali Milan](/kundali-milan).",
     ],
   },
   {
@@ -329,7 +331,7 @@ const PILLAR: PillarSection[] = [
     h2: 'मांगलिक कैलकुलेटर — जन्म तिथि, समय और स्थान से मुफ्त जाँच',
     paras: [
       'यह मांगलिक कैलकुलेटर तीन चीज़ों से काम करता है: **जन्म तिथि, सटीक जन्म समय और जन्म स्थान**। Swiss Ephemeris (लाहिड़ी अयनांश) से मंगल की सटीक डिग्री निकलती है, जन्म समय से लग्न और बारह भाव बनते हैं, फिर देखा जाता है कि मंगल छह मांगलिक भावों में से किसी में हैं या नहीं — और अंत में शास्त्रीय भंग की शर्तें जाँची जाती हैं। न साइनअप, न कार्ड।',
-      'सिर्फ़ जन्म तिथि वाले कैलकुलेटर पर भरोसा क्यों नहीं: लग्न लगभग हर दो घंटे में बदलता है, इसलिए एक ही दिन जन्मे दो लोगों में से एक मांगलिक हो सकता है और दूसरा नहीं। समय न पता हो तो "Unknown time" चुनिए और परिणाम को अस्थायी मानिए। हाथ से जाँचने की विधि नीचे [कैसे पता करें कि मंगल दोष है](#kaise-pata-karein) वाले सेक्शन में है, और पूरी गाइड [मंगल दोष कैलकुलेटर गाइड](/blog/mangal-dosh-calculator-hindi) में।',
+      'सिर्फ़ जन्म तिथि वाले कैलकुलेटर पर भरोसा क्यों नहीं: लग्न लगभग हर दो घंटे में बदलता है, इसलिए एक ही दिन जन्मे दो लोगों में से एक मांगलिक हो सकता है और दूसरा नहीं। समय न पता हो तो "Unknown time" चुनिए और परिणाम को अस्थायी मानिए। हाथ से जाँचने की विधि नीचे [कैसे पता करें कि मंगल दोष है](#kaise-pata-karein) वाले सेक्शन में है, और पूरी गाइड मंगल दोष कैलकुलेटर गाइड में।',
     ],
   },
   {
@@ -338,9 +340,9 @@ const PILLAR: PillarSection[] = [
     paras: [
       'यह इस पूरे पेज की सबसे जरूरी बात है, इसलिए पहले: **जिन लोगों को मांगलिक बताया जाता है, उनमें से बहुत बड़ी संख्या में शास्त्र-सम्मत भंग (cancellation) पहले से मौजूद होता है — और किसी ने उन्हें बताया ही नहीं होता।** भंग कोई उपाय नहीं है जो करना पड़े; यह कुंडली में जन्म से ही होता है या नहीं होता।',
       'शास्त्रीय भंग की मुख्य स्थितियाँ छह हैं। **दोनों पक्ष मांगलिक हों** — दोष आपस में कट जाता है, और यही सबसे आम भंग है। **मंगल अपनी राशि में हों** (मेष या वृश्चिक) — दोष क्षीण हो जाता है। **मंगल उच्च के हों** (मकर) — दोष लगभग निष्प्रभावी। **गुरु या चंद्र की दृष्टि मंगल पर** — दोष घटता है। **मंगल किसी शुभ ग्रह के साथ** शुभ भाव में हों। और **कुछ लग्नों में मंगल स्वयं योगकारक** होते हैं, जहाँ वे दोष देते ही नहीं।',
-      'ऊपर वाला कैलकुलेटर ये स्थितियाँ **अपने आप जाँचता है** और सक्रिय भंग अलग से दिखाता है — यही वह हिस्सा है जो अधिकांश मुफ्त टूल में होता ही नहीं, और जिसकी कमी से बेवजह डर पैदा होता है। पूरा शास्त्रीय आधार [मंगल दोष और विवाह: मिलान, भंग और उपाय](/blog/mangal-dosh-marriage-compatibility-hindi) में है, और [मांगलिक और ग़ैर-मांगलिक का विवाह](/blog/manglik-non-manglik-marriage-hindi) में यह भी कि जब भंग न हो तब क्या करें।',
+      'ऊपर वाला कैलकुलेटर ये स्थितियाँ **अपने आप जाँचता है** और सक्रिय भंग अलग से दिखाता है — यही वह हिस्सा है जो अधिकांश मुफ्त टूल में होता ही नहीं, और जिसकी कमी से बेवजह डर पैदा होता है। पूरा शास्त्रीय आधार [मंगल दोष और विवाह: मिलान, भंग और उपाय](/blog/mangal-dosh-marriage-compatibility-hindi) में है, और मांगलिक और ग़ैर-मांगलिक का विवाह में यह भी कि जब भंग न हो तब क्या करें।',
       'एक व्यावहारिक बात जो बहुत काम आती है: **भंग की जाँच रिश्ता तय होने से पहले करा लीजिए, बाद में नहीं।** अधिकतर परिवारों में क्रम उल्टा होता है — पहले किसी ने "मांगलिक है" कह दिया, घबराहट फैल गई, रिश्ता लगभग टूट गया, और तब कोई भंग देखने की सोचता है। तब तक नुकसान हो चुका होता है। बीस सेकंड की मुफ्त जाँच वह पूरी स्थिति बदल देती है, और यही इस कैलकुलेटर का असली उपयोग है।',
-      'और अंत में वह बात जो कोई दुकान नहीं कहेगी: **भंग हो जाने के बाद कोई पूजा, कोई रत्न, कोई परिहार करने की जरूरत नहीं रहती।** दोष कटा हुआ है तो कटा हुआ है। जो ज्योतिषी भंग मिलने के बावजूद महँगा उपाय बताए, वह शास्त्र नहीं, बिक्री कर रहा है — और यही अंतर [क्या मंगल दोष असली है या नकली](/blog/is-mangal-dosh-real-or-fake-hindi) में खोला गया है।',
+      'और अंत में वह बात जो कोई दुकान नहीं कहेगी: **भंग हो जाने के बाद कोई पूजा, कोई रत्न, कोई परिहार करने की जरूरत नहीं रहती।** दोष कटा हुआ है तो कटा हुआ है। जो ज्योतिषी भंग मिलने के बावजूद महँगा उपाय बताए, वह शास्त्र नहीं, बिक्री कर रहा है — और यही अंतर क्या मंगल दोष असली है या नकली में खोला गया है।',
     ],
   },
   {
@@ -348,7 +350,7 @@ const PILLAR: PillarSection[] = [
     h2: 'मंगल दोष कितने दिन तक रहता है?',
     paras: [
       'सीधा गणितीय उत्तर: **जन्म कुंडली का मंगल दोष जीवन भर रहता है।** मंगल जिस भाव में जन्म के समय थे, वहीं रहेंगे — यह कोई अवधि नहीं जो पूरी हो जाए, न कोई गोचर जो बीत जाए। इसलिए "मंगल दोष तीन साल का होता है" जैसी बातें शास्त्र से नहीं आतीं।',
-      'लेकिन जो व्यवहार में महसूस होता है वह अलग है, और यही असली जवाब है: **दोष का दबाव तब सबसे तीव्र होता है जब मंगल की महादशा या अंतर्दशा चल रही हो।** मंगल महादशा सात वर्ष की होती है, और उसी दौरान वे मुद्दे उभरते हैं जिनके लिए मंगल कारक हैं — क्रोध, टकराव, जल्दबाजी के निर्णय। बाकी समय वही कुंडली अपेक्षाकृत शांत रहती है। मंगल महादशा का पूरा स्वरूप [मंगल महादशा: ऊर्जा, क्रोध और 7 वर्ष](/blog/mangal-mahadasha-energy-anger-hindi) में है।',
+      'लेकिन जो व्यवहार में महसूस होता है वह अलग है, और यही असली जवाब है: **दोष का दबाव तब सबसे तीव्र होता है जब मंगल की महादशा या अंतर्दशा चल रही हो।** मंगल महादशा सात वर्ष की होती है, और उसी दौरान वे मुद्दे उभरते हैं जिनके लिए मंगल कारक हैं — क्रोध, टकराव, जल्दबाजी के निर्णय। बाकी समय वही कुंडली अपेक्षाकृत शांत रहती है। मंगल महादशा का पूरा स्वरूप मंगल महादशा: ऊर्जा, क्रोध और 7 वर्ष में है।',
       'इसलिए सही सवाल "कितने दिन" नहीं, बल्कि "अभी कौन सी दशा चल रही है और अगली कब आएगी" है — और वह [मुफ्त दशा कैलकुलेटर](/calculators/free-dasha-calculator) से एक मिनट में पता चल जाता है। यही जानकारी विवाह के समय पर निर्णय लेने में असल में काम आती है।',
     ],
   },
@@ -358,7 +360,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       'मंगल दोष का "प्रकार" इस बात से तय होता है कि **मंगल किस भाव में बैठे हैं** — और शास्त्र में केवल **छह भाव** मांगलिक माने गए हैं: पहला, दूसरा, चौथा, सातवाँ, आठवाँ और बारहवाँ। बाकी छह भावों में मंगल हों तो मांगलिक दोष बनता ही नहीं, चाहे कोई कुछ भी कहे।',
       'और सभी छह बराबर नहीं हैं — यह वह बात है जो सबसे ज्यादा छिपाई जाती है। **सातवाँ भाव** सबसे प्रबल है, क्योंकि वही विवाह और जीवनसाथी का भाव है। **आठवाँ** भी उच्च माना जाता है। पर **दूसरा और बारहवाँ भाव कम गंभीरता** के हैं, और इन्हें भी उसी डर के साथ बेचा जाता है जिस डर के साथ सातवाँ — जो सीधा-सीधा गलत है।',
-      'नीचे की तालिका में छहों भाव, उनकी गंभीरता और प्रभाव-क्षेत्र हैं, और हर भाव अपने विस्तृत लेख से जुड़ा है। एक बात विशेष रूप से पढ़िए — [आठवें भाव में मंगल दोष: दीर्घायु का मिथक](/blog/mangal-dosh-8th-house-effects-hindi), क्योंकि "मांगलिक से शादी करने पर जीवनसाथी की मृत्यु" वाला डर यहीं से पैदा किया जाता है, और उसका शास्त्रीय आधार उतना नहीं है जितना बताया जाता है।',
+      'नीचे की तालिका में छहों भाव, उनकी गंभीरता और प्रभाव-क्षेत्र हैं, और हर भाव अपने विस्तृत लेख से जुड़ा है। एक बात विशेष रूप से पढ़िए — आठवें भाव में मंगल दोष: दीर्घायु का मिथक, क्योंकि "मांगलिक से शादी करने पर जीवनसाथी की मृत्यु" वाला डर यहीं से पैदा किया जाता है, और उसका शास्त्रीय आधार उतना नहीं है जितना बताया जाता है।',
       'एक और वर्गीकरण है जिसे अधिकतर टूल छोड़ देते हैं: **किस संदर्भ-बिंदु से भाव गिने जा रहे हैं।** शास्त्र में मंगल को मुख्यतः **लग्न से** देखा जाता है, पर कई परंपराएँ **चंद्र से** और **शुक्र से** भी जाँचती हैं। जब मंगल लग्न से मांगलिक भाव में हों पर चंद्र से न हों, तो दोष अपेक्षाकृत हल्का माना जाता है — यह बारीकी अधिकांश मुफ्त कैलकुलेटर में होती ही नहीं, और इसी वजह से अलग-अलग वेबसाइट अलग-अलग जवाब देती हैं।',
     ],
   },
@@ -368,7 +370,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       'ऊपर वाला कैलकुलेटर यही काम करता है, और इसके लिए **तीन चीजें** चाहिए: जन्म तिथि, **सटीक जन्म समय**, और जन्म स्थान। बस इतना — न साइनअप, न कार्ड, न फोन नंबर।',
       'जन्म समय पर जोर क्यों है, यह समझ लीजिए क्योंकि यहीं ज्यादातर ऑनलाइन टूल गलत होते हैं: **मांगलिक दोष भाव से तय होता है, राशि से नहीं।** और भाव जन्म समय से बनते हैं। पंद्रह मिनट की गलती लग्न बदल सकती है, और लग्न बदलते ही मंगल छठे भाव से सातवें में जा सकते हैं — यानी "मांगलिक नहीं" से "मांगलिक" हो जाना। इसीलिए अस्पताल का रिकॉर्ड या जन्म प्रमाणपत्र देखिए, घर की याददाश्त नहीं।',
-      'परिणाम में आपको मिलेगा: **हाँ/नहीं का फैसला, गंभीरता (उच्च/मध्यम/कम), मंगल का भाव, राशि और डिग्री, छहों मांगलिक भाव, सक्रिय भंग की स्थितियाँ, और तीन उपाय** — सब मुफ्त। हिंदी में पूरी विधि [मंगल दोष कैलकुलेटर गाइड](/blog/mangal-dosh-calculator-hindi) में है, और जोड़े का मिलान करना हो तो [कुंडली मिलान](/kundali-milan) दोनों कुंडलियों में मंगल एक साथ जाँचता है।',
+      'परिणाम में आपको मिलेगा: **हाँ/नहीं का फैसला, गंभीरता (उच्च/मध्यम/कम), मंगल का भाव, राशि और डिग्री, छहों मांगलिक भाव, सक्रिय भंग की स्थितियाँ, और तीन उपाय** — सब मुफ्त। हिंदी में पूरी विधि मंगल दोष कैलकुलेटर गाइड में है, और जोड़े का मिलान करना हो तो [कुंडली मिलान](/kundali-milan) दोनों कुंडलियों में मंगल एक साथ जाँचता है।',
     ],
   },
   {
@@ -377,7 +379,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       'यह सवाल बहुत खोजा जाता है, और इसका ईमानदार जवाब असहज करने वाला है: **मांगलिक होने की कोई शारीरिक, चेहरे की या स्वभाव की पहचान नहीं होती।** न रंग से, न चाल से, न बोलने के ढंग से। यह पूरी तरह **कुंडली का गणित** है — मंगल किस भाव में हैं, बस इतना। जो कोई कहे कि वह देखकर बता सकता है, वह अनुमान लगा रहा है।',
       'और यह भी कहना जरूरी है: यह खोज लगभग हमेशा **लड़की** के लिए की जाती है, लड़के के लिए नहीं। जबकि मांगलिक दोष का गणित दोनों के लिए बिल्कुल एक जैसा है, और आँकड़ों में यह पुरुषों और स्त्रियों में समान रूप से मिलता है। इसी असंतुलन के कारण हर साल बहुत से अच्छे रिश्ते सिर्फ एक शब्द पर टूट जाते हैं — बिना गंभीरता जाँचे, बिना भंग देखे।',
-      'जो संकेत सचमुच कुंडली से जुड़े हैं — जैसे स्वभाव में तेजी, जल्दी क्रोध, निर्णय में जल्दबाजी — वे **मंगल की सामान्य प्रवृत्ति** हैं, न कि मांगलिक दोष का प्रमाण। सात असली शास्त्रीय संकेत [कुंडली में मंगल दोष के 7 संकेत](/blog/signs-of-mangal-dosh-in-kundli-hindi) में हैं, और जो मिथक इस विषय के इर्द-गिर्द बने हैं वे [मांगलिक के 10 मिथक](/blog/manglik-myths-hindi) में एक-एक करके तोड़े गए हैं। लक्षण देखकर नहीं — **कैलकुलेटर से जाँचिए।**',
+      'जो संकेत सचमुच कुंडली से जुड़े हैं — जैसे स्वभाव में तेजी, जल्दी क्रोध, निर्णय में जल्दबाजी — वे **मंगल की सामान्य प्रवृत्ति** हैं, न कि मांगलिक दोष का प्रमाण। सात असली शास्त्रीय संकेत कुंडली में मंगल दोष के 7 संकेत में हैं, और जो मिथक इस विषय के इर्द-गिर्द बने हैं वे मांगलिक के 10 मिथक में एक-एक करके तोड़े गए हैं। लक्षण देखकर नहीं — **कैलकुलेटर से जाँचिए।**',
     ],
   },
   {
@@ -385,8 +387,8 @@ const PILLAR: PillarSection[] = [
     h2: 'मंगल दोष के फायदे — जो कोई नहीं बताता',
     paras: [
       'यह पक्ष लगभग कहीं नहीं मिलता, क्योंकि डर बेचना आसान है। पर शास्त्रीय दृष्टि से सच यह है: **मंगल पराक्रम, साहस और ऊर्जा के कारक हैं** — और जिस कुंडली में वे बलवान होकर बैठे हैं, वहाँ ये गुण भी उतने ही मजबूत होते हैं। "दोष" शब्द यहाँ धोखा देता है; मंगल का अर्थ ही शुभ है।',
-      'चार लाभ जो व्यवहार में दिखते हैं। पहला, **असाधारण कार्य-क्षमता और पहल** — मांगलिक जातक आमतौर पर टालते नहीं, कर डालते हैं। दूसरा, **साहस और डटे रहने की शक्ति**, खासकर प्रतिस्पर्धा और संघर्ष में। तीसरा, **नेतृत्व**, विशेषकर [लग्न में मंगल](/blog/mangal-dosh-1st-house-effects-hindi) वाले जातकों में। चौथा, **संपत्ति और भूमि से लाभ**, क्योंकि मंगल भूमि कारक हैं — यह [मंगल भूमि कारक](/blog/mars-bhoomi-karaka-property-astrology-hindi) में विस्तार से है।',
-      'सेना, पुलिस, शल्य-चिकित्सा, इंजीनियरिंग, खेल, रियल एस्टेट — इन क्षेत्रों में असाधारण सफलता पाने वालों की कुंडलियों में मंगल का प्रबल होना बहुत आम है। यह सांत्वना नहीं, प्रवृत्ति है। और यही तर्क [क्या मंगल दोष असली है या नकली](/blog/is-mangal-dosh-real-or-fake-hindi) में खोला गया है।',
+      'चार लाभ जो व्यवहार में दिखते हैं। पहला, **असाधारण कार्य-क्षमता और पहल** — मांगलिक जातक आमतौर पर टालते नहीं, कर डालते हैं। दूसरा, **साहस और डटे रहने की शक्ति**, खासकर प्रतिस्पर्धा और संघर्ष में। तीसरा, **नेतृत्व**, विशेषकर लग्न में मंगल वाले जातकों में। चौथा, **संपत्ति और भूमि से लाभ**, क्योंकि मंगल भूमि कारक हैं — यह मंगल भूमि कारक में विस्तार से है।',
+      'सेना, पुलिस, शल्य-चिकित्सा, इंजीनियरिंग, खेल, रियल एस्टेट — इन क्षेत्रों में असाधारण सफलता पाने वालों की कुंडलियों में मंगल का प्रबल होना बहुत आम है। यह सांत्वना नहीं, प्रवृत्ति है। और यही तर्क क्या मंगल दोष असली है या नकली में खोला गया है।',
     ],
   },
   {
@@ -395,9 +397,9 @@ const PILLAR: PillarSection[] = [
     paras: [
       'पहला कदम: **भंग जाँचिए, उपाय नहीं।** बहुत से लोग सीधे पूजा और रत्न पर पहुँच जाते हैं, जबकि आधे मामलों में दोष पहले से भंग होता है और कुछ करने की जरूरत ही नहीं। ऊपर का कैलकुलेटर यह मुफ्त बता देता है।',
       'दूसरा कदम: **दोनों कुंडलियाँ एक साथ देखिए, अकेली नहीं।** मांगलिक दोष मिलान का विषय है, व्यक्तिगत दोष का नहीं। अगर दोनों मांगलिक हैं तो दोष कट जाता है — यह सबसे आम और सबसे कम बताई जाने वाली स्थिति है। [कुंडली मिलान](/kundali-milan) ₹51 में दोनों चार्ट पर 36-गुण अष्टकूट, नाड़ी और मंगल — तीनों एक साथ जाँचता है, और यही वह चीज है जो परिवार को दिखाई जा सकती है। गुण-अंकों का असल मतलब [36 गुण मिलान](/blog/36-guna-milan-explained) में समझाया गया है।',
-      'तीसरा कदम, यदि भंग न हो: **कुंभ विवाह** जैसा शास्त्रीय परिहार, और नियमित उपाय। पूरी सूची [मांगलिक दोष: शादी की समस्या और 11 उपाय](/blog/manglik-dosh-shaadi-mein-problem-upay-hindi) में है, और शुभ तिथियाँ [मांगलिक विवाह 2026 मुहूर्त](/blog/manglik-vivah-muhurat-2026-hindi) में। और एक बात साफ: **मांगलिक होना विवाह न होने का कारण नहीं है** — [क्या मांगलिक विवाह खतरनाक है](/blog/manglik-marriage-dangerous-hindi) में यह डर प्रमाण सहित तोड़ा गया है।',
-      'चौथा कदम, और यह सबसे कम बोला जाता है: **कुंडली के बाहर भी देखिए।** मंगल दोष का जो असर वैवाहिक जीवन पर सचमुच पड़ता है वह क्रोध, जल्दबाजी और टकराव के रूप में आता है — यानी व्यवहार के रूप में, भाग्य के रूप में नहीं। इसीलिए सबसे प्रभावी उपाय अक्सर वही होता है जिसे कोई उपाय नहीं मानता: गुस्से पर काम करना, बात बढ़ने से पहले रुक जाना, और बड़ा निर्णय एक दिन टालकर लेना। मंगल की यही प्रवृत्ति [मंगल महादशा: ऊर्जा, क्रोध और 7 वर्ष](/blog/mangal-mahadasha-energy-anger-hindi) में विस्तार से खुलती है।',
-      'और अगर आप स्वयं मांगलिक हैं और यह सब पढ़कर भारी लग रहा है, तो [मैं मांगलिक हूँ — अब क्या करूँ?](/blog/i-am-manglik-what-to-do-hindi) सीधे उसी स्थिति के लिए लिखा गया है — बिना डराए, कदम-दर-कदम।',
+      'तीसरा कदम, यदि भंग न हो: **कुंभ विवाह** जैसा शास्त्रीय परिहार, और नियमित उपाय। पूरी सूची मांगलिक दोष: शादी की समस्या और 11 उपाय में है, और शुभ तिथियाँ मांगलिक विवाह 2026 मुहूर्त में। और एक बात साफ: **मांगलिक होना विवाह न होने का कारण नहीं है** — क्या मांगलिक विवाह खतरनाक है में यह डर प्रमाण सहित तोड़ा गया है।',
+      'चौथा कदम, और यह सबसे कम बोला जाता है: **कुंडली के बाहर भी देखिए।** मंगल दोष का जो असर वैवाहिक जीवन पर सचमुच पड़ता है वह क्रोध, जल्दबाजी और टकराव के रूप में आता है — यानी व्यवहार के रूप में, भाग्य के रूप में नहीं। इसीलिए सबसे प्रभावी उपाय अक्सर वही होता है जिसे कोई उपाय नहीं मानता: गुस्से पर काम करना, बात बढ़ने से पहले रुक जाना, और बड़ा निर्णय एक दिन टालकर लेना। मंगल की यही प्रवृत्ति मंगल महादशा: ऊर्जा, क्रोध और 7 वर्ष में विस्तार से खुलती है।',
+      'और अगर आप स्वयं मांगलिक हैं और यह सब पढ़कर भारी लग रहा है, तो मैं मांगलिक हूँ — अब क्या करूँ? सीधे उसी स्थिति के लिए लिखा गया है — बिना डराए, कदम-दर-कदम।',
     ],
   },
   {
@@ -406,7 +408,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       'परंपरा में सबसे ज्यादा दोहराई जाने वाली बात है कि **28 वर्ष के बाद मंगल दोष का प्रभाव लगभग समाप्त हो जाता है।** यह मान्यता व्यापक है और कई शास्त्रीय टीकाओं में इसका उल्लेख मिलता है — पर इसे "नियम" की तरह मान लेना सही नहीं होगा, और हम वैसा दावा नहीं करेंगे।',
       'तर्क जो इसके पीछे दिया जाता है वह समझने लायक है: 28 वर्ष तक व्यक्ति की मंगल-प्रवृत्ति — जल्दबाजी, क्रोध, टकराव — स्वाभाविक रूप से परिपक्व हो चुकी होती है, और यही प्रवृत्तियाँ वैवाहिक जीवन में असल जोखिम थीं। यानी उम्र दोष को नहीं, **दोष के व्यवहारिक असर को** घटाती है। यह अंतर महत्वपूर्ण है और अक्सर छूट जाता है।',
-      'पूरा विश्लेषण — यह मान्यता कहाँ से आई, कितनी टिकती है, और किन मामलों में लागू नहीं होती — [क्या मंगल दोष 28 की उम्र में खत्म होता है?](/blog/does-mangal-dosh-end-after-28-hindi) में अलग से किया गया है। व्यावहारिक निष्कर्ष: **28 का इंतजार करने के बजाय भंग जाँचिए** — वह आज ही उत्तर दे देता है।',
+      'पूरा विश्लेषण — यह मान्यता कहाँ से आई, कितनी टिकती है, और किन मामलों में लागू नहीं होती — क्या मंगल दोष 28 की उम्र में खत्म होता है? में अलग से किया गया है। व्यावहारिक निष्कर्ष: **28 का इंतजार करने के बजाय भंग जाँचिए** — वह आज ही उत्तर दे देता है।',
     ],
   },
   {
@@ -435,7 +437,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       '**Hanuman ji** is the answer given in every classical remedial tradition, and the reasoning is direct rather than mystical: Hanuman is regarded as the deity who governs Mars, and Mars-related affliction is therefore addressed through his worship. In practice this means the **Hanuman Chalisa, read daily, and especially on Tuesdays** — the day Mars rules.',
       'Two others are named alongside. **Lord Kartikeya (Murugan)**, who in classical texts is himself associated with Mars — Mangal is called his graha in several traditions, and his worship is prescribed particularly in South India. And **Lord Shiva**, through the Mangalnath temple at Ujjain, which is traditionally held to be the birthplace of Mars and where the Bhaat Puja for Mangal Dosh is performed.',
-      'One honest note before you travel anywhere. **No deity, temple or ritual deletes a planetary placement from a birth chart** — anyone promising permanent removal is selling something that does not exist. What remedies genuinely do is reduce the behavioural expression of Mars: the anger, the haste, the confrontation that actually damage a marriage. That is not a small thing, and it is achievable at home for nothing. The full remedy set, with what each is actually for, is in [Mangal Dosh Remedies](/blog/mangal-dosh-remedies) and, in Hindi, [मंगल दोष के उपाय](/blog/mangal-dosh-remedies-hindi).',
+      'One honest note before you travel anywhere. **No deity, temple or ritual deletes a planetary placement from a birth chart** — anyone promising permanent removal is selling something that does not exist. What remedies genuinely do is reduce the behavioural expression of Mars: the anger, the haste, the confrontation that actually damage a marriage. That is not a small thing, and it is achievable at home for nothing. The full remedy set, with what each is actually for, is in Mangal Dosh Remedies and, in Hindi, मंगल दोष के उपाय.',
     ],
   },
   {
@@ -445,7 +447,7 @@ const PILLAR: PillarSection[] = [
       "Before any remedy, check cancellation: **if the dosha is cancelled, no remedy is needed.** If it is not, these three work, each in the five-part standard.",
       "**What:** read the Hanuman Chalisa once (about 8–10 minutes). **When:** every Tuesday morning. **Cost:** free. **How long:** 11 Tuesdays. **Why for you:** Mars is the planet the calculator found in a Manglik house, and Hanuman is the deity tradition assigns to Mars.",
       "**What:** give red lentils (masoor dal) and a little jaggery to a temple or a needy family. **When:** Tuesday, before sunset. **Cost:** ₹30–60. **How long:** 11 Tuesdays. **Why for you:** these are Mars's own items, given on Mars's day.",
-      "**What:** one rule — wait a full day before any big decision or angry reply. **When:** daily. **Cost:** free. **How long:** 40 days, long enough to become habit. **Why for you:** the real damage Mars does in a marriage comes through haste and temper, and this targets exactly that. Red Coral (Moonga) is not a first remedy — only after a [Moonga suitability check](/calculators/free-should-i-wear-moonga). The full list is in [Mangal Dosh Remedies](/blog/mangal-dosh-remedies).",
+      "**What:** one rule — wait a full day before any big decision or angry reply. **When:** daily. **Cost:** free. **How long:** 40 days, long enough to become habit. **Why for you:** the real damage Mars does in a marriage comes through haste and temper, and this targets exactly that. Red Coral (Moonga) is not a first remedy — only after a Moonga suitability check. The full list is in Mangal Dosh Remedies.",
     ],
   },
   {
@@ -454,15 +456,15 @@ const PILLAR: PillarSection[] = [
     paras: [
       "नियम वही: **भंग हो तो उपाय की ज़रूरत नहीं।** भंग न हो तो घर पर ये दो उपाय, हर एक पाँच हिस्सों में।",
       "**क्या:** \"ॐ मंगलाय नमः\" मंत्र 108 बार (लगभग 10 मिनट)। **कब:** मंगलवार सुबह, स्नान के बाद। **कितने का:** मुफ़्त। **कितने दिन:** 21 मंगलवार। **आपके लिए क्यों:** मंत्र मंगल को शांत करता है, बढ़ाता नहीं — इसलिए हर कुंडली के लिए सुरक्षित है, रत्न जैसा जोखिम नहीं।",
-      "**क्या:** किसी छोटे भाई, बहन या उनके समान किसी व्यक्ति की एक ठोस मदद। **कब:** मंगलवार। **कितने का:** मुफ़्त या ₹50 तक। **कितने दिन:** 11 मंगलवार। **आपके लिए क्यों:** शास्त्र में मंगल भ्रातृ-कारक हैं — छोटे भाई-बहनों से संबंध सुधारना मंगल को सीधे संतुलित करता है। पूरी सूची [मंगल दोष के उपाय](/blog/mangal-dosh-remedies-hindi) और [मांगलिक दोष: शादी की समस्या और 11 उपाय](/blog/manglik-dosh-shaadi-mein-problem-upay-hindi) में है।",
+      "**क्या:** किसी छोटे भाई, बहन या उनके समान किसी व्यक्ति की एक ठोस मदद। **कब:** मंगलवार। **कितने का:** मुफ़्त या ₹50 तक। **कितने दिन:** 11 मंगलवार। **आपके लिए क्यों:** शास्त्र में मंगल भ्रातृ-कारक हैं — छोटे भाई-बहनों से संबंध सुधारना मंगल को सीधे संतुलित करता है। पूरी सूची मंगल दोष के उपाय और मांगलिक दोष: शादी की समस्या और 11 उपाय में है।",
     ],
   },
   {
     id: "manglik-ladki-nuksan",
     h2: "Manglik Ladki Se Shadi Ke Nuksan — Sach Kya Hai?",
     paras: [
-      "Seedhi baat: **shastra mein Manglik ladki ke liye alag se koi \"nuksan\" nahi likha** — niyam ladka aur ladki dono ke liye bilkul ek hai. Dar ka sabse bada hissa 8th bhaav ke \"jeevansathi ki aayu\" wale mithak se aata hai, jiska shastriya aadhar utna nahi jitna bataya jaata hai — [8th bhaav mein Mangal: deerghayu ka mithak](/blog/mangal-dosh-8th-house-effects-hindi).",
-      "Jo vyavhaarik jokhim sach hai, woh yeh hai ki Mangal-pradhan jodi mein krodh aur takrav jaldi badh sakta hai — aur uska upay usi waqt hai: dono kundaliyan milaiye, bhang dekhiye, aur yaad rakhiye ki dono Manglik hon to dosh waise hi kat jaata hai. [Kundali Milan](/kundali-milan) yeh teeno ek saath jaanchta hai, aur yeh dar pramaan sahit [kya Manglik vivah khatarnak hai](/blog/manglik-marriage-dangerous-hindi) mein toda gaya hai.",
+      "Seedhi baat: **shastra mein Manglik ladki ke liye alag se koi \"nuksan\" nahi likha** — niyam ladka aur ladki dono ke liye bilkul ek hai. Dar ka sabse bada hissa 8th bhaav ke \"jeevansathi ki aayu\" wale mithak se aata hai, jiska shastriya aadhar utna nahi jitna bataya jaata hai — 8th bhaav mein Mangal: deerghayu ka mithak.",
+      "Jo vyavhaarik jokhim sach hai, woh yeh hai ki Mangal-pradhan jodi mein krodh aur takrav jaldi badh sakta hai — aur uska upay usi waqt hai: dono kundaliyan milaiye, bhang dekhiye, aur yaad rakhiye ki dono Manglik hon to dosh waise hi kat jaata hai. [Kundali Milan](/kundali-milan) yeh teeno ek saath jaanchta hai, aur yeh dar pramaan sahit kya Manglik vivah khatarnak hai mein toda gaya hai.",
     ],
   },
   {
@@ -470,7 +472,7 @@ const PILLAR: PillarSection[] = [
     h2: "Mangal Ke Upay — Mangalvar Ko Kya Karein",
     paras: [
       "Mangalvar Mangal ka din hai, isliye Mangal ke paramparik upay isi din kiye jaate hain. **Kya:** Hanuman mandir mein ek laal phool aur gud-chana chadhana. **Kab:** Mangalvar shaam. **Kharch:** ₹20–40. **Kitne din:** 11 Mangalvar. **Aapke liye kyun:** Mangal ki ugrata Hanuman-upasana se shaant maani jaati hai — calculator mein Mangal kisi Manglik bhaav mein aaye to yahi sabse saral shuruaat hai.",
-      "Mangalvar ko karz-mukti ke upay bahut khoje jaate hain. Imaandari se: karz ka asli kaaran aur samay dasha se dikhta hai — [karz mukti ka dasha-samay](/blog/dasha-timing-debt-free-window-astrology-hindi). Parampara ka ek niyam vyavhaarik bhi hai: **Kya:** karz ki ek kisht, chahe chhoti ho, Mangalvar ko chukana. **Kab:** Mangalvar. **Kharch:** utni hi jitni kisht. **Kitne din:** agle 12 Mangalvar. **Aapke liye kyun:** parampara Mangalvar ko karz chukane ka din maanti hai, aur har hafte ka ek chhota kadam karz ka bojh sach mein ghatata hai.",
+      "Mangalvar ko karz-mukti ke upay bahut khoje jaate hain. Imaandari se: karz ka asli kaaran aur samay dasha se dikhta hai — karz mukti ka dasha-samay. Parampara ka ek niyam vyavhaarik bhi hai: **Kya:** karz ki ek kisht, chahe chhoti ho, Mangalvar ko chukana. **Kab:** Mangalvar. **Kharch:** utni hi jitni kisht. **Kitne din:** agle 12 Mangalvar. **Aapke liye kyun:** parampara Mangalvar ko karz chukane ka din maanti hai, aur har hafte ka ek chhota kadam karz ka bojh sach mein ghatata hai.",
     ],
   },
   {
@@ -478,7 +480,7 @@ const PILLAR: PillarSection[] = [
     h2: "आंशिक (लो) मांगलिक दोष क्या है?",
     paras: [
       "\"आंशिक\" या \"लो मांगलिक\" शास्त्र का शब्द नहीं, व्यवहार का है — इसका अर्थ है ऐसा मंगल दोष जो मौजूद तो है पर कमज़ोर है। तीन स्थितियों में ऐसा कहा जाता है: **मंगल दूसरे या बारहवें भाव में हों** (कम गंभीरता), **दोष केवल लग्न से बन रहा हो पर चंद्र और शुक्र से नहीं**, या **कोई आंशिक भंग मौजूद हो।**",
-      "आंशिक दोष के लिए अलग उपाय नहीं हैं — ऊपर वाले उपाय ही काफ़ी हैं, और अक्सर कुछ करने की ज़रूरत भी नहीं होती। मिलान में आंशिक मांगलिक और ग़ैर-मांगलिक का विवाह आम तौर पर स्वीकार किया जाता है — विस्तार [मांगलिक और ग़ैर-मांगलिक का विवाह](/blog/manglik-non-manglik-marriage-hindi) में है।",
+      "आंशिक दोष के लिए अलग उपाय नहीं हैं — ऊपर वाले उपाय ही काफ़ी हैं, और अक्सर कुछ करने की ज़रूरत भी नहीं होती। मिलान में आंशिक मांगलिक और ग़ैर-मांगलिक का विवाह आम तौर पर स्वीकार किया जाता है — विस्तार मांगलिक और ग़ैर-मांगलिक का विवाह में है।",
     ],
   },
   {
@@ -494,7 +496,7 @@ const PILLAR: PillarSection[] = [
     h2: "Manglik Dosha Remedies After Marriage",
     paras: [
       "If the marriage has already happened, the first thing to know is that **no remedy is \"too late\"**. Most cancellation conditions are in the chart from birth, and if your spouse's chart is also Manglik, the dosha is classically cancelled — many couples learn this only after years of worry. Check both charts first.",
-      "**What:** read the Hanuman Chalisa, together or individually (about 8–10 minutes). **When:** Tuesday evening. **Cost:** free. **How long:** 11 Tuesdays. **Why for you:** it addresses Mars directly, whereas pre-marriage rituals such as Kumbh Vivah apply only before the wedding. Add one household rule — no big argument is settled the same day. A step-by-step guide is in [I Am Manglik — What Should I Do?](/blog/i-am-manglik-what-to-do).",
+      "**What:** read the Hanuman Chalisa, together or individually (about 8–10 minutes). **When:** Tuesday evening. **Cost:** free. **How long:** 11 Tuesdays. **Why for you:** it addresses Mars directly, whereas pre-marriage rituals such as Kumbh Vivah apply only before the wedding. Add one household rule — no big argument is settled the same day. A step-by-step guide is in I Am Manglik — What Should I Do?.",
     ],
   },
 ];
@@ -796,7 +798,7 @@ export default function FreeManglikDoshCalculatorPage() {
                       Phir bhi vivah mein vilamb ho raha hai? Wajah kahin aur hai —{' '}
                       <Link href="/calculators/free-sade-sati-calculator" className="underline underline-offset-2" style={{ color: GOLD }}>Sade Sati</Link>,{' '}
                       <Link href="/calculators/free-dasha-calculator" className="underline underline-offset-2" style={{ color: GOLD }}>chal rahi dasha</Link>, ya{' '}
-                      <Link href="/blog/mangal-dosh-vs-kaal-sarp-vs-pitra-dosh-hindi" className="underline underline-offset-2" style={{ color: GOLD }}>koi doosra dosh</Link> — teenon free check kar lijiye.
+                      koi doosra dosh — teenon free check kar lijiye.
                     </p>
                   </>
                 )}
@@ -840,7 +842,7 @@ export default function FreeManglikDoshCalculatorPage() {
                         {houseDetails.name} — {houseDetails.sanskrit}
                       </div>
                       <p className="text-sm text-slate-300">{houseDetails.effect}</p>
-                      {houseArticle && (
+                      {houseArticle && isPublicBlog(houseArticle.slug) && (
                         <Link href={`/blog/${houseArticle.slug}`} className="inline-block mt-3 text-sm font-semibold underline underline-offset-2" style={{ color: GOLD }}>
                           {houseArticle.hi} भाव में मंगल दोष — पूरा विश्लेषण →
                         </Link>
@@ -873,7 +875,7 @@ export default function FreeManglikDoshCalculatorPage() {
                         <p className="text-xs text-slate-400">{house.effect}</p>
                       </div>
                     );
-                    return art
+                    return art && isPublicBlog(art.slug)
                       ? <Link key={houseNum} href={`/blog/${art.slug}`}>{inner}</Link>
                       : <div key={houseNum}>{inner}</div>;
                   })}
@@ -907,7 +909,7 @@ export default function FreeManglikDoshCalculatorPage() {
                   <p className="text-sm text-slate-300">Aapke chart mein automatic Manglik cancellation rules apply nahi ho rahe. Marriage compatibility ke liye:</p>
                   <ul className="space-y-2 mt-3 text-sm text-slate-300">
                     <li className="flex gap-2"><span className="text-yellow-400">•</span><span>Partner ka chart bhi check karein — agar partner bhi Manglik ho toh dosh cancel ho jata hai. <Link href="/kundali-milan" className="underline underline-offset-2" style={{ color: GOLD }}>Kundali Milan</Link> dono ek saath dekhta hai.</span></li>
-                    <li className="flex gap-2"><span className="text-yellow-400">•</span><span>Kumbh Vivah ritual perform karein before marriage — <Link href="/blog/manglik-dosh-shaadi-mein-problem-upay-hindi" className="underline underline-offset-2" style={{ color: GOLD }}>11 उपाय</Link></span></li>
+                    <li className="flex gap-2"><span className="text-yellow-400">•</span><span>Kumbh Vivah ritual perform karein before marriage — 11 उपाय</span></li>
                     <li className="flex gap-2"><span className="text-yellow-400">•</span><span>Niche remedies follow karein consistently</span></li>
                   </ul>
                 </div>
@@ -943,9 +945,9 @@ export default function FreeManglikDoshCalculatorPage() {
                   <GranthUpayBox data={result?.granthUpay} />
                   <p className="text-xs text-slate-400 mt-4">
                     Poori upay soochi:{' '}
-                    <Link href="/blog/mangal-dosh-remedies-hindi" className="underline underline-offset-2" style={{ color: GOLD }}>मंगल दोष के उपाय</Link>
+                    मंगल दोष के उपाय
                     {' · '}
-                    <Link href="/blog/manglik-vivah-muhurat-2026-hindi" className="underline underline-offset-2" style={{ color: GOLD }}>मांगलिक विवाह 2026 मुहूर्त</Link>
+                    मांगलिक विवाह 2026 मुहूर्त
                   </p>
                 </div>
               )}
@@ -995,9 +997,11 @@ export default function FreeManglikDoshCalculatorPage() {
                         {HOUSE_ARTICLES.map((h) => (
                           <tr key={h.house} style={{ borderTop: '1px solid rgba(255,255,255,0.08)' }}>
                             <td className="p-3 font-semibold">
-                              <Link href={`/blog/${h.slug}`} className="underline underline-offset-2" style={{ color: GOLD }}>
+                              {isPublicBlog(h.slug) ? <Link href={`/blog/${h.slug}`} className="underline underline-offset-2" style={{ color: GOLD }}>
                                 {h.hi} भाव
-                              </Link>
+                              </Link> : <>
+                                {h.hi} भाव
+                              </>}
                             </td>
                             <td className="p-3" style={{
                               color: h.severity === 'उच्च' ? '#FCA5A5' : h.severity === 'मध्यम' ? '#FCD34D' : '#86EFAC',
@@ -1060,7 +1064,7 @@ export default function FreeManglikDoshCalculatorPage() {
             <h2 className="text-2xl font-serif font-bold mb-4" style={{ color: GOLD }}>Mangal Dosh Par Poora Guide Padhein</h2>
             <p className="text-slate-300 leading-relaxed mb-5">
               Yeh calculator verdict aur bhang deta hai. Uske peeche ka poora shastra in guides mein hai — sabse pehle{' '}
-              <Link href="/blog/manglik-myths-hindi" className="underline underline-offset-2 font-semibold" style={{ color: GOLD }}>मांगलिक के 10 मिथक</Link>{' '}
+              मांगलिक के 10 मिथक{' '}
               padhiye, kyunki is ek vishay par jitna dar becha jaata hai utna shayad kisi aur par nahi.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -1079,7 +1083,7 @@ export default function FreeManglikDoshCalculatorPage() {
                 { slug: 'mangal-mahadasha-energy-anger-hindi', label: 'मंगल महादशा: ऊर्जा, क्रोध और 7 वर्ष' },
                 { slug: 'manglik-myths', label: '10 Manglik myths, debunked' },
                 { slug: '36-guna-milan-explained', label: '36 Guna Milan — what the score actually means' },
-              ].map((b) => (
+              ].filter((b) => isPublicBlog(b.slug)).map((b) => (
                 <Link key={b.slug} href={`/blog/${b.slug}`}
                   className="p-3 rounded-xl text-sm transition-all hover:opacity-90"
                   style={{ background: 'rgba(212,175,55,0.06)', border: '1px solid rgba(212,175,55,0.2)', color: '#cbd5e1' }}>
@@ -1142,7 +1146,7 @@ export default function FreeManglikDoshCalculatorPage() {
           <footer className="mt-16 pt-8 text-sm text-slate-400" style={{ borderTop: '1px solid rgba(212,175,55,0.2)' }}>
             <p className="mb-2">
               <em>
-                Reviewed by{' '}
+                Published by{' '}
                 <Link href="/founder" className="underline underline-offset-2" style={{ color: GOLD }}>Rohiit Gupta</Link>,
                 Chief Vedic Architect, Trikaal Vaani · Dwarka, New Delhi · UDYAM-DL-10-0119070
               </em>

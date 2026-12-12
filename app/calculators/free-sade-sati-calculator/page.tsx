@@ -2,7 +2,8 @@
 
 // ============================================================
 // File: app/calculators/free-sade-sati-calculator/page.tsx
-// Version: v2.5 (15 Nov 2026) — Radar 14 Nov (report 15) PUSH: +2 H2 ('mesh-kab-tak', 'kumbh-2026'), +3 FAQ,
+// Version: v2.6 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden; no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
+// (previous) Version: v2.5 (15 Nov 2026) — Radar 14 Nov (report 15) PUSH: +2 H2 ('mesh-kab-tak', 'kumbh-2026'), +3 FAQ,
 //   +2 verses (Phaladipika 26.49, 26.22). Dates reused from SADE_SATI_DATES / existing sections only.
 // Version (previous): v2.4 (07 Nov 2026) — Radar 31 Oct + 7 Nov: +3 H2, +3 FAQ, +1 verse (Phaladipika 26.25), +5 inline links
 // Version (previous): 2.3 (19 Oct 2026 — Radar 17 Oct PUSH: +6 H2, 2 H2 renamed, +4 FAQ, competitor-name H2 removed) — Free Sade Sati Calculator (Radar E3 content build)
@@ -109,6 +110,7 @@ import Link from 'next/link';
 import SiteNav from '@/components/layout/SiteNav';
 import { buildCalcJsonLd } from '@/lib/seo/calcJsonLd';
 
+import { isPublicBlog } from '@/lib/public-blog'; // 12 Dec 2026 — no links to 404 blog pages
 const GOLD = '#D4AF37';
 const GOLD_RGBA = (a: number) => `rgba(212,175,55,${a})`;
 
@@ -352,7 +354,7 @@ const PILLAR: PillarSection[] = [
     h2: "Sade Sati Calculator by Date of Birth — Free Online, How It Works",
     paras: [
       "The calculator above needs three things — **date, exact time and place of birth** — because Sade Sati is counted from your **Moon sign (Chandra Rashi)**, not your Sun sign. It takes the Moon's sidereal position from Swiss Ephemeris with Lahiri ayanamsa, compares it with Saturn's live transit, and returns a Yes/No verdict, the active phase, exact start and end dates, and the days remaining.",
-      "Why the time matters: the Moon changes sign roughly every two and a quarter days, so a birth close to a sign change can flip the whole result. If you genuinely do not know the time, tick **Unknown time** — a noon chart is used — and treat the answer as provisional. You can confirm your Moon sign separately with the [Rashi Calculator](/calculators/free-rashi-calculator), and the full method is in the [Sade Sati Calculator guide](/blog/shani-sade-sati-calculator).",
+      "Why the time matters: the Moon changes sign roughly every two and a quarter days, so a birth close to a sign change can flip the whole result. If you genuinely do not know the time, tick **Unknown time** — a noon chart is used — and treat the answer as provisional. You can confirm your Moon sign separately with the [Rashi Calculator](/calculators/free-rashi-calculator), and the full method is in the Sade Sati Calculator guide.",
     ],
   },
   {
@@ -360,7 +362,7 @@ const PILLAR: PillarSection[] = [
     h2: "Sade Sati Meaning — What Sade Sati Actually Is",
     paras: [
       "**Sade Sati literally means \"seven and a half\"** — the roughly 7.5-year period when Saturn transits the **12th, 1st and 2nd sign from your Moon sign**, about two and a half years in each. Because Saturn takes about 29.5 years to circle the zodiac, most people go through it **two or three times in a lifetime**.",
-      "What it is not: it is not a curse, not a punishment, and not the same for everyone. Classically Saturn is the graha of karma, discipline and delay — it slows results rather than denying them, and how heavy the period feels depends on Saturn's own strength in your chart and the dasha running at the same time. The longer explanation, with effects and remedies, is in [Sade Sati: Meaning, Effects and Remedies](/blog/sade-sati-meaning-effects-remedies).",
+      "What it is not: it is not a curse, not a punishment, and not the same for everyone. Classically Saturn is the graha of karma, discipline and delay — it slows results rather than denying them, and how heavy the period feels depends on Saturn's own strength in your chart and the dasha running at the same time. The longer explanation, with effects and remedies, is in Sade Sati: Meaning, Effects and Remedies.",
     ],
   },
   {
@@ -368,7 +370,7 @@ const PILLAR: PillarSection[] = [
     h2: "Shani Ki Sade Sati Mein Kya Hota Hai?",
     paras: [
       "Seedha jawab: **Sade Sati mein Shani dheere-dheere zindagi ke teen hisson ki pareeksha lete hain** — pehle kharch aur neend, phir mann aur sehat, aur aakhir mein paisa aur parivar. Kram yahi isliye hai kyunki Shani aapki Chandra Rashi se pehle **12th bhaav** (kharch, videsh, akelapan), phir **Chandra Rashi par** (mann), aur phir **2nd bhaav** (dhan, kutumb, vaani) se guzarte hain — har jagah lagbhag dhaai saal.",
-      "Vyavhaar mein jo sabse zyada dikhta hai: **mehnat ka phal der se aata hai, inkaar nahi hota.** Kaam atakte hain, log parakhte hain, faisle bhaari lagte hain — aur jo cheez kachchi thi woh toot jaati hai. Par jo log is daur mein anushasan rakhte hain, unke liye yahi samay sabse pakki neev banata hai. Kitna bhaari lagega, yeh aapki kundali mein Shani ke bal aur saath chal rahi dasha par nirbhar hai — isliye pehle upar ke calculator se apna charan dekhiye. Lakshan vistaar se [साढ़ेसाती के 10 ईमानदार लक्षण](/blog/signs-of-sade-sati-hindi) mein hain.",
+      "Vyavhaar mein jo sabse zyada dikhta hai: **mehnat ka phal der se aata hai, inkaar nahi hota.** Kaam atakte hain, log parakhte hain, faisle bhaari lagte hain — aur jo cheez kachchi thi woh toot jaati hai. Par jo log is daur mein anushasan rakhte hain, unke liye yahi samay sabse pakki neev banata hai. Kitna bhaari lagega, yeh aapki kundali mein Shani ke bal aur saath chal rahi dasha par nirbhar hai — isliye pehle upar ke calculator se apna charan dekhiye. Lakshan vistaar se साढ़ेसाती के 10 ईमानदार लक्षण mein hain.",
     ],
   },
   {
@@ -376,7 +378,7 @@ const PILLAR: PillarSection[] = [
     h2: 'शनि की साढ़े साती किस राशि पर है?',
     paras: [
       'जब तक **शनि मीन राशि में** गोचर कर रहे हैं, तब तक साढ़ेसाती केवल **तीन राशियों** पर चलती है — और यह नियम से निकलता है, किसी सूची से नहीं। साढ़ेसाती का अर्थ है शनि का आपकी **चंद्र राशि से बारहवें, पहले और दूसरे** भाव में गोचर। शनि मीन में हैं, इसलिए: **कुंभ** (मीन उससे दूसरा — अंतिम चरण), **मीन** (शनि राशि पर ही — शिखर चरण), और **मेष** (मीन उससे बारहवाँ — प्रथम चरण)।',
-      'बाकी नौ राशियों पर साढ़ेसाती नहीं है, पर दो पर **ढैया** चल रही है, जो अलग चीज़ है और अक्सर उसी नाम से डराई जाती है — **सिंह** (अष्टम शनि) और **धनु** (अर्ध अष्टम)। **मकर** की साढ़ेसाती अभी हाल में पूरी हुई है। नीचे की तालिका में बारहों राशियाँ हैं, और हर राशि अपने विस्तृत पेज से जुड़ी है। एक साथ पूरी सूची [साढ़ेसाती 2026 राशि अनुसार](/blog/sade-sati-2026-rashi-wise-hindi) में है।',
+      'बाकी नौ राशियों पर साढ़ेसाती नहीं है, पर दो पर **ढैया** चल रही है, जो अलग चीज़ है और अक्सर उसी नाम से डराई जाती है — **सिंह** (अष्टम शनि) और **धनु** (अर्ध अष्टम)। **मकर** की साढ़ेसाती अभी हाल में पूरी हुई है। नीचे की तालिका में बारहों राशियाँ हैं, और हर राशि अपने विस्तृत पेज से जुड़ी है। एक साथ पूरी सूची साढ़ेसाती 2026 राशि अनुसार में है।',
       'एक जरूरी बात, क्योंकि यहीं सबसे बड़ी गलती होती है: **यह चंद्र राशि से तय होता है, सूर्य राशि या नाम राशि से नहीं।** अखबार वाली राशि आमतौर पर सूर्य राशि होती है, और वह यहाँ बेकार है। आपकी असली चंद्र राशि ऊपर वाला कैलकुलेटर जन्म विवरण से निकाल देता है, या [राशि कैलकुलेटर](/calculators/free-rashi-calculator) से अलग से देख लीजिए। गलत राशि पर साढ़ेसाती ढूँढना सबसे आम कारण है जिससे लोग बेवजह डरते हैं।',
     ],
   },
@@ -401,7 +403,7 @@ const PILLAR: PillarSection[] = [
     h2: 'शनि की साढ़े साती कब खत्म होगी? — अपनी राशि की अंतिम तारीख',
     paras: [
       'जिन तीन राशियों पर अभी साढ़ेसाती चल रही है, उनकी अंतिम तारीखें Swiss Ephemeris (लाहिड़ी अयनांश, IST) से ये हैं: **कुंभ — 23 फ़रवरी 2028**, **मीन — 17 अप्रैल 2030**, और **मेष — 31 मई 2032**। कुंभ और मीन में शनि की वक्री चाल के कारण एक "पहला निकास" भी आता है (कुंभ 3 जून 2027, मीन 8 अगस्त 2029), पर साढ़ेसाती पूरी तरह तभी खत्म मानी जाती है जब शनि अंतिम रूप से चंद्र राशि से दूसरे भाव को छोड़ते हैं।',
-      'आपकी अपनी सटीक तारीख और बचे हुए दिन ऊपर वाला कैलकुलेटर देता है — वह राशि-स्तर का अंदाज़ा नहीं, आपके जन्म के चंद्रमा से गिनकर देता है। एक ईमानदार बात: **खत्म होने की तारीख पर दबाव अचानक नहीं हटता** — ज़्यादातर लोग आखिरी छह महीनों में धीरे-धीरे राहत महसूस करते हैं, जिसके संकेत [साढ़ेसाती उतरने के लक्षण](#utarne-ke-lakshan) वाले सेक्शन में हैं। बाकी राशियों की तारीखें निकालने का तरीका [साढ़ेसाती की शुरुआत और अंत तिथि](/blog/sade-sati-start-end-date-hindi) में है।',
+      'आपकी अपनी सटीक तारीख और बचे हुए दिन ऊपर वाला कैलकुलेटर देता है — वह राशि-स्तर का अंदाज़ा नहीं, आपके जन्म के चंद्रमा से गिनकर देता है। एक ईमानदार बात: **खत्म होने की तारीख पर दबाव अचानक नहीं हटता** — ज़्यादातर लोग आखिरी छह महीनों में धीरे-धीरे राहत महसूस करते हैं, जिसके संकेत [साढ़ेसाती उतरने के लक्षण](#utarne-ke-lakshan) वाले सेक्शन में हैं। बाकी राशियों की तारीखें निकालने का तरीका साढ़ेसाती की शुरुआत और अंत तिथि में है।',
     ],
   },
   {
@@ -410,7 +412,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       'अंतिम चरण — **अवरोह**, जब शनि चंद्र राशि से **दूसरे भाव** में होते हैं — वह ढाई साल है जिसमें दबाव घटना शुरू होता है, पर एक विशेष दिशा से। दूसरा भाव धन, कुटुंब और वाणी का है, इसलिए इस चरण की चुनौतियाँ आमतौर पर आर्थिक और पारिवारिक होती हैं, मानसिक कम।',
       'व्यवहार में जो सबसे ज्यादा दिखता है: **खर्च का हिसाब बैठाना पड़ता है** — पिछले पाँच साल में जो आर्थिक ढीलापन रहा, वह अब सामने आता है। परिवार के भीतर पुराने मुद्दे निपटाने पड़ते हैं। वाणी पर संयम रखना पड़ता है, क्योंकि इसी चरण में कही गई बात सबसे महँगी पड़ती है। साथ ही, और यह अच्छी खबर है, **आय की स्थिरता लौटने लगती है** और शिखर चरण की अनिश्चितता खत्म होती है।',
-      'गलतफहमी जो दूर करनी चाहिए: अंतिम चरण का मतलब यह नहीं कि आखिरी दिन कुछ जादुई घटेगा। शनि धीरे-धीरे उतरते हैं, और ज्यादातर लोग बताते हैं कि उन्हें बदलाव अंत से कुछ महीने पहले ही महसूस होने लगा। तीनों चरणों की तुलना [साढ़ेसाती के तीन चरण](/blog/sade-sati-phases-which-is-worst-hindi) में है, और उतरने के संकेत नीचे अलग सेक्शन में।',
+      'गलतफहमी जो दूर करनी चाहिए: अंतिम चरण का मतलब यह नहीं कि आखिरी दिन कुछ जादुई घटेगा। शनि धीरे-धीरे उतरते हैं, और ज्यादातर लोग बताते हैं कि उन्हें बदलाव अंत से कुछ महीने पहले ही महसूस होने लगा। तीनों चरणों की तुलना साढ़ेसाती के तीन चरण में है, और उतरने के संकेत नीचे अलग सेक्शन में।',
     ],
   },
   {
@@ -418,8 +420,8 @@ const PILLAR: PillarSection[] = [
     h2: 'शनि की साढ़े साती के लक्षण और उपाय',
     paras: [
       'लक्षण, बिना बढ़ा-चढ़ाकर: सबसे लगातार शिकायत है **मेहनत और परिणाम के बीच बढ़ती दूरी** — काम पहले जैसा ही कर रहे हैं पर फल कम या देर से आ रहा है। इसके साथ आते हैं नींद में गड़बड़ी, अकारण थकान, कार्यस्थल पर अधिकारियों से खिंचाव, और एक भारीपन जिसका कोई साफ कारण न हो।',
-      'अब सावधानी: **ये सारे लक्षण साढ़ेसाती के अपने नहीं हैं।** यही चीजें [राहु महादशा](/blog/rahu-mahadasha-effects-guide), [शनि महादशा](/blog/shani-mahadasha-effects-guide), [पितृ दोष](/calculators/free-pitra-dosh-calculator) या साधारण थकान से भी आती हैं। और सबसे बड़ी बात — शनि जिन नौ राशियों पर साढ़ेसाती नहीं दे रहे, उनके लोग भी अक्सर खुद को साढ़ेसाती में मान बैठते हैं। इसीलिए ऊपर का कैलकुलेटर चलाइए। पूरे दस लक्षण [साढ़ेसाती के 10 ईमानदार लक्षण](/blog/signs-of-sade-sati-hindi) में हैं।',
-      'उपाय तीन स्तर पर: **हनुमान चालीसा का नित्य पाठ** (शनि हनुमान जी के आगे नतमस्तक माने गए हैं), **शनि मंत्र "ॐ शं शनैश्चराय नमः" 108 बार**, और **शनिवार को दान** — काले तिल, सरसों का तेल, लोहा, काला वस्त्र, किसी जरूरतमंद को। साथ में सबसे कम बताया जाने वाला और सबसे प्रभावी: **वृद्धों और मजदूरों की सेवा**, क्योंकि शनि उन्हीं के कारक हैं। पूरी सूची [शनि साढ़ेसाती के सच्चे उपाय](/blog/sade-sati-remedies-hindi) में है।',
+      'अब सावधानी: **ये सारे लक्षण साढ़ेसाती के अपने नहीं हैं।** यही चीजें [राहु महादशा](/blog/rahu-mahadasha-effects-guide), [शनि महादशा](/blog/shani-mahadasha-effects-guide), [पितृ दोष](/calculators/free-pitra-dosh-calculator) या साधारण थकान से भी आती हैं। और सबसे बड़ी बात — शनि जिन नौ राशियों पर साढ़ेसाती नहीं दे रहे, उनके लोग भी अक्सर खुद को साढ़ेसाती में मान बैठते हैं। इसीलिए ऊपर का कैलकुलेटर चलाइए। पूरे दस लक्षण साढ़ेसाती के 10 ईमानदार लक्षण में हैं।',
+      'उपाय तीन स्तर पर: **हनुमान चालीसा का नित्य पाठ** (शनि हनुमान जी के आगे नतमस्तक माने गए हैं), **शनि मंत्र "ॐ शं शनैश्चराय नमः" 108 बार**, और **शनिवार को दान** — काले तिल, सरसों का तेल, लोहा, काला वस्त्र, किसी जरूरतमंद को। साथ में सबसे कम बताया जाने वाला और सबसे प्रभावी: **वृद्धों और मजदूरों की सेवा**, क्योंकि शनि उन्हीं के कारक हैं। पूरी सूची शनि साढ़ेसाती के सच्चे उपाय में है।',
     ],
   },
   {
@@ -427,7 +429,7 @@ const PILLAR: PillarSection[] = [
     h2: "Sade Sati Ke Lakshan — Teeno Charan Mein Kaise Dikhte Hain",
     paras: [
       "Seedha jawab: **Sade Sati ke lakshan har charan mein alag hote hain**, kyunki Shani har charan mein aapki Chandra Rashi se alag bhaav chhoote hain. **Pehla charan** (12th bhaav = kharch, neend, ghar se doori) — achanak kharch, tooti neend, akelapan. **Doosra charan** (Chandra Rashi = mann) — thakaan, faisle mein hichak, mann ka bhaari rehna. **Teesra charan** (2nd bhaav = paisa, parivar, vaani) — paise ka hisaab, ghar ke purane mudde, boli par sanyam ki zaroorat. Koi lakshan akele Sade Sati ka saboot nahi — yahi dasha ya thakaan se bhi aate hain. Pehle upar diye calculator mein apna charan dekhiye.",
-      "Granth ek aur baat batata hai jo lakshan padhne mein kaam aati hai. Phaladipika (adhyaya 26, shlok 25) kehta hai **तुहिनकिरणमन्दौ राशिपाश्चात्यभागे** — gochar mein Chandra aur Shani apna phal rashi ke **aakhri tihai hisse** mein dete hain. Yaani naya charan shuru hote hi lakshan turant nahi aate, asar aage chalkar saaf hota hai — isliye kisi ek bure hafte ko Sade Sati ka lakshan maan lena theek nahi. Teeno charan ki poori tulna [Sade Sati ke teen charan](/blog/sade-sati-phases-which-is-worst-hindi) mein hai, aur Hindi mein lakshan-upay upar ke section [शनि की साढ़े साती के लक्षण और उपाय](#lakshan-aur-upay) mein.",
+      "Granth ek aur baat batata hai jo lakshan padhne mein kaam aati hai. Phaladipika (adhyaya 26, shlok 25) kehta hai **तुहिनकिरणमन्दौ राशिपाश्चात्यभागे** — gochar mein Chandra aur Shani apna phal rashi ke **aakhri tihai hisse** mein dete hain. Yaani naya charan shuru hote hi lakshan turant nahi aate, asar aage chalkar saaf hota hai — isliye kisi ek bure hafte ko Sade Sati ka lakshan maan lena theek nahi. Teeno charan ki poori tulna Sade Sati ke teen charan mein hai, aur Hindi mein lakshan-upay upar ke section [शनि की साढ़े साती के लक्षण और उपाय](#lakshan-aur-upay) mein.",
     ],
   },
   {
@@ -436,7 +438,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       'यह वह पक्ष है जिस पर लगभग कोई नहीं लिखता, क्योंकि डर बेचना आसान है। सच यह है कि **शास्त्र में शनि दंड देने वाले नहीं, न्याय देने वाले ग्रह हैं** — और साढ़ेसाती को उसी दृष्टि से पढ़ा जाना चाहिए। शनि वह छीनते हैं जो टिकाऊ नहीं था, और जो टिकाऊ है उसे मजबूत करते हैं।',
       'चार ठोस लाभ जो व्यवहार में दिखते हैं। पहला, **अनुशासन** — साढ़ेसाती में बनी आदतें आमतौर पर जीवन भर रहती हैं, क्योंकि वे सुविधा से नहीं, आवश्यकता से बनीं। दूसरा, **झूठे रिश्तों और झूठी नौकरियों की सफाई** — जो जा रहा है वह अक्सर वही होता है जो वैसे भी नहीं टिकता। तीसरा, **आत्मनिर्भरता**, क्योंकि इस दौर में सहारे कम मिलते हैं और आदमी अपने पैरों पर खड़ा होना सीखता है। चौथा, **आध्यात्मिक गहराई** — बहुत से लोगों का साधना जीवन इसी दौर में शुरू होता है।',
-      'और एक तथ्य जो शायद सबसे ज्यादा राहत देता है: **बहुत से अत्यंत सफल लोगों की सबसे बड़ी उपलब्धि साढ़ेसाती के दौरान ही आई है**, क्योंकि शनि मेहनत को देर से पर पूरा फल देते हैं। यह भावुक दिलासा नहीं — यही बात प्रमाण के साथ [क्या साढ़ेसाती हमेशा बुरी होती है](/blog/is-sade-sati-always-bad-hindi) में लिखी है।',
+      'और एक तथ्य जो शायद सबसे ज्यादा राहत देता है: **बहुत से अत्यंत सफल लोगों की सबसे बड़ी उपलब्धि साढ़ेसाती के दौरान ही आई है**, क्योंकि शनि मेहनत को देर से पर पूरा फल देते हैं। यह भावुक दिलासा नहीं — यही बात प्रमाण के साथ क्या साढ़ेसाती हमेशा बुरी होती है में लिखी है।',
     ],
   },
   {
@@ -445,7 +447,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       'मेष राशि वालों की साढ़ेसाती अभी **प्रथम चरण (आरोह)** में है — शनि मेष से बारहवें भाव में। बारहवाँ भाव व्यय, विदेश, एकांत और मोक्ष का है, इसलिए इस चरण का दबाव आमतौर पर खर्च और नींद पर आता है, न कि सीधे करियर पर।',
       'मेष के लिए विशेष लाभ यहीं छिपा है, और यह मेष के स्वभाव से जुड़ा है। मेष अग्नि राशि है — तेज, जल्दबाज, आगे बढ़कर लड़ने वाली। **शनि उसी को धीमा करते हैं, और मेष के लिए धीमा होना ही सबसे बड़ा लाभ है।** जो निर्णय जल्दबाजी में लिए जाते थे, वे अब सोच-समझकर लिए जाते हैं; जो ऊर्जा बिखरती थी, वह एक दिशा में लगती है। मेष के मंगल की ऊर्जा जब शनि के अनुशासन से मिलती है, तो परिणाम टिकाऊ बनते हैं।',
-      'दूसरा लाभ: बारहवाँ भाव **विदेश** का भी है, इसलिए इस चरण में मेष राशि वालों के लिए विदेश यात्रा, विदेशी कंपनी या दूरस्थ काम के अवसर असामान्य रूप से खुलते देखे जाते हैं। पूरा विश्लेषण, प्रभाव और तैयारी [मेष राशि साढ़ेसाती](/blog/mesh-rashi-sade-sati-hindi) में है।',
+      'दूसरा लाभ: बारहवाँ भाव **विदेश** का भी है, इसलिए इस चरण में मेष राशि वालों के लिए विदेश यात्रा, विदेशी कंपनी या दूरस्थ काम के अवसर असामान्य रूप से खुलते देखे जाते हैं। पूरा विश्लेषण, प्रभाव और तैयारी मेष राशि साढ़ेसाती में है।',
     ],
   },
   {
@@ -454,7 +456,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       "Mesh par Sade Sati ka **pehla charan (aaroh)** chal raha hai — Shani Mesh se 12th bhaav, yaani **kharch, neend aur videsh** ke bhaav mein. Isliye Mesh ke upay ka zor kharch par lagaam, achhi neend aur mann ki shaanti par hona chahiye. Mesh ke swami **Mangal** hain aur parampara mein Mangal aur Shani dono Hanuman ji ke aage vinamra maane gaye hain — isliye Mesh ke liye Hanuman upasana ek saath dono grahon ko saadhti hai.",
       "Teen upay, paanch hisson mein. **Pehla — Kya:** Hanuman Chalisa ka ek paath (8–10 minute). **Kab:** Mangalvar aur Shanivar subah. **Kharch:** muft. **Kitne din:** 11 hafte. **Aapke liye kyun:** yeh aapki rashi ke swami Mangal aur gochar ke Shani, dono ko ek upay mein saadhta hai. **Doosra — Kya:** har mahine aay ka ek chhota tay hissa alag rakhna. **Kab:** tankhwah ya aay wale din. **Kharch:** jitna sambhav ho. **Kitne din:** poori Sade Sati. **Aapke liye kyun:** 12th bhaav vyay ka hai — is charan ka sabse vyavharik upay bachat hai. **Teesra — Kya:** peepal ke neeche sarson tel ka ek diya. **Kab:** Shanivar, suryast ke baad. **Kharch:** ₹10–20. **Kitne din:** 11 Shanivar. **Aapke liye kyun:** yeh Shanivar ka paramparik Shani-upay hai aur sabke liye surakshit hai.",
-      "Neelam Mesh ke liye pehla upay nahi hai — pehle [Neelam suit karega ya nahi](/calculators/free-should-i-wear-neelam) jaanchiye. 2027 mein Shani Mesh mein neech honge; uski taiyari [मेष में शनि नीच 2027](/blog/mesh-mein-shani-neech-2027) mein, aur poora vivaran [मेष राशि साढ़ेसाती](/blog/mesh-rashi-sade-sati-hindi) mein hai.",
+      "Neelam Mesh ke liye pehla upay nahi hai — pehle Neelam suit karega ya nahi jaanchiye. 2027 mein Shani Mesh mein neech honge; uski taiyari [मेष में शनि नीच 2027](/blog/mesh-mein-shani-neech-2027) mein, aur poora vivaran मेष राशि साढ़ेसाती mein hai.",
     ],
   },
   {
@@ -471,7 +473,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       'मीन राशि इस समय **शिखर चरण (मध्य)** में है — शनि सीधे चंद्र राशि पर। तीनों चरणों में यही सबसे तीव्र माना जाता है, क्योंकि शनि चंद्रमा के ऊपर से गुजरते हैं और चंद्रमा मन का कारक है। इसीलिए मीन वालों की शिकायत अक्सर बाहरी घटना की नहीं, **भीतरी थकान** की होती है।',
       'क्या होता है: निर्णय लेने में हिचक, अकारण उदासी या चिड़चिड़ापन, नींद का टूटना, और यह लगना कि सब कुछ धीमा चल रहा है। स्वास्थ्य और रिश्ते दोनों परखे जाते हैं। मीन स्वभाव से भावुक और संवेदनशील राशि है, इसलिए मानसिक असर यहाँ बाकी राशियों से अधिक महसूस होता है — यह कमजोरी नहीं, राशि की प्रकृति है।',
-      'राहत की बात दो हैं। पहली, **शिखर चरण सबसे तीव्र है पर सबसे छोटा महसूस होता है**, क्योंकि इसमें बदलाव सबसे तेज आते हैं। दूसरी, इसी चरण में मीन की स्वाभाविक आध्यात्मिक प्रवृत्ति सबसे गहरी होती है — बहुत से मीन जातकों की साधना यहीं जड़ पकड़ती है। पूरा विवरण [मीन राशि साढ़ेसाती](/blog/meen-rashi-sade-sati-hindi) में, और मानसिक पक्ष पर [साढ़ेसाती का करियर, धन, स्वास्थ्य व विवाह पर प्रभाव](/blog/sade-sati-career-money-health-marriage-hindi)।',
+      'राहत की बात दो हैं। पहली, **शिखर चरण सबसे तीव्र है पर सबसे छोटा महसूस होता है**, क्योंकि इसमें बदलाव सबसे तेज आते हैं। दूसरी, इसी चरण में मीन की स्वाभाविक आध्यात्मिक प्रवृत्ति सबसे गहरी होती है — बहुत से मीन जातकों की साधना यहीं जड़ पकड़ती है। पूरा विवरण मीन राशि साढ़ेसाती में, और मानसिक पक्ष पर साढ़ेसाती का करियर, धन, स्वास्थ्य व विवाह पर प्रभाव।',
     ],
   },
   {
@@ -480,7 +482,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       'आम जवाब है "शिखर चरण", और वह **अधूरा** है। शिखर चरण सबसे तीव्र जरूर है — शनि चंद्र राशि पर होते हैं और मन सीधे प्रभावित होता है — पर सबसे कठिन कौन सा होगा, यह आपकी कुंडली में **शनि की अपनी स्थिति** से तय होता है, चरण के नाम से नहीं।',
       'तीनों चरण अलग-अलग चीज़ छूते हैं और इसलिए अलग-अलग लोगों को अलग-अलग भारी लगते हैं। **प्रथम चरण** (बारहवाँ भाव) खर्च, नींद और अलगाव पर आता है — जिनकी आर्थिक स्थिति पहले से तंग हो, उनके लिए यही सबसे कठिन होता है। **शिखर चरण** (चंद्र राशि) मन, स्वास्थ्य और रिश्तों पर — संवेदनशील प्रकृति वालों के लिए सबसे भारी। **अंतिम चरण** (दूसरा भाव) धन, कुटुंब और वाणी पर — जिनका जीवन परिवार और व्यापार के इर्द-गिर्द है, उनके लिए यही सबसे चुभने वाला।',
-      'इसलिए सही सवाल यह नहीं कि "कौन सा चरण बुरा है", बल्कि "मेरी कुंडली में शनि कितने बलवान हैं"। मजबूत शनि वाले जातक शिखर चरण भी अपेक्षाकृत आसानी से निकाल लेते हैं। अपने शनि का बल [ग्रह बल कैलकुलेटर](/calculators/free-graha-bal-calculator) से देखिए, और तीनों चरणों की विस्तृत तुलना [साढ़ेसाती के तीन चरण: सबसे कठिन कौन सा](/blog/sade-sati-phases-which-is-worst-hindi) में है।',
+      'इसलिए सही सवाल यह नहीं कि "कौन सा चरण बुरा है", बल्कि "मेरी कुंडली में शनि कितने बलवान हैं"। मजबूत शनि वाले जातक शिखर चरण भी अपेक्षाकृत आसानी से निकाल लेते हैं। अपने शनि का बल [ग्रह बल कैलकुलेटर](/calculators/free-graha-bal-calculator) से देखिए, और तीनों चरणों की विस्तृत तुलना साढ़ेसाती के तीन चरण: सबसे कठिन कौन सा में है।',
     ],
   },
   {
@@ -488,7 +490,7 @@ const PILLAR: PillarSection[] = [
     h2: "Sade Sati Phases — Which Phase of Sade Sati Is Worse?",
     paras: [
       "**Sade Sati has three phases of about 2.5 years each.** The **rising phase** — Saturn in the 12th sign from your Moon — touches expenses, sleep and distance from home. The **peak phase** — Saturn on your Moon sign itself — touches the mind, health and relationships. The **setting phase** — Saturn in the 2nd sign — touches money, family and speech. The order never changes and no phase is ever skipped.",
-      "Which is worse? The peak phase is the most **intense**, because Saturn sits directly on the Moon, the karaka of the mind. But which phase is hardest **for you** depends on Saturn's own strength in your birth chart and the dasha running alongside it — a strong Saturn carries people through even the peak phase steadily, while someone already stretched for money often finds the rising or setting phase heavier. Check Saturn's strength with the [Graha Bal Calculator](/calculators/free-graha-bal-calculator); the detailed Hindi comparison is in [साढ़ेसाती के तीन चरण](/blog/sade-sati-phases-which-is-worst-hindi).",
+      "Which is worse? The peak phase is the most **intense**, because Saturn sits directly on the Moon, the karaka of the mind. But which phase is hardest **for you** depends on Saturn's own strength in your birth chart and the dasha running alongside it — a strong Saturn carries people through even the peak phase steadily, while someone already stretched for money often finds the rising or setting phase heavier. Check Saturn's strength with the [Graha Bal Calculator](/calculators/free-graha-bal-calculator); the detailed Hindi comparison is in साढ़ेसाती के तीन चरण.",
     ],
   },
   {
@@ -497,7 +499,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       '**तीन चरण, हर एक लगभग ढाई साल का, कुल साढ़े सात साल** — और यही "साढ़े साती" नाम का पूरा अर्थ है। संख्या तीन इसलिए है क्योंकि शनि आपकी चंद्र राशि से **बारहवें, पहले और दूसरे** — कुल तीन राशियों से गुजरते हैं, और शनि को एक राशि पार करने में लगभग ढाई वर्ष लगते हैं।',
       'क्रम हमेशा यही रहता है: **आरोह** (बारहवाँ भाव, चढ़ाई), फिर **मध्य** (चंद्र राशि, शिखर), फिर **अवरोह** (दूसरा भाव, उतार)। न क्रम बदलता है, न कोई चरण छूटता है। ढाई साल की अवधि भी लगभग स्थिर है, हालाँकि शनि की वक्री चाल के कारण कुछ महीनों का आगे-पीछे होता रहता है — इसीलिए ऊपर वाला कैलकुलेटर सटीक तिथियाँ देता है, गोल-मोल अंदाजा नहीं।',
-      'एक और तथ्य जो कम लोग जानते हैं: **साढ़ेसाती जीवन में एक बार नहीं आती।** शनि पूरा राशिचक्र लगभग तीस वर्ष में पूरा करते हैं, इसलिए औसत आयु में **दो से तीन साढ़ेसाती चक्र** आते हैं — आमतौर पर बचपन, मध्य आयु और वृद्धावस्था में। ऊपर का कैलकुलेटर आपके जीवन के **सारे चक्र** दिखाता है, बीते हुए भी और आने वाले भी। तिथियाँ खुद कैसे निकालें, यह [साढ़ेसाती की शुरुआत और अंत तिथि](/blog/sade-sati-start-end-date-hindi) में है।',
+      'एक और तथ्य जो कम लोग जानते हैं: **साढ़ेसाती जीवन में एक बार नहीं आती।** शनि पूरा राशिचक्र लगभग तीस वर्ष में पूरा करते हैं, इसलिए औसत आयु में **दो से तीन साढ़ेसाती चक्र** आते हैं — आमतौर पर बचपन, मध्य आयु और वृद्धावस्था में। ऊपर का कैलकुलेटर आपके जीवन के **सारे चक्र** दिखाता है, बीते हुए भी और आने वाले भी। तिथियाँ खुद कैसे निकालें, यह साढ़ेसाती की शुरुआत और अंत तिथि में है।',
     ],
   },
   {
@@ -513,7 +515,7 @@ const PILLAR: PillarSection[] = [
     h2: "At What Age Does Sade Sati Start?",
     paras: [
       "**There is no fixed age — it depends on where Saturn stood from your Moon sign on the day you were born.** Sade Sati lasts about 7.5 years and Saturn returns roughly every 29.5 years, so the gap between two Sade Satis is about 22 years. That gives a simple range: your **first** Sade Sati is either already running at birth or begins at some point before about **age 22**; the **second** starts roughly 30 years after the first, and the **third** about 30 years after that. Age by itself does not make a Sade Sati heavier or lighter.",
-      "An example from the same engine the calculator uses: someone born on 15 May 1990 in Delhi with a **Dhanu (Sagittarius) Moon** was born inside a Sade Sati that ended in 1993, met the next one from **2 Nov 2014 (age 24)**, and the one after that from **11 Dec 2043 (age 53)**. Your own ages for every cycle — past and future — come from the calculator above. How the cycles tend to feel at each stage of life is in [How Many Times Does Sade Sati Come in Life?](#how-many-times), and the method for working out dates by hand is in [Sade Sati Start and End Date](/blog/sade-sati-start-end-date).",
+      "An example from the same engine the calculator uses: someone born on 15 May 1990 in Delhi with a **Dhanu (Sagittarius) Moon** was born inside a Sade Sati that ended in 1993, met the next one from **2 Nov 2014 (age 24)**, and the one after that from **11 Dec 2043 (age 53)**. Your own ages for every cycle — past and future — come from the calculator above. How the cycles tend to feel at each stage of life is in [How Many Times Does Sade Sati Come in Life?](#how-many-times), and the method for working out dates by hand is in Sade Sati Start and End Date.",
     ],
   },
   {
@@ -522,7 +524,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       'सबसे पहला और सबसे भरोसेमंद संकेत: **नींद लौट आती है।** साढ़ेसाती में सबसे पहले नींद जाती है और उतरते समय सबसे पहले वही वापस आती है। इसके साथ आता है वह अहसास कि सुबह उठने पर मन पर पहले जैसा बोझ नहीं है — बिना किसी बड़ी बाहरी घटना के।',
       'दूसरा, **अटके हुए काम अपने आप खुलने लगते हैं।** जो फाइल महीनों से रुकी थी, जो भुगतान लटका था, जो बातचीत आगे नहीं बढ़ रही थी — वे बिना अतिरिक्त प्रयास के चलने लगते हैं। तीसरा, **लोग वापस आते हैं** — पुराने संपर्क, पुराने अवसर, कभी-कभी वही लोग जो दूर हो गए थे। चौथा, और यह सबसे कम बताया जाता है, **डर कम हो जाता है** — भविष्य को लेकर जो लगातार आशंका रहती थी, वह शांत पड़ने लगती है।',
-      'एक ईमानदार चेतावनी: **यह सब एक दिन में नहीं होता।** शनि धीरे उतरते हैं, और आखिरी छह महीने में बदलाव क्रमशः महसूस होता है, अंतिम तारीख को अचानक नहीं। और अगर तिथि बीत जाने के बाद भी दबाव बना हुआ है, तो कारण साढ़ेसाती नहीं — शायद [ढैया](/blog/sade-sati-vs-dhaiyya-shani-hindi) शुरू हो गई है, या कोई और दशा चल रही है, जिसे [दशा कैलकुलेटर](/calculators/free-dasha-calculator) दिखा देगा।',
+      'एक ईमानदार चेतावनी: **यह सब एक दिन में नहीं होता।** शनि धीरे उतरते हैं, और आखिरी छह महीने में बदलाव क्रमशः महसूस होता है, अंतिम तारीख को अचानक नहीं। और अगर तिथि बीत जाने के बाद भी दबाव बना हुआ है, तो कारण साढ़ेसाती नहीं — शायद ढैया शुरू हो गई है, या कोई और दशा चल रही है, जिसे [दशा कैलकुलेटर](/calculators/free-dasha-calculator) दिखा देगा।',
     ],
   },
   {
@@ -530,8 +532,8 @@ const PILLAR: PillarSection[] = [
     h2: 'Which Rashi Is Most Affected by Sade Sati Right Now?',
     paras: [
       'While Saturn transits **Meen (Pisces)**, the sign feeling it most acutely is **Meen itself** — Saturn sitting directly on the Moon sign, the peak phase. That is the answer to the question as usually asked, but it deserves a qualification, because "most affected" is doing a lot of work in that sentence.',
-      '**Intensity and difficulty are not the same thing.** Meen is in the sharpest phase, yes. But [Kumbh](/blog/kumbh-rashi-sade-sati-hindi), in the final phase, often reports the heaviest *financial* pressure, since the second house is money and family. And [Mesh](/blog/mesh-rashi-sade-sati-hindi), in the rising phase, frequently reports the most *disorienting* period, because the twelfth house brings expenditure and isolation with no obvious cause to point at. Which of the three is worst depends on the person, not the phase.',
-      'Two signs are also commonly misfiled here. **Simha and Dhanu are not in Sade Sati at all** — they are in [Dhaiyya](/blog/sade-sati-vs-dhaiyya-shani), a two-and-a-half year Saturn transit that is a genuinely different thing and frequently sold under the Sade Sati label. And the remaining seven signs are not under Saturn pressure from this transit whatever anyone tells them. The full sign-by-sign position is in [Sade Sati Rashi Wise](/blog/sade-sati-2026-rashi-wise), and the wider transit picture in [Saturn Transit 2026](/blog/saturn-transit-2026).',
+      '**Intensity and difficulty are not the same thing.** Meen is in the sharpest phase, yes. But Kumbh, in the final phase, often reports the heaviest *financial* pressure, since the second house is money and family. And Mesh, in the rising phase, frequently reports the most *disorienting* period, because the twelfth house brings expenditure and isolation with no obvious cause to point at. Which of the three is worst depends on the person, not the phase.',
+      'Two signs are also commonly misfiled here. **Simha and Dhanu are not in Sade Sati at all** — they are in Dhaiyya, a two-and-a-half year Saturn transit that is a genuinely different thing and frequently sold under the Sade Sati label. And the remaining seven signs are not under Saturn pressure from this transit whatever anyone tells them. The full sign-by-sign position is in Sade Sati Rashi Wise, and the wider transit picture in Saturn Transit 2026.',
     ],
   },
   {
@@ -539,8 +541,8 @@ const PILLAR: PillarSection[] = [
     h2: 'शनि ढैया और साढ़ेसाती में क्या फर्क है?',
     paras: [
       'यह फर्क सबसे ज्यादा भ्रम पैदा करता है, और उसका फायदा भी सबसे ज्यादा उठाया जाता है। **साढ़ेसाती साढ़े सात साल की होती है, ढैया ढाई साल की।** दोनों शनि के गोचर हैं, पर भाव अलग हैं और असर भी अलग।',
-      '**साढ़ेसाती:** शनि चंद्र राशि से बारहवें, पहले और दूसरे भाव में — तीन राशियाँ, साढ़े सात साल। **ढैया (छोटी पनौती):** शनि चंद्र राशि से **चौथे या आठवें** भाव में — एक राशि, ढाई साल। चौथे भाव वाली ढैया को **अर्ध अष्टम** और आठवें भाव वाली को **अष्टम शनि** कहते हैं। अभी सिंह राशि पर [अष्टम शनि](/blog/simha-rashi-sade-sati-hindi) है और धनु राशि पर [अर्ध अष्टम](/blog/dhanu-rashi-sade-sati-hindi)।',
-      'व्यावहारिक अंतर यह है: **अष्टम ढैया अक्सर साढ़ेसाती के शिखर चरण जितनी ही तीव्र महसूस होती है**, पर एक-तिहाई समय चलती है। इसीलिए जो लोग "मेरी साढ़ेसाती चल रही है" कहते हैं, उनमें से बहुतों की असल में ढैया चल रही होती है — और यह जानना राहत देता है, क्योंकि अवधि बहुत छोटी है। दोनों का पूरा अंतर [साढ़ेसाती बनाम ढैया](/blog/sade-sati-vs-dhaiyya-shani-hindi) में है, और अपनी स्थिति ऊपर कैलकुलेटर से पक्की कर लीजिए।',
+      '**साढ़ेसाती:** शनि चंद्र राशि से बारहवें, पहले और दूसरे भाव में — तीन राशियाँ, साढ़े सात साल। **ढैया (छोटी पनौती):** शनि चंद्र राशि से **चौथे या आठवें** भाव में — एक राशि, ढाई साल। चौथे भाव वाली ढैया को **अर्ध अष्टम** और आठवें भाव वाली को **अष्टम शनि** कहते हैं। अभी सिंह राशि पर अष्टम शनि है और धनु राशि पर अर्ध अष्टम।',
+      'व्यावहारिक अंतर यह है: **अष्टम ढैया अक्सर साढ़ेसाती के शिखर चरण जितनी ही तीव्र महसूस होती है**, पर एक-तिहाई समय चलती है। इसीलिए जो लोग "मेरी साढ़ेसाती चल रही है" कहते हैं, उनमें से बहुतों की असल में ढैया चल रही होती है — और यह जानना राहत देता है, क्योंकि अवधि बहुत छोटी है। दोनों का पूरा अंतर साढ़ेसाती बनाम ढैया में है, और अपनी स्थिति ऊपर कैलकुलेटर से पक्की कर लीजिए।',
     ],
   },
   {
@@ -549,7 +551,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       'कुंभ राशि इस समय साढ़ेसाती के **अंतिम चरण (अवरोह)** में है — शनि कुंभ से दूसरे भाव, यानी मीन में। यह तीनों चरणों का आखिरी है, इसलिए सीधा जवाब यह है कि **कुंभ की साढ़ेसाती तब समाप्त होगी जब शनि मीन छोड़कर मेष में प्रवेश करेंगे।**',
       "**कुंभ की साढ़ेसाती 24 जनवरी 2020 को शुरू हुई थी और 23 फ़रवरी 2028 को पूरी तरह समाप्त होगी।** बीच में एक मोड़ है: शनि 3 जून 2027 को पहली बार मेष में जाएँगे, 20 अक्टूबर 2027 को वक्री होकर मीन में लौटेंगे, और 23 फ़रवरी 2028 को अंतिम रूप से मेष में प्रवेश करेंगे। ये तिथियाँ Swiss Ephemeris (लाहिड़ी अयनांश, IST) से हैं — उसी इंजन से जिससे **ऊपर वाला कैलकुलेटर आपकी अपनी चरण-तिथियाँ और बचे हुए दिन गिनकर देता है।**",
-      'और एक बात कुंभ राशि वालों के लिए, क्योंकि यह अक्सर छूट जाती है: **अंतिम चरण में दबाव धीरे-धीरे घटता है, अंतिम दिन अचानक नहीं।** अधिकांश लोग बताते हैं कि राहत खत्म होने से कुछ महीने पहले ही महसूस होने लगी। इस चरण का पूरा विवरण, प्रभाव और उपाय [कुंभ राशि साढ़ेसाती](/blog/kumbh-rashi-sade-sati-hindi) में है।',
+      'और एक बात कुंभ राशि वालों के लिए, क्योंकि यह अक्सर छूट जाती है: **अंतिम चरण में दबाव धीरे-धीरे घटता है, अंतिम दिन अचानक नहीं।** अधिकांश लोग बताते हैं कि राहत खत्म होने से कुछ महीने पहले ही महसूस होने लगी। इस चरण का पूरा विवरण, प्रभाव और उपाय कुंभ राशि साढ़ेसाती में है।',
     ],
   },
   {
@@ -558,7 +560,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       "Kumbh par Sade Sati ka **antim charan (avaroh)** chal raha hai — Shani Kumbh se 2nd bhaav mein, yaani **paisa, parivar aur vaani** ke bhaav mein. Isliye Kumbh ke upay ka zor bachat, ghar ke rishton aur soch-samajhkar bolne par hona chahiye. Ek baat Kumbh ke paksh mein hai: **Kumbh rashi ke swami khud Shani hain** — vyavhaar mein isi kaaran Kumbh ki Sade Sati aksar apekshakrit sehne layak maani jaati hai, par asli bal aapki kundali mein Shani ki sthiti se tay hota hai. Yeh charan **23 February 2028** ko poora hoga (pehla nikaas 3 June 2027).",
       "Teen upay, paanch hisson mein. **Pehla — Kya:** \"ॐ शं शनैश्चराय नमः\" 108 baar (lagbhag 10 minute). **Kab:** Shanivar subah, nahaane ke baad. **Kharch:** muft. **Kitne din:** 21 Shanivar. **Aapke liye kyun:** Shani aapki rashi ke swami bhi hain aur gochar ke graha bhi — mantra dono roop ko ek saath saadhta hai. **Doosra — Kya:** kisi mazdoor ya buzurg ko aata ya chawal dena. **Kab:** Shanivar, suryast se pehle. **Kharch:** ₹10–20. **Kitne din:** 11 Shanivar. **Aapke liye kyun:** 2nd bhaav anna aur kutumb ka hai, isliye Kumbh ke liye anna-daan sabse upyukt hai. **Teesra — Kya:** ek purana bakaya chuka dena ya ghar mein ek ankahi baat ki maafi maang lena. **Kab:** is hafte, Shanivar tak. **Kharch:** muft. **Kitne din:** ek baar, phir 6 mahine tak har mahine ke pehle Shanivar ko apna hisaab dekhna. **Aapke liye kyun:** 2nd bhaav dhan aur vaani ka hai — yahi is charan ki asli pareeksha hai.",
-      "Neelam Kumbh ke liye bhi pehla upay nahi hai — pehle [Neelam suit karega ya nahi](/calculators/free-should-i-wear-neelam) jaanchiye. Apni kundali ke hisaab se upay ki list [Upay Calculator](/calculators/free-upay-calculator) deta hai, aur poora vivaran [कुंभ राशि साढ़ेसाती](/blog/kumbh-rashi-sade-sati-hindi) mein hai.",
+      "Neelam Kumbh ke liye bhi pehla upay nahi hai — pehle Neelam suit karega ya nahi jaanchiye. Apni kundali ke hisaab se upay ki list [Upay Calculator](/calculators/free-upay-calculator) deta hai, aur poora vivaran कुंभ राशि साढ़ेसाती mein hai.",
     ],
   },
   {
@@ -575,7 +577,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       'सबसे पहले एक साफ बात, क्योंकि सवाल में ही एक गलतफहमी छिपी है: **शनि "तुरंत" खुश नहीं होते, और यही उनका स्वभाव है।** शनि धैर्य और समय के ग्रह हैं — जो देवता तात्कालिक फल देते हैं, शनि उनमें नहीं। जो कोई तुरंत असर वाला शनि-उपाय बेचे, वह शनि के मूल स्वभाव के ही खिलाफ बोल रहा है।',
       'फिर भी, **जो सबसे जल्दी असर दिखाते हैं** वे तीन हैं और तीनों शनिवार से जुड़े हैं। पहला, **हनुमान चालीसा** — परंपरा में शनि हनुमान जी के सामने विनम्र माने गए हैं, और यह उपाय सबसे सुलभ है। दूसरा, **किसी भूखे मजदूर या वृद्ध को भोजन**, बिना दिखावे के — शनि सेवक-वर्ग के कारक हैं और यह उपाय सीधे उन्हीं तक पहुँचता है। तीसरा, **शनिवार को काले तिल, सरसों तेल और लोहे का दान।**',
-      'पर जो असल में सबसे तेज असर दिखाता है वह कोई पूजा नहीं है: **किसी के साथ किया गया अन्याय सुधार देना।** शनि न्याय के ग्रह हैं, और शास्त्र में सबसे प्रभावी शनि-उपाय यही माना गया है — किसी कर्मचारी का बकाया चुकाना, किसी से माफी माँगना, कोई अधूरा वादा पूरा करना। इसमें एक रुपया खर्च नहीं होता और यही सबसे कठिन है। बाकी सिद्ध उपाय [शनि साढ़ेसाती के सच्चे उपाय](/blog/sade-sati-remedies-hindi) में हैं, और शुभ मुहूर्त [पंचांग](/panchang) पर।',
+      'पर जो असल में सबसे तेज असर दिखाता है वह कोई पूजा नहीं है: **किसी के साथ किया गया अन्याय सुधार देना।** शनि न्याय के ग्रह हैं, और शास्त्र में सबसे प्रभावी शनि-उपाय यही माना गया है — किसी कर्मचारी का बकाया चुकाना, किसी से माफी माँगना, कोई अधूरा वादा पूरा करना। इसमें एक रुपया खर्च नहीं होता और यही सबसे कठिन है। बाकी सिद्ध उपाय शनि साढ़ेसाती के सच्चे उपाय में हैं, और शुभ मुहूर्त [पंचांग](/panchang) पर।',
     ],
   },
   {
@@ -592,7 +594,7 @@ const PILLAR: PillarSection[] = [
     h2: "Meen Rashi Sade Sati Kab Tak Rahegi? — 2nd Phase End Date",
     paras: [
       "Meen rashi par Sade Sati **29 April 2022** se chal rahi hai aur **17 April 2030** ko poori hogi. Abhi doosra yaani **shikhar charan** chal raha hai — Shani seedhe Meen par. Yeh charan **3 June 2027** ko pehli baar badlega jab Shani Mesh mein jaayenge, 20 October 2027 ko vakri hokar Shani Meen mein laut aayenge, aur **23 February 2028** ko pakka teesra charan shuru hoga.",
-      "Teesre charan mein Shani Meen se doosre bhaav (Mesh) mein honge — yeh dhan, parivar aur vaani ka bhaav hai, isliye dabav mann se hatkar hisaab-kitaab par aata hai. Ek baat jo raahat deti hai: shikhar charan ka sabse bhaari hissa beech mein hota hai, ant mein nahi. Poora vivaran [Meen Rashi Sade Sati](/blog/meen-rashi-sade-sati-hindi) mein hai.",
+      "Teesre charan mein Shani Meen se doosre bhaav (Mesh) mein honge — yeh dhan, parivar aur vaani ka bhaav hai, isliye dabav mann se hatkar hisaab-kitaab par aata hai. Ek baat jo raahat deti hai: shikhar charan ka sabse bhaari hissa beech mein hota hai, ant mein nahi. Poora vivaran Meen Rashi Sade Sati mein hai.",
     ],
   },
   {
@@ -600,7 +602,7 @@ const PILLAR: PillarSection[] = [
     h2: "Mesh Rashi Sade Sati — Good or Bad?",
     paras: [
       "Neither, by itself. Mesh (Aries Moon) Sade Sati began on **29 Mar 2025**, the peak phase starts on **3 Jun 2027** (final entry 23 Feb 2028), and the cycle ends on **31 May 2032**. One detail changes the reading for Aries: counted from the Aries Moon, **Saturn rules the 10th and 11th signs** — work and gains — so this Sade Sati usually restructures career and income rather than ruining them.",
-      "The demanding part is real: in the peak phase Saturn sits in Mesh, its **sign of debilitation (neecha)**, which tests patience and discipline more than usual — and the remedy belongs right here. **What:** feed one labourer or elderly person a meal. **When:** Saturday, before sunset. **Cost:** ₹50–100. **How long:** 11 Saturdays. **Why for you:** Saturn signifies the working class, and service is the classical way to steady a weak Saturn. More in [Mesh Rashi Sade Sati](/blog/mesh-rashi-sade-sati) and [मेष में शनि नीच 2027](/blog/mesh-mein-shani-neech-2027).",
+      "The demanding part is real: in the peak phase Saturn sits in Mesh, its **sign of debilitation (neecha)**, which tests patience and discipline more than usual — and the remedy belongs right here. **What:** feed one labourer or elderly person a meal. **When:** Saturday, before sunset. **Cost:** ₹50–100. **How long:** 11 Saturdays. **Why for you:** Saturn signifies the working class, and service is the classical way to steady a weak Saturn. More in Mesh Rashi Sade Sati and [मेष में शनि नीच 2027](/blog/mesh-mein-shani-neech-2027).",
     ],
   },
   {
@@ -608,7 +610,7 @@ const PILLAR: PillarSection[] = [
     h2: "Saturn Retrograde 2026 — Does Vakri Shani Change Sade Sati?",
     paras: [
       "Saturn turned retrograde on **27 Jul 2026** and turns direct on **11 Dec 2026** (Swiss Ephemeris, Lahiri, IST), and the whole retrograde stays inside Meen. So **no sign's Sade Sati starts or ends because of this retrograde** — the positions in the tables on this page hold through it.",
-      "Retrograde matters only when it crosses a sign boundary, and that happens next year: Saturn enters Mesh on 3 Jun 2027, stations retrograde on 10 Aug, slips back into Meen on 20 Oct, turns direct on 24 Dec, and re-enters Mesh on 23 Feb 2028. That is exactly why Kumbh's Sade Sati \"ends\" twice and Vrishabh's \"starts\" twice. Tradition reads a retrograde Saturn as revisiting unfinished work, not as added danger. Full dates are in [Saturn Transit 2027: Dates and Timeline](/blog/saturn-transit-2027-date-timeline).",
+      "Retrograde matters only when it crosses a sign boundary, and that happens next year: Saturn enters Mesh on 3 Jun 2027, stations retrograde on 10 Aug, slips back into Meen on 20 Oct, turns direct on 24 Dec, and re-enters Mesh on 23 Feb 2028. That is exactly why Kumbh's Sade Sati \"ends\" twice and Vrishabh's \"starts\" twice. Tradition reads a retrograde Saturn as revisiting unfinished work, not as added danger. Full dates are in Saturn Transit 2027: Dates and Timeline.",
     ],
   },
   {
@@ -616,7 +618,7 @@ const PILLAR: PillarSection[] = [
     h2: "Singh Rashi Ki Dhaiya Kab Khatam Hogi? — Aur Dhaiya Ke Upay",
     paras: [
       "Singh (Simha) par abhi **Ashtam Shani ki dhaiya** hai — **29 March 2025** se. Shani 3 June 2027 ko Meen chhodenge to dhaiya halki padegi, par 20 October 2027 ko vakri hokar laut aayenge; **pakka ant 23 February 2028** ko hoga. Dhanu par chal rahi ardh-ashtam dhaiya bhi bilkul inhi tareekhon par khatam hogi.",
-      "Dhaiya ka upay, paanch hisson mein: **Kya:** kisi mazdoor ya buzurg ko bhojan ya ek joda chappal dena. **Kab:** har Shanivar, suryast se pehle. **Kharch:** ₹20–100. **Kitne din:** 11 Shanivar lagatar. **Aapke liye kyun:** dhaiya Shani ka gochar hai aur Shani seva-varg ke karak hain — yeh upay seedha unhi tak pahunchta hai. Poora vivaran [Simha Rashi Dhaiya](/blog/simha-rashi-sade-sati-hindi) aur farak [Sade Sati banaam Dhaiya](/blog/sade-sati-vs-dhaiyya-shani-hindi) mein.",
+      "Dhaiya ka upay, paanch hisson mein: **Kya:** kisi mazdoor ya buzurg ko bhojan ya ek joda chappal dena. **Kab:** har Shanivar, suryast se pehle. **Kharch:** ₹20–100. **Kitne din:** 11 Shanivar lagatar. **Aapke liye kyun:** dhaiya Shani ka gochar hai aur Shani seva-varg ke karak hain — yeh upay seedha unhi tak pahunchta hai. Poora vivaran Simha Rashi Dhaiya aur farak Sade Sati banaam Dhaiya mein.",
     ],
   },
   {
@@ -624,7 +626,7 @@ const PILLAR: PillarSection[] = [
     h2: "Shani Dosh Ke Upay — Aur Shani Dosh Sade Sati Se Alag Kaise Hai",
     paras: [
       "\"Shani dosh\" koi ek shastriya dosh ka naam nahi hai — bolchaal mein yeh teen alag cheezon ke liye use hota hai: **janm kundali mein kamzor ya peedit Shani**, **Shani ki mahadasha**, aur **Shani ka gochar** (Sade Sati ya Dhaiya). Teeno ka upay alag hai, isliye pehle pehchaniye ki aapka kaun sa hai — gochar ke liye upar wala calculator, dasha ke liye [Dasha Calculator](/calculators/free-dasha-calculator), aur janm Shani ka bal [Graha Bal Calculator](/calculators/free-graha-bal-calculator) se.",
-      "Teeno sthitiyon mein surakshit upay: **Kya:** \"ॐ शं शनैश्चराय नमः\" 108 baar (lagbhag 10 minute). **Kab:** Shanivar subah. **Kharch:** muft. **Kitne din:** 21 Shanivar. **Aapke liye kyun:** mantra Shani ko shaant karta hai, ratna ki tarah urja nahi badhata — isliye kisi bhi kundali mein jokhim nahi. Neelam pehla upay nahi hai; pehle [Neelam suit karega ya nahi](/calculators/free-should-i-wear-neelam) jaanch lijiye.",
+      "Teeno sthitiyon mein surakshit upay: **Kya:** \"ॐ शं शनैश्चराय नमः\" 108 baar (lagbhag 10 minute). **Kab:** Shanivar subah. **Kharch:** muft. **Kitne din:** 21 Shanivar. **Aapke liye kyun:** mantra Shani ko shaant karta hai, ratna ki tarah urja nahi badhata — isliye kisi bhi kundali mein jokhim nahi. Neelam pehla upay nahi hai; pehle Neelam suit karega ya nahi jaanch lijiye.",
     ],
   },
   {
@@ -632,7 +634,7 @@ const PILLAR: PillarSection[] = [
     h2: "Vrishabh aur Mithun Rashi — Agli Sade Sati Kab Shuru Hogi?",
     paras: [
       "**Vrishabh:** Sade Sati 3 June 2027 ko pehli baar shuru hogi (Shani Mesh mein), vakri hokar lautne ke baad **23 February 2028** se pakki, aur ant **13 July 2034** ko. **Mithun:** 8 August 2029 ko pehli baar (Shani Vrishabh mein), lautne ke baad **17 April 2030** se pakki, aur ant **27 August 2036** ko.",
-      "Vrishabh ke liye ek khaas baat: Vrishabh rashi se Shani **nauvein aur dasvein** bhaav ke swami hain — bhagya aur karm — isliye Vrishabh ki Sade Sati aksar mehnat se mili unnati ka daur banti hai. Dono rashiyon ke paas taiyari ka samay hai: chhe mahine ka kharch ka buffer aur ek pakki dincharya abhi se. Vistaar [Vrishabh Rashi Sade Sati](/blog/vrishabh-rashi-sade-sati) aur [Mithun Rashi Sade Sati](/blog/mithun-rashi-sade-sati) mein.",
+      "Vrishabh ke liye ek khaas baat: Vrishabh rashi se Shani **nauvein aur dasvein** bhaav ke swami hain — bhagya aur karm — isliye Vrishabh ki Sade Sati aksar mehnat se mili unnati ka daur banti hai. Dono rashiyon ke paas taiyari ka samay hai: chhe mahine ka kharch ka buffer aur ek pakki dincharya abhi se. Vistaar Vrishabh Rashi Sade Sati aur Mithun Rashi Sade Sati mein.",
     ],
   },
   {
@@ -641,7 +643,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       "Three remedies, each in the five-part standard. **What:** read the Hanuman Chalisa once (about 8–10 minutes). **When:** Saturday and Tuesday mornings. **Cost:** free. **How long:** 11 weeks. **Why for you:** if the calculator shows Sade Sati or Dhaiya active, this is the remedy tradition ties most directly to Saturn.",
       "**What:** give black sesame (til) and a little mustard oil to a temple or a needy person. **When:** Saturday, before sunset. **Cost:** ₹20–50. **How long:** 11 Saturdays. **Why for you:** these are Saturn's own items, given on Saturn's day. And the third, which costs nothing: **What:** settle one unfair debt, apology or promise you have been avoiding. **When:** this week. **Cost:** free. **How long:** once, then keep the habit. **Why for you:** Saturn is the graha of justice, and righting a wrong is the classical remedy it responds to.",
-      "Blue Sapphire is not a first remedy — wear it only after a suitability check — and no Sade Sati needs an expensive puja. The full list is in [Sade Sati Remedies](/blog/sade-sati-remedies).",
+      "Blue Sapphire is not a first remedy — wear it only after a suitability check — and no Sade Sati needs an expensive puja. The full list is in Sade Sati Remedies.",
     ],
   },
 ];
@@ -944,7 +946,7 @@ export default function FreeSadeSatiCalculatorPage() {
                 {!inSadeSati && (
                   <p className="text-sm text-slate-300 mt-4 max-w-2xl mx-auto">
                     Phir bhi rukavatein mehsoos ho rahi hain? Ho sakta hai{' '}
-                    <Link href="/blog/sade-sati-vs-dhaiyya-shani-hindi" className="underline underline-offset-2" style={{ color: GOLD }}>Dhaiya</Link>{' '}
+                    Dhaiya{' '}
                     chal rahi ho, ya koi aur{' '}
                     <Link href="/calculators/free-dasha-calculator" className="underline underline-offset-2" style={{ color: GOLD }}>dasha</Link>{' '}
                     — dono free check kar lijiye.
@@ -996,7 +998,7 @@ export default function FreeSadeSatiCalculatorPage() {
                   </div>
                   <p className="text-xs text-slate-400 mt-4">
                     Teenon charan ki vistrit tulna:{' '}
-                    <Link href="/blog/sade-sati-phases-which-is-worst-hindi" className="underline underline-offset-2" style={{ color: GOLD }}>साढ़ेसाती के तीन चरण — सबसे कठिन कौन सा</Link>
+                    साढ़ेसाती के तीन चरण — सबसे कठिन कौन सा
                   </p>
                 </div>
               )}
@@ -1069,7 +1071,7 @@ export default function FreeSadeSatiCalculatorPage() {
                   <GranthUpayBox data={result?.granthUpay} />
                   <p className="text-xs text-slate-400 mt-4">
                     Poori upay soochi aur unka shastriya aadhaar:{' '}
-                    <Link href="/blog/sade-sati-remedies-hindi" className="underline underline-offset-2" style={{ color: GOLD }}>शनि साढ़ेसाती के सच्चे उपाय</Link>
+                    शनि साढ़ेसाती के सच्चे उपाय
                   </p>
                 </div>
               )}
@@ -1119,7 +1121,7 @@ export default function FreeSadeSatiCalculatorPage() {
                         {SADE_SATI_DATES.map((r) => (
                           <tr key={r.slug} style={{ borderTop: '1px solid rgba(255,255,255,0.08)' }}>
                             <td className="p-3 font-semibold">
-                              <Link href={`/blog/${r.slug}`} className="underline underline-offset-2" style={{ color: GOLD }}>{r.rashi}</Link>
+                              {isPublicBlog(r.slug) ? <Link href={`/blog/${r.slug}`} className="underline underline-offset-2" style={{ color: GOLD }}>{r.rashi}</Link> : <>{r.rashi}</>}
                             </td>
                             <td className="p-3">{r.start}</td>
                             <td className="p-3">{r.end}</td>
@@ -1144,9 +1146,11 @@ export default function FreeSadeSatiCalculatorPage() {
                         {RASHI_STATUS.map((r) => (
                           <tr key={r.rashi} style={{ borderTop: '1px solid rgba(255,255,255,0.08)' }}>
                             <td className="p-3 font-semibold">
-                              <Link href={`/blog/${r.slug}`} className="underline underline-offset-2" style={{ color: GOLD }}>
+                              {isPublicBlog(r.slug) ? <Link href={`/blog/${r.slug}`} className="underline underline-offset-2" style={{ color: GOLD }}>
                                 {r.rashi} ({r.en})
-                              </Link>
+                              </Link> : <>
+                                {r.rashi} ({r.en})
+                              </>}
                             </td>
                             <td className="p-3" style={{
                               color: r.tone === 'in' ? '#FCA5A5' : r.tone === 'dhaiya' ? '#FCD34D' : '#86EFAC',
@@ -1207,7 +1211,7 @@ export default function FreeSadeSatiCalculatorPage() {
             <h2 className="text-2xl font-serif font-bold mb-4" style={{ color: GOLD }}>Sade Sati Par Poora Guide Padhein</h2>
             <p className="text-slate-300 leading-relaxed mb-5">
               Yeh calculator verdict aur tareekhein deta hai. Uske peeche ka poora shastra in guides mein hai — sabse pehle{' '}
-              <Link href="/blog/sade-sati-vs-dhaiyya-shani-hindi" className="underline underline-offset-2 font-semibold" style={{ color: GOLD }}>saadhesati banaam dhaiya</Link>{' '}
+              saadhesati banaam dhaiya{' '}
               padhiye, kyunki bahut logon ki asal mein dhaiya chal rahi hoti hai — jo ek-tihai samay ki hai.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -1226,7 +1230,7 @@ export default function FreeSadeSatiCalculatorPage() {
                 { slug: 'saturn-transit-2026', label: 'Saturn Transit — all 12 Moon signs' },
                 { slug: 'shani-mahadasha-effects-guide', label: 'Shani Mahadasha — effects and timeline' },
                 { slug: 'sade-sati-career-money-health-marriage', label: 'Sade Sati effects on career and marriage' },
-              ].map((b) => (
+              ].filter((b) => isPublicBlog(b.slug)).map((b) => (
                 <Link key={b.slug} href={`/blog/${b.slug}`}
                   className="p-3 rounded-xl text-sm transition-all hover:opacity-90"
                   style={{ background: 'rgba(212,175,55,0.06)', border: '1px solid rgba(212,175,55,0.2)', color: '#cbd5e1' }}>
@@ -1268,7 +1272,7 @@ export default function FreeSadeSatiCalculatorPage() {
           <footer className="mt-16 pt-8 text-sm text-slate-400" style={{ borderTop: '1px solid rgba(212,175,55,0.2)' }}>
             <p className="mb-2">
               <em>
-                Reviewed by{' '}
+                Published by{' '}
                 <Link href="/founder" className="underline underline-offset-2" style={{ color: GOLD }}>Rohiit Gupta</Link>,
                 Chief Vedic Architect, Trikaal Vaani · Dwarka, New Delhi · UDYAM-DL-10-0119070
               </em>

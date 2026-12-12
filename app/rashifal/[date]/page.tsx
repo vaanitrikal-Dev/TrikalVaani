@@ -2,7 +2,11 @@
 // 🔱 TRIKAAL VAANI — CEO PROTECTION HEADER
 // ════════════════════════════════════════════════════════════════════
 // File:    app/rashifal/[date]/page.tsx
-// Version: v1.2 (24 Nov 2026) — Next 16 upgrade (Vercel->Cloudflare move, Rohiit approved): params/searchParams now awaited. Nothing else changed.
+// Version: v1.3 (12 Dec 2026) — only TODAY's /rashifal/<date> stays live (older/future dates answer
+//          410 Gone, middleware v1.4, Rohiit approved 12 Dec). "Explore More" links moved off removed
+//          pages (/panchang/<date>, /career, /wealth, /marriage, /health, /spirituality — all gone) to
+//          live pages; footer "Prepared by" → "Published by" (no false authorship/review claim).
+// (previous) Version: v1.2 (24 Nov 2026) — Next 16 upgrade (Vercel->Cloudflare move, Rohiit approved): params/searchParams now awaited. Nothing else changed.
 // Version: v1.1
 // Owner:   Rohiit Gupta, Chief Vedic Architect
 // v1.1 (18 Oct 2026): Site menu (SiteNav) added — the page had no menu;
@@ -394,17 +398,17 @@ export default async function RashifalDatePage(props: { params: Promise<{ date: 
           <section className="border-t border-gray-200 pt-6">
             <h2 className="mb-3 text-lg font-semibold text-gray-900">Explore More</h2>
             <ul className="grid grid-cols-2 gap-2 text-sm md:grid-cols-3">
-              <li><Link href={`/panchang/${date}`} className="text-amber-700 hover:underline">Panchang for this Day</Link></li>
-              <li><Link href="/career" className="text-amber-700 hover:underline">Career Astrology</Link></li>
-              <li><Link href="/wealth" className="text-amber-700 hover:underline">Wealth Astrology</Link></li>
-              <li><Link href="/marriage" className="text-amber-700 hover:underline">Marriage Astrology</Link></li>
-              <li><Link href="/health" className="text-amber-700 hover:underline">Health Astrology</Link></li>
-              <li><Link href="/spirituality" className="text-amber-700 hover:underline">Spirituality</Link></li>
+              <li><Link href="/panchang" className="text-amber-700 hover:underline">Today&apos;s Panchang</Link></li>
+              <li><Link href="/services/career-pivot" className="text-amber-700 hover:underline">Career Reading</Link></li>
+              <li><Link href="/services/wealth-reading" className="text-amber-700 hover:underline">Wealth Reading</Link></li>
+              <li><Link href="/kundali-milan" className="text-amber-700 hover:underline">Kundali Milan</Link></li>
+              <li><Link href="/calculators/free-health-prediction-calculator" className="text-amber-700 hover:underline">Health Calculator</Link></li>
+              <li><Link href="/services/spiritual-purpose" className="text-amber-700 hover:underline">Spiritual Purpose</Link></li>
             </ul>
           </section>
 
           <footer className="mt-8 border-t border-gray-200 pt-4 text-xs text-gray-500">
-            <p>🔱 Prepared by <strong>{AUTHOR_NAME}</strong>, {AUTHOR_TITLE}. Engine: Swiss Ephemeris · Ayanamsha: Lahiri · Version: v1.0</p>
+            <p>🔱 Published by <strong>{AUTHOR_NAME}</strong>, {AUTHOR_TITLE}. Engine: Swiss Ephemeris · Ayanamsha: Lahiri · Version: v1.0</p>
             <p className="mt-1 italic">&quot;Kaal bada balwan hai, sabko nach nachaye; raja ka beta bhi bhiksha mangne jaye.&quot;</p>
           </footer>
 

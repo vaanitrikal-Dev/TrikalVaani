@@ -2,7 +2,8 @@
 
 // ============================================================
 // File: app/calculators/free-baby-name-by-nakshatra/page.tsx
-// Version: v2.1 (19 Oct 2026) — competitor brand names removed from visible copy (Rohiit rule 18 Oct 2026). Content/logic otherwise unchanged.
+// Version: v2.2 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+// (previous) Version: v2.1 (19 Oct 2026) — competitor brand names removed from visible copy (Rohiit rule 18 Oct 2026). Content/logic otherwise unchanged.
 // (previous) Version: v2.0 (05 Sep 2026) — Free Baby Name by Nakshatra Calculator
 // API: /api/calc/kundali (calcType: 'nakshatra') — already live
 // Core (nakshatra+pada→akshar) is exact from VM; name list is a
@@ -552,7 +553,7 @@ const SECTIONS: BnSection[] = [
       'Ye seema likhna zaroori hai kyunki iske na hone se bahut si galat umeedein banti hain.',
       'Naam **nahi** badalta: bachche ka nakshatra, uska lagna, uske bhaav, uski dasha, ya uski kshamata. Ye sab janm ke kshan par tikte hain. Naam unme se kisi ko chhoota bhi nahi.',
       'Naam **jo karta hai**: wo bachche ki pehchan ka pehla hissa banta hai, aur paramapara mein use ek shubh aarambh maana jaata hai. Iska apna mool hai — bachcha jeevan bhar wo shabd sunta hai.',
-      'Isliye naam ko utna hi vazan dijiye jitna wo rakhta hai — **ek sundar aur soch-samajh kar chuni hui shuruat**, bhagya ka niyantran nahi. Bachche ke bhavishya se jude asli prashnon ke liye [Child Birth Prediction](/learn/child-birth-prediction) aur [Number of Children Prediction](/learn/number-of-children-prediction) alag hain.',
+      'Isliye naam ko utna hi vazan dijiye jitna wo rakhta hai — **ek sundar aur soch-samajh kar chuni hui shuruat**, bhagya ka niyantran nahi. Bachche ke bhavishya se jude asli prashnon ke liye Child Birth Prediction aur Number of Children Prediction alag hain.',
     ],
   },
   {
@@ -562,7 +563,7 @@ const SECTIONS: BnSection[] = [
       'Naamakshar ke saath maa-baap prayah nakshatra ka swabhav bhi padhte hain, isliye is par santulit baat zaroori hai.',
       'Har nakshatra ka apna **swami graha** aur **devta** hai, aur usi se uske gun bataye jaate hain — Rohini ka Chandra aur Brahma (saundarya, srijan), Pushya ka Shani aur Brihaspati (poshan, vidya), Anuradha ka Shani aur Mitra (nishtha, mitrata).',
       'Ye padhna dilchasp hai aur ek nazariya deta hai. **Par ise bachche ka naksha maan lena galti hai.** Duniya ke har sattaisve vyakti ka nakshatra aapke bachche wala hi hai, aur unka swabhav ek jaisa nahi hai.',
-      'Aur sabse zaroori: **kabhi kisi bachche ko uske nakshatra ke aadhaar par "aisa hi hoga" mat bataiye.** Bachche uske hisaab se dhalne lagte hain, aur wo kisi bhi jyotishiya faayde se bada nuksan hai. Nakshatron ka poora parichay [Nakshatra Guide](/learn/nakshatra-guide) mein hai.',
+      'Aur sabse zaroori: **kabhi kisi bachche ko uske nakshatra ke aadhaar par "aisa hi hoga" mat bataiye.** Bachche uske hisaab se dhalne lagte hain, aur wo kisi bhi jyotishiya faayde se bada nuksan hai. Nakshatron ka poora parichay Nakshatra Guide mein hai.',
     ],
   },
   {
@@ -729,8 +730,8 @@ const SECTIONS: BnSection[] = [
     h2: 'Naam ke baad — aage kya dekhein',
     paras: [
       'Bachche ka poora chart banana ho to [Kundali Calculator](/calculators/free-janam-kundali-calculator) free hai, aur uska nakshatra vistaar se [Nakshatra Calculator](/calculators/free-nakshatra-calculator) par.',
-      'Bachche se jude asli prashn — [Child Birth Prediction](/learn/child-birth-prediction), aur agla bachcha kab ya kitne, uske liye [Number of Children Prediction](/learn/number-of-children-prediction) tatha [Santan Yog Calculator](/calculators/free-santan-yog-calculator).',
-      'Sidhant samajhna ho — [Nakshatra Guide](/learn/nakshatra-guide) mein sattais nakshatra khole gaye hain aur [Planets in Astrology](/learn/planets-in-astrology) mein har graha ka swabhav. Bachche ki rashi ke liye [Rashi Calculator](/calculators/free-rashi-calculator).',
+      'Bachche se jude asli prashn — Child Birth Prediction, aur agla bachcha kab ya kitne, uske liye Number of Children Prediction tatha [Santan Yog Calculator](/calculators/free-santan-yog-calculator).',
+      'Sidhant samajhna ho — Nakshatra Guide mein sattais nakshatra khole gaye hain aur Planets in Astrology mein har graha ka swabhav. Bachche ki rashi ke liye [Rashi Calculator](/calculators/free-rashi-calculator).',
     ],
   },
 ];
@@ -750,15 +751,6 @@ const HUB_CALC: BnLink[] = [
 ];
 
 const HUB_LEARN: BnLink[] = [
-  { href: '/learn/nakshatra-guide', label: 'Nakshatra Guide', note: 'Sattais nakshatra' },
-  { href: '/learn/child-birth-prediction', label: 'Child Birth Prediction', note: 'Bachche se jude prashn' },
-  { href: '/learn/number-of-children-prediction', label: 'Number of Children Prediction', note: 'Alag prashn' },
-  { href: '/learn/planets-in-astrology', label: 'Planets in Astrology', note: 'Nakshatra swami ka swabhav' },
-  { href: '/blog/lucky-baby-name-letter-by-nakshatra', label: 'Lucky baby name letter', note: 'Poora lekh' },
-  { href: '/blog/lucky-baby-name-letter-by-nakshatra-hindi', label: 'नक्षत्र से नामाक्षर — हिंदी', note: 'Hindi mein' },
-  { href: '/blog/pushya-nakshatra-baby-birth', label: 'Pushya nakshatra', note: 'Sabse shubh maana jaata' },
-  { href: '/blog/rohini-nakshatra-baby-birth', label: 'Rohini nakshatra', note: 'Chandra ka nakshatra' },
-  { href: '/blog/anuradha-nakshatra-baby-birth', label: 'Anuradha nakshatra', note: 'Shani ka nakshatra' },
 ];
 
 function BnRich({ text, k }: { text: string; k: string }) {
@@ -1139,10 +1131,12 @@ export default function FreeBabyNameByNakshatraPage() {
                 <h3 className="mb-2 pb-1.5 text-sm font-bold border-b" style={{ color: '#e2e8f0', borderColor: 'rgba(212,175,55,0.25)' }}>Aur bhi free tools</h3>
                 <BnHub items={HUB_CALC} />
               </div>
+              {HUB_LEARN.length > 0 && (
               <div>
                 <h3 className="mb-2 pb-1.5 text-sm font-bold border-b" style={{ color: '#e2e8f0', borderColor: 'rgba(212,175,55,0.25)' }}>Padhne ke liye</h3>
                 <BnHub items={HUB_LEARN} />
               </div>
+              )}
             </div>
           </section>
 

@@ -1,4 +1,13 @@
 /* ═══════════════════════════════════════════════════════════════════════════
+   v10.7 — 12 December 2026 (evening) — more families off the site (approved by
+   Rohiit 12 Dec 2026): the 15 domain pages (/career …) and the 9
+   /calculators/free-should-i-wear-* pages answer 410 Gone, /astrologer-delhi
+   308s to /contact (middleware.ts v1.4) — none of them is emitted any more.
+   Only today's /rashifal/<date> was emitted already (older dates now 410).
+   Nothing else changed.
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ═══════════════════════════════════════════════════════════════════════════
    v10.6 — 12 December 2026 — FRESH START (approved by Rohiit 12 Dec 2026):
    city festival copies (/<city>/events/*, /hi/<city>/*) now answer 410 Gone
    (middleware.ts v1.3), so they are no longer emitted. Nothing else changed.
@@ -481,8 +490,8 @@ const STATIC_ROUTES = [
 // Adding a city here WITHOUT creating app/astrologer-{city}/page.tsx will emit
 // a 404 into the sitemap. Create the page first, then add the slug.
 // ─────────────────────────────────────────────────────────────────────────────
-const LOCAL_ROUTES = [
-  '/astrologer-delhi',
+const LOCAL_ROUTES: string[] = [
+  // v10.7 — '/astrologer-delhi' removed: it 308s to /contact (middleware.ts v1.4)
   // v10.4 — noida, gurgaon, ghaziabad now redirect to /astrologer-delhi (next.config.js v2.1)
 ];
 
@@ -532,15 +541,7 @@ const CALCULATORS = [
   'free-gemstone-calculator',
   // ── Gemstone Suitability ecosystem (v7.3) ──
   'free-gemstone-suitability-calculator',
-  'free-should-i-wear-neelam',
-  'free-should-i-wear-cats-eye',
-  'free-should-i-wear-pukhraj',
-  'free-should-i-wear-gomed',
-  'free-should-i-wear-moonga',
-  'free-should-i-wear-panna',
-  'free-should-i-wear-moti',
-  'free-should-i-wear-manik',
-  'free-should-i-wear-heera',
+  // v10.7 — the nine free-should-i-wear-* pages removed (410 Gone, middleware.ts v1.4)
   // ────────────────────────────────────────────
   'free-numerology-calculator',
   'free-baby-name-by-nakshatra',
@@ -1167,16 +1168,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }
 
   // ── 15 Pillar Domain Pages ─────────────────────────────────────────
-  const domainSlugs = await readDomainSlugs();
-  for (const d of domainSlugs) {
-    if (d.slug === 'digital-career') continue; // v10.4 — 308 -> /career
-    entries.push({
-      url: `${BASE}/${d.slug}`,
-      lastModified: latest(d.updatedAt) ?? codeMod('/[domain]'),
-      changeFrequency: 'monthly',
-      priority: 0.9,
-    });
-  }
+  // v10.7 — NOT emitted: all 15 answer 410 Gone (middleware.ts v1.4).
+  // readDomainSlugs() is kept for when Rohiit brings a reviewed one back.
 
   // ── WIN 1: Compatibility pages ─────────────────────────────────────
   //

@@ -2,7 +2,8 @@
 
 // ============================================================
 // File: app/calculators/free-child-birth-muhurat-calculator/page.tsx
-// Version: v1.10 (19 Oct 2026) — GSC 7-day queries: +2 H2 ('best-lagna': which lagna is best for child birth,
+// Version: v1.11 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+// (previous) Version: v1.10 (19 Oct 2026) — GSC 7-day queries: +2 H2 ('best-lagna': which lagna is best for child birth,
 //   'swati-nakshatra': Swati nakshatra for baby birth) + 2 FAQ. Form, API, paywall, Play billing unchanged.
 // (previous) Version: v1.9 (11 Oct 2026) — GOOGLE PLAY BILLING (sirf Play Store app mein)
 //   * Rohiit ke 11 Oct ke faisle: app ke andar ₹51 report Google Play se
@@ -333,7 +334,7 @@ const SECTIONS: MuhuratSection[] = [
     paras: [
       'Ye baat is poore page par sabse zaroori hai, isliye shuru mein hi likhi hai. **Delivery ki date aur surakshit samay sirf aapke doctor tay karte hain.** Ye calculator us faisle mein koi bhoomika nahi rakhta.',
       'Iska kaam sirf itna hai: **jo window doctor pehle hi de chuke hain, uske andar** sabse anukool samay dhoondhna. Agar doctor kehte hain subah 9 se dopahar 1 ke beech, to calculator un char ghanton ke andar hi dekhta hai — ek minute bahar nahi.',
-      'Aur ek baat saaf: **muhurat ke liye medical salah ke khilaf jaana Jyotish mein bhi galat maana gaya hai.** Shastra ka apna niyam hai ki jeevan-raksha sabse upar hai. Agar koi jyotishi kahe ki delivery aage-peeche karwa lijiye kisi yog ke liye, to wo salah shastra-sammat nahi hai. Ye antar [Doctor ki safe window vs Muhurat](/blog/doctor-safe-window-vs-child-birth-muhurat) mein vistaar se rakha gaya hai.',
+      'Aur ek baat saaf: **muhurat ke liye medical salah ke khilaf jaana Jyotish mein bhi galat maana gaya hai.** Shastra ka apna niyam hai ki jeevan-raksha sabse upar hai. Agar koi jyotishi kahe ki delivery aage-peeche karwa lijiye kisi yog ke liye, to wo salah shastra-sammat nahi hai. Ye antar Doctor ki safe window vs Muhurat mein vistaar se rakha gaya hai.',
     ],
   },
   {
@@ -342,7 +343,7 @@ const SECTIONS: MuhuratSection[] = [
     paras: [
       'Bahut se log ye page delivery se ek din pehle khol rahe hote hain, aur unke paas padhne ka waqt nahi hota. Unke liye seedha tarika: **kal ki date daalein, doctor ki batayi window daalein, shahar daalein, chala dein.** Result kuch hi second mein aa jaata hai.',
       'Result mein sabse upar sabse achha slot hota hai, uske neeche **kyun** — kaunsa Lagna, uska swami kis bhaav mein, nakshatra kaunsa, aathva bhaav saaf hai ya nahi. Neeche do-teen aur slot bhi milte hain, taaki agar pehla slot doctor ke liye vyavharik na ho to doosra vikalp saamne ho.',
-      'Ek chhoti par kaam ki baat: **result print ya screenshot kar ke rakh lein.** Hospital mein network aksar kamzor hota hai, aur us waqt page dobara khulne ka intezaar karna theek nahi. Jaldi mein padhne ke liye [Last-minute quick check](/blog/child-birth-muhurat-last-minute-quick-check) chhota page hai.',
+      'Ek chhoti par kaam ki baat: **result print ya screenshot kar ke rakh lein.** Hospital mein network aksar kamzor hota hai, aur us waqt page dobara khulne ka intezaar karna theek nahi. Jaldi mein padhne ke liye Last-minute quick check chhota page hai.',
     ],
   },
   {
@@ -360,7 +361,7 @@ const SECTIONS: MuhuratSection[] = [
     paras: [
       'Planned C-section wo sthiti hai jahan muhurat ka sabse zyada arth banta hai, kyunki yahan samay sach mein chuna ja sakta hai — doctor ki di hui seema ke andar.',
       'Yahan do cheezein sabse bhaari padti hain. **Lagna aur uska swami** — Lagna bachche ka shareer, swabhav aur jeevan-disha darshata hai, aur uska swami kendra ya trikona mein ho to bal milta hai. **Aathva bhaav** — us samay aathve bhaav mein koi kroor graha na ho, ye classical dhyan ki baat hai. Calculator dono ko alag-alag ginta hai aur reason mein likhta hai.',
-      'Aur ek vyavharik baat: **operation ka nishchit samay minute-bhar sateek nahi hota.** Doctor ka scheduled samay aage-peeche hota hai. Isliye calculator ek band (band-width) deta hai, ek minute nahi — taaki thodi der-sawer se poora chunav bekaar na ho jaaye. Vistaar se [Best muhurat for C-section](/blog/best-muhurat-for-c-section) aur Hindi mein [सी-सेक्शन का शुभ मुहूर्त](/blog/best-muhurat-for-c-section-hindi) mein.',
+      'Aur ek vyavharik baat: **operation ka nishchit samay minute-bhar sateek nahi hota.** Doctor ka scheduled samay aage-peeche hota hai. Isliye calculator ek band (band-width) deta hai, ek minute nahi — taaki thodi der-sawer se poora chunav bekaar na ho jaaye. Vistaar se Best muhurat for C-section aur Hindi mein सी-सेक्शन का शुभ मुहूर्त mein.',
     ],
   },
   {
@@ -369,7 +370,7 @@ const SECTIONS: MuhuratSection[] = [
     paras: [
       'Farak seedha hai: **normal delivery mein samay aapke haath mein nahi hota.** Labour apne samay par shuru hoti hai, isliye wahan muhurat chunne ka prashn hi nahi uthta.',
       'Aise mein ye page kis kaam ka hai? Do tarah se. Ek, agar doctor ne **induction** ki salah di hai to samay ek hadd tak chuna ja sakta hai. Do, janm ho jaane ke **baad** aap sateek samay daal kar dekh sakte hain ki bachche ka Lagna, nakshatra aur naamakshar kya bana — jo naamkaran ke liye seedha kaam aata hai.',
-      'Aur wo baat jo shastra mein bhi hai aur jise log bhool jaate hain: **jo samay prakriti ne chuna, wo bhi ek muhurat hi hai.** Natural delivery ke samay ko kamtar maanna kahin nahi likha. Dono ka antar [Normal delivery vs C-section muhurat](/blog/normal-delivery-vs-c-section-muhurat) mein rakha gaya hai.',
+      'Aur wo baat jo shastra mein bhi hai aur jise log bhool jaate hain: **jo samay prakriti ne chuna, wo bhi ek muhurat hi hai.** Natural delivery ke samay ko kamtar maanna kahin nahi likha. Dono ka antar Normal delivery vs C-section muhurat mein rakha gaya hai.',
     ],
   },
   {
@@ -378,7 +379,7 @@ const SECTIONS: MuhuratSection[] = [
     paras: [
       'IVF ke baad ki planned delivery ke liye tarika bilkul wahi hai jo C-section ka hai — doctor ki window, uske andar sabse achha slot. Koi alag niyam nahi.',
       'Par IVF ke saath ek doosra prashn bhi aata hai: **embryo transfer ka samay.** Ye alag cheez hai aur alag tarah se dekhi jaati hai — wahan panchma bhaav, Guru ki sthiti aur maa ke chart ki chal rahi dasha zyada mayne rakhti hai, kyunki prashn "janm kab" nahi balki "sthapana kab" hai.',
-      'Imandari se ek seema bhi bata deni chahiye: **IVF ki safalta chikitsiya kaarnon par nirbhar hai** — embryo ki gunvatta, hormonal sthiti, chikitsak ka anubhav. Muhurat inme se kisi ko nahi badalta. Jo dava aur samay dono ka wada kare, wo dar bech raha hai. Poora vishleshan [IVF delivery muhurat guide](/blog/ivf-delivery-muhurat-guide) mein.',
+      'Imandari se ek seema bhi bata deni chahiye: **IVF ki safalta chikitsiya kaarnon par nirbhar hai** — embryo ki gunvatta, hormonal sthiti, chikitsak ka anubhav. Muhurat inme se kisi ko nahi badalta. Jo dava aur samay dono ka wada kare, wo dar bech raha hai. Poora vishleshan IVF delivery muhurat guide mein.',
     ],
   },
   {
@@ -387,7 +388,7 @@ const SECTIONS: MuhuratSection[] = [
     paras: [
       'Ek muhurat ek cheez se nahi banta. Nau alag kaarak dekhe jaate hain, aur inme aapas mein tolmol hota hai — koi slot nakshatra mein shreshth ho sakta hai par Lagna mein kamzor.',
       '**(1) Lagna** — bachche ka shareer aur jeevan-disha. **(2) Lagna ka swami** — uska bhaav aur dignity. **(3) Lagna Nakshatra**. **(4) Chandra Nakshatra** — jisse naamakshar bhi nikalta hai. **(5) Tithi**. **(6) Vaar**. **(7) Yoga**. **(8) Karana**. **(9) Aathva bhaav** — usme koi kroor graha to nahi.',
-      'Inke alawa **Rahu Kaal, Yamaganda, Gulika aur Bhadra** ko alag se dekha jaata hai — ye "achha kitna hai" nahi balki "bachna chahiye ya nahi" waale khaane mein aate hain. Har kaarak alag se [9 factors explained](/blog/child-birth-muhurat-9-factors-explained) mein khola gaya hai, Hindi mein [9 कारक](/blog/child-birth-muhurat-9-factors-explained-hindi).',
+      'Inke alawa **Rahu Kaal, Yamaganda, Gulika aur Bhadra** ko alag se dekha jaata hai — ye "achha kitna hai" nahi balki "bachna chahiye ya nahi" waale khaane mein aate hain. Har kaarak alag se 9 factors explained mein khola gaya hai, Hindi mein 9 कारक.',
     ],
   },
   {
@@ -414,7 +415,7 @@ const SECTIONS: MuhuratSection[] = [
     paras: [
       'Haan — **Rohini ko janm ke liye shreshth nakshatron mein gina jaata hai**, aur ye is prashn ka seedha uttar hai.',
       'Uska swami **Chandra** hai aur devta **Brahma**. Classical granth ise saundarya, samriddhi, srijan aur sthirta se jodte hain. Ye **Gandmool nahi** hai, isliye Mool Shanti jaisi koi vidhi is nakshatra ke liye nahi kehni padti. Vrishabh rashi mein padne ke kaaran Chandra yahan uchch ke aas-paas hota hai, jo ise aur bal deta hai — aur yahi wajah hai ki Krishna janm ka nakshatra Rohini hai.',
-      'Par wahi seema yahan bhi lagu hai: **Rohini hone se slot apne aap achha nahi ho jaata.** Us samay ka Lagna, uske swami ki sthiti aur aathva bhaav bhi dekhne padte hain. Calculator ye teeno alag se ginta hai. Nakshatra-wise vistaar [Rohini nakshatra baby birth](/blog/rohini-nakshatra-baby-birth) aur Hindi mein [रोहिणी नक्षत्र](/blog/rohini-nakshatra-baby-birth-hindi) mein.',
+      'Par wahi seema yahan bhi lagu hai: **Rohini hone se slot apne aap achha nahi ho jaata.** Us samay ka Lagna, uske swami ki sthiti aur aathva bhaav bhi dekhne padte hain. Calculator ye teeno alag se ginta hai. Nakshatra-wise vistaar Rohini nakshatra baby birth aur Hindi mein रोहिणी नक्षत्र mein.',
     ],
   },
   {
@@ -423,7 +424,7 @@ const SECTIONS: MuhuratSection[] = [
     paras: [
       'Haan, **Anuradha bhi anukool nakshatron mein aata hai** — aur ye Rohini se thoda alag prakriti ka hai.',
       'Uska swami **Shani** hai aur devta **Mitra**. Isliye ise mitrata, nishtha, sangathan-kshamata aur lambe samay tak tik kar kaam karne se joda jaata hai. Shani ke prabhav ke kaaran yahan phal thoda der se aata hai par sthir rehta hai — jo bachche ke swabhav mein dheeraj ke roop mein dekha jaata hai. Ye bhi **Gandmool nahi** hai.',
-      'Anuradha mein janme bachche ka **naamakshar Na, Ni, Nu, Ne** mein se ek hota hai, pada ke anusaar. Calculator batata hai ki kaunsa pada chal raha hai aur usse kaunsa akshar banta hai. Vistaar se [Anuradha nakshatra baby birth](/blog/anuradha-nakshatra-baby-birth), Hindi mein [अनुराधा नक्षत्र](/blog/anuradha-nakshatra-baby-birth-hindi).',
+      'Anuradha mein janme bachche ka **naamakshar Na, Ni, Nu, Ne** mein se ek hota hai, pada ke anusaar. Calculator batata hai ki kaunsa pada chal raha hai aur usse kaunsa akshar banta hai. Vistaar se Anuradha nakshatra baby birth, Hindi mein अनुराधा नक्षत्र.',
     ],
   },
   {
@@ -432,16 +433,16 @@ const SECTIONS: MuhuratSection[] = [
     paras: [
       'Pushya ko granthon mein **nakshatron ka raja** kaha gaya hai, aur bachche ke janm ke liye ise prayah sabse upar rakha jaata hai.',
       'Swami **Shani**, devta **Brihaspati** — Shani ka anushasan aur Guru ka gyaan, dono ek saath. Karka rashi mein padne ke kaaran isme paalan-poshan ka bhaav bhi jud jaata hai. Yahi karan hai ki Pushya ko poshan, vidya aur samriddhi se joda jaata hai, aur isi liye kharidari se lekar naye kaam tak har cheez ke liye ise chuna jaata hai.',
-      'Ek vyavharik baat: **Pushya har 27 din mein ek baar hi aata hai** aur lagbhag ek din chalta hai. Aapki doctor-window mein wo aa hi jaaye, aisa zaroori nahi — aur na aana koi kami nahi hai. Uplabdh window mein jo sabse achha hai wahi sahi chunav hai. Aur padhein [Pushya nakshatra baby birth](/blog/pushya-nakshatra-baby-birth).',
+      'Ek vyavharik baat: **Pushya har 27 din mein ek baar hi aata hai** aur lagbhag ek din chalta hai. Aapki doctor-window mein wo aa hi jaaye, aisa zaroori nahi — aur na aana koi kami nahi hai. Uplabdh window mein jo sabse achha hai wahi sahi chunav hai. Aur padhein Pushya nakshatra baby birth.',
     ],
   },
   {
     id: 'hasta-revati',
     h2: 'Hasta aur Revati Nakshatra — dono anukool, par Revati mein ek shart',
     paras: [
-      '**Hasta** ka swami Chandra hai aur devta Savitar (Surya ka ek roop). Ise kaushal, hasth-kaushal aur kaary-kushalta se joda jaata hai — haath se kiye jaane wale nipun kaam iska kshetra hai. Ye Gandmool nahi hai aur janm ke liye poori tarah anukool maana gaya hai. Vistaar [Hasta nakshatra baby birth](/blog/hasta-nakshatra-baby-birth) mein.',
+      '**Hasta** ka swami Chandra hai aur devta Savitar (Surya ka ek roop). Ise kaushal, hasth-kaushal aur kaary-kushalta se joda jaata hai — haath se kiye jaane wale nipun kaam iska kshetra hai. Ye Gandmool nahi hai aur janm ke liye poori tarah anukool maana gaya hai. Vistaar Hasta nakshatra baby birth mein.',
       '**Revati** apne gun mein bahut shubh hai — swami Budh, devta Pushan, aur ise poornata, daya aur suraksha se joda jaata hai. Ye 27 nakshatron mein antim hai, isliye ise ek chakra ke poora hone ka sanket bhi maana jaata hai.',
-      'Par Revati ke saath ek shart hai: **ye Gandmool nakshatra hai.** Iska matlab ashubh nahi — iska matlab itna hai ki paramapara ke anusaar 27 din baad Mool Shanti vidhi ki jaati hai. Calculator ise flag kar deta hai taaki aap pehle se jaan lein aur baad mein koi aapko chaunka na sake. Aur padhein [Revati nakshatra baby birth](/blog/revati-nakshatra-baby-birth).',
+      'Par Revati ke saath ek shart hai: **ye Gandmool nakshatra hai.** Iska matlab ashubh nahi — iska matlab itna hai ki paramapara ke anusaar 27 din baad Mool Shanti vidhi ki jaati hai. Calculator ise flag kar deta hai taaki aap pehle se jaan lein aur baad mein koi aapko chaunka na sake. Aur padhein Revati nakshatra baby birth.',
     ],
   },
   {
@@ -475,7 +476,7 @@ const SECTIONS: MuhuratSection[] = [
     h2: 'Is Swati Nakshatra Good for Baby Birth?',
     paras: [
       'Yes — **Swati is on the list of favourable nakshatras for birth**, and it is not Gandmool, so no Mool Shanti is needed. Its lord is **Rahu** and its deity **Vayu**, the wind, which tradition links with independence, adaptability and skill in trade and movement. It falls in Tula rashi, where Venus rules the sign.',
-      'Children born in Swati get a **naamakshar from Ru, Re, Ro or Ta**, depending on the pada. As with every nakshatra, Swati alone does not make a slot good — the lagna, its lord and the 8th house are read with it. More on this nakshatra at [Swati nakshatra baby birth](/blog/swati-nakshatra-baby-birth), and in Hindi at [स्वाति नक्षत्र](/blog/swati-nakshatra-baby-birth-hindi).',
+      'Children born in Swati get a **naamakshar from Ru, Re, Ro or Ta**, depending on the pada. As with every nakshatra, Swati alone does not make a slot good — the lagna, its lord and the 8th house are read with it. More on this nakshatra at Swati nakshatra baby birth, and in Hindi at स्वाति नक्षत्र.',
     ],
   },
   {
@@ -520,7 +521,7 @@ const SECTIONS: MuhuratSection[] = [
     paras: [
       '**Chandra** mann aur poshan ka kaarak hai, aur muhurat mein uska sthaan do wajah se mayne rakhta hai. Ek, Chandra ka nakshatra hi **naamakshar** tay karta hai. Do, Chandra ki rashi bachche ki **Chandra Rashi** ban jaati hai, jo aage chal kar dasha aur gochar dono mein kaam aati hai.',
       '**Guru (Brihaspati)** ko **Putrakaraka** kaha gaya hai — santan ka kaarak. Muhurat mein Guru ki drishti Lagna par ya panchma bhaav par ho to use bahut anukool maana jaata hai, kyunki Guru ki drishti shastra mein sabse kalyankari maani gayi hai.',
-      'Ek vyavharik seema: **Guru ek rashi mein lagbhag ek saal rehta hai.** Iska matlab uski sthiti aapke chunav se nahi badlegi — wo us saal jaisi hai waisi hi rahegi. Isliye Guru is calculator mein ek sthir paristhiti hai, chunav ka aadhaar nahi. Guru aur santan ka poora sambandh [Jupiter, Putrakaraka aur santan](/blog/jupiter-putrakaraka-child-destiny-astrology) mein.',
+      'Ek vyavharik seema: **Guru ek rashi mein lagbhag ek saal rehta hai.** Iska matlab uski sthiti aapke chunav se nahi badlegi — wo us saal jaisi hai waisi hi rahegi. Isliye Guru is calculator mein ek sthir paristhiti hai, chunav ka aadhaar nahi. Guru aur santan ka poora sambandh Jupiter, Putrakaraka aur santan mein.',
     ],
   },
   {
@@ -529,7 +530,7 @@ const SECTIONS: MuhuratSection[] = [
     paras: [
       'Ye us cheez ka naam hai jo bahut se parivaar dhoondhte hain par jiska naam nahi jaante. **Har nakshatra ke char pada hote hain, aur har pada ka ek nirdharit shubh syllable hota hai.** Jis pada mein bachcha paida hota hai, uska akshar bachche ke naam ka pehla akshar maana jaata hai.',
       'Udaharan: **Pushya** ke char pada se **Hu, He, Ho, Da** aate hain. **Anuradha** se **Na, Ni, Nu, Ne**. **Rohini** se **O, Va, Vi, Vu**. Calculator har slot ke saath uska naamakshar dikha deta hai — matlab aap muhurat chunne ke saath hi naam ka akshar bhi jaan jaate hain.',
-      'Ek chhota par kaam ka nuqta: **nakshatra ka pada Chandra ki gati se badalta hai**, aur ek pada lagbhag ek ghanta chalta hai. Isliye ek hi nakshatra ke andar do slot alag naamakshar de sakte hain. Agar aapko koi vishesh akshar chahiye, to us hisaab se slot chuna ja sakta hai — bina baaki kaarkon se samjhaute ke. Poori soochi [Lucky baby name letter by nakshatra](/blog/lucky-baby-name-letter-by-nakshatra), Hindi mein [नक्षत्र से नामाक्षर](/blog/lucky-baby-name-letter-by-nakshatra-hindi).',
+      'Ek chhota par kaam ka nuqta: **nakshatra ka pada Chandra ki gati se badalta hai**, aur ek pada lagbhag ek ghanta chalta hai. Isliye ek hi nakshatra ke andar do slot alag naamakshar de sakte hain. Agar aapko koi vishesh akshar chahiye, to us hisaab se slot chuna ja sakta hai — bina baaki kaarkon se samjhaute ke. Poori soochi Lucky baby name letter by nakshatra, Hindi mein नक्षत्र से नामाक्षर.',
     ],
   },
   {
@@ -556,7 +557,7 @@ const SECTIONS: MuhuratSection[] = [
     paras: [
       'Ye prashn is page par bahut aata hai, par iska is calculator se koi sambandh nahi — aur do alag cheezon ko mila dena hi galtiyon ki jad hai.',
       '**Muhurat calculator** ek nishchit window mein sabse achha samay dhoondhta hai. **Santan-sankhya** maa ya pita ke apne chart se padhi jaati hai: **panchma bhaav aur uska swami, Saptamsa (D-7) — santan ka varga chart, aur Guru ki sthiti.** Ye teeno cheezein us kshan se nahi, janm-kundali se aati hain.',
-      'Agar aapka prashn wahi hai, to [Number of Children Prediction](/learn/number-of-children-prediction) aur [Child Birth Prediction](/learn/child-birth-prediction) uske liye bane hain, aur [Santan Yog Calculator](/calculators/free-santan-yog-calculator) muft hai. Santan mein der ke prashn par [संतान प्राप्ति में देरी](/blog/santan-prapti-mein-deri-astrology-upay) alag se likha gaya hai.',
+      'Agar aapka prashn wahi hai, to Number of Children Prediction aur Child Birth Prediction uske liye bane hain, aur [Santan Yog Calculator](/calculators/free-santan-yog-calculator) muft hai. Santan mein der ke prashn par [संतान प्राप्ति में देरी](/blog/santan-prapti-mein-deri-astrology-upay) alag se likha gaya hai.',
     ],
   },
   {
@@ -574,7 +575,7 @@ const SECTIONS: MuhuratSection[] = [
     paras: [
       'Ye prashn bhi is page par pahunchta hai, prayah tab jab kisi ne ye keh diya ho ki "aapki kundali mein pitra dosh hai, isliye santan mein badha hai".',
       'Shastriya sthiti itni hai: **Pitra Dosh purvajon se jude rin ka sanket maana jaata hai**, aur Surya se uska sambandh hone ke kaaran ise pita-paksh aur vansh se joda jaata hai. Isi kaaran santan ke prashn mein iski charcha hoti hai.',
-      'Santulit baat: **ye sanket badha ki maatra badha sakta hai, par akela kisi ki santan nahi rokta**, aur na hi ye janm-muhurat ke chunav mein koi bhoomika rakhta hai. Jo vyakti dosh ke naam par hazaron ki pooja maange, wo dar bech raha hai. Apni sthiti khud dekhni ho to [Pitra Dosh Calculator](/calculators/free-pitra-dosh-calculator) muft hai, aur santan se uska sambandh [Pitra dosh aur santan](/blog/pitra-dosh-childbirth) mein khola gaya hai.',
+      'Santulit baat: **ye sanket badha ki maatra badha sakta hai, par akela kisi ki santan nahi rokta**, aur na hi ye janm-muhurat ke chunav mein koi bhoomika rakhta hai. Jo vyakti dosh ke naam par hazaron ki pooja maange, wo dar bech raha hai. Apni sthiti khud dekhni ho to [Pitra Dosh Calculator](/calculators/free-pitra-dosh-calculator) muft hai, aur santan se uska sambandh Pitra dosh aur santan mein khola gaya hai.',
     ],
   },
   {
@@ -592,7 +593,7 @@ const SECTIONS: MuhuratSection[] = [
     paras: [
       '**Free mein** — aapki doctor-window ke **pehle ek ghante** ka sabse achha samay, uske saath Lagna, nakshatra, tithi, naamakshar aur us samay ke anukool aur saavdhani wale kaarak — har point ke saath uski wajah. Koi signup nahi, koi card nahi.',
       '**Paid report mein (₹51)** — aapki **poori doctor-window (4 ghante tak)** ka sabse achha samay, doctor ka samay aage-peeche ho jaaye to kaam aane wale **teen tak backup samay** (sab window ke andar), bachche ke liye sankshipt jeevan-vishleshan, naamakshar ke saath naam ke sujhaav, aur **10 vyaktigat upay**. Agar poori window mein bhi koi atyant shubh samay nahi banta, to report ye saaf-saaf likhti hai aur doctor se doosra surakshit samay poochhne ki salah deti hai.',
-      'Jo yahan jaanbujh kar nahi hai: koi countdown, koi "aapki kundali mein bhaari dosh hai" wali chetavni, koi jaldi machane wala tareeka. Agar slot saadharan hai to result saadharan hi likhega. Antar vistaar se [Free vs paid report](/blog/child-birth-muhurat-free-vs-paid-report) mein.',
+      'Jo yahan jaanbujh kar nahi hai: koi countdown, koi "aapki kundali mein bhaari dosh hai" wali chetavni, koi jaldi machane wala tareeka. Agar slot saadharan hai to result saadharan hi likhega. Antar vistaar se Free vs paid report mein.',
     ],
   },
   {
@@ -653,9 +654,9 @@ const SECTIONS: MuhuratSection[] = [
     id: 'aage-kya-padhein',
     h2: 'Aage kya padhein',
     paras: [
-      'Agar delivery **kal ya aaj** hai — [Last-minute quick check](/blog/child-birth-muhurat-last-minute-quick-check) sabse chhota aur seedha page hai, aur Hindi mein [तुरंत जांच](/blog/child-birth-muhurat-last-minute-quick-check-hindi).',
-      'Agar aap **method samajhna** chahte hain — [9 factors explained](/blog/child-birth-muhurat-9-factors-explained), [Doctor safe window vs muhurat](/blog/doctor-safe-window-vs-child-birth-muhurat) aur [Child birth muhurat FAQ](/blog/child-birth-muhurat-faq).',
-      'Agar prashn **bachche ke bhavishya** ka hai, muhurat ka nahi — [Child ki destiny aur bhavishya](/blog/childs-destiny-future-astrology), [Panchmesh aur bachche ki pratibha](/blog/fifth-lord-child-aptitude-astrology), [Saraswati yog aur shiksha](/blog/saraswati-yoga-child-education-astrology) aur [Dasha timing aur bachche ka vikas](/blog/dasha-timing-child-development-astrology). Nakshatra ka poora parichay [Nakshatra Guide](/learn/nakshatra-guide) mein hai.',
+      'Agar delivery **kal ya aaj** hai — Last-minute quick check sabse chhota aur seedha page hai, aur Hindi mein तुरंत जांच.',
+      'Agar aap **method samajhna** chahte hain — 9 factors explained, Doctor safe window vs muhurat aur Child birth muhurat FAQ.',
+      'Agar prashn **bachche ke bhavishya** ka hai, muhurat ka nahi — Child ki destiny aur bhavishya, Panchmesh aur bachche ki pratibha, Saraswati yog aur shiksha aur Dasha timing aur bachche ka vikas. Nakshatra ka poora parichay Nakshatra Guide mein hai.',
     ],
   },
 ];
@@ -663,27 +664,10 @@ const SECTIONS: MuhuratSection[] = [
 type MuhuratLink = { href: string; label: string; note: string };
 
 const HUB_HI: MuhuratLink[] = [
-  { href: '/blog/child-birth-muhurat-hindi', label: 'चाइल्ड बर्थ मुहूर्त — पूरी गाइड', note: 'शुरुआत यहाँ से' },
-  { href: '/blog/best-muhurat-for-c-section-hindi', label: 'सी-सेक्शन का शुभ मुहूर्त', note: 'नियोजित ऑपरेशन के लिए' },
-  { href: '/blog/child-birth-muhurat-9-factors-explained-hindi', label: '9 कारक — विस्तार से', note: 'तरीका समझने के लिए' },
-  { href: '/blog/doctor-safe-window-vs-child-birth-muhurat-hindi', label: 'डॉक्टर की विंडो vs मुहूर्त', note: 'क्रम क्या होना चाहिए' },
-  { href: '/blog/lucky-baby-name-letter-by-nakshatra-hindi', label: 'नक्षत्र से नामाक्षर', note: 'नाम का पहला अक्षर' },
-  { href: '/blog/rohini-nakshatra-baby-birth-hindi', label: 'रोहिणी नक्षत्र में जन्म', note: 'चंद्र का नक्षत्र' },
-  { href: '/blog/anuradha-nakshatra-baby-birth-hindi', label: 'अनुराधा नक्षत्र में जन्म', note: 'शनि का नक्षत्र' },
-  { href: '/blog/ivf-delivery-muhurat-guide-hindi', label: 'IVF डिलीवरी मुहूर्त', note: 'IVF के बाद की डिलीवरी' },
   { href: '/blog/santan-prapti-mein-deri-astrology-upay', label: 'संतान प्राप्ति में देरी', note: 'अलग प्रश्न, अलग चार्ट' },
 ];
 
 const HUB_EN: MuhuratLink[] = [
-  { href: '/blog/child-birth-muhurat', label: 'Child Birth Muhurat — full guide', note: 'Start here' },
-  { href: '/blog/best-muhurat-for-c-section', label: 'Best muhurat for C-section', note: 'Planned operation' },
-  { href: '/blog/normal-delivery-vs-c-section-muhurat', label: 'Normal delivery vs C-section', note: 'When choice exists' },
-  { href: '/blog/child-birth-muhurat-last-minute-quick-check', label: 'Last-minute quick check', note: 'Delivery is today' },
-  { href: '/blog/pushya-nakshatra-baby-birth', label: 'Pushya nakshatra', note: 'The most auspicious' },
-  { href: '/blog/hasta-nakshatra-baby-birth', label: 'Hasta nakshatra', note: 'Skill and dexterity' },
-  { href: '/blog/revati-nakshatra-baby-birth', label: 'Revati nakshatra', note: 'Auspicious, but Gandmool' },
-  { href: '/learn/number-of-children-prediction', label: 'Number of Children Prediction', note: 'A different question' },
-  { href: '/learn/nakshatra-guide', label: 'Nakshatra Guide', note: 'All 27, explained' },
 ];
 
 function MuhuratRich({ text, k }: { text: string; k: string }) {
@@ -1450,10 +1434,12 @@ export default function FreeChildBirthMuhuratPage() {
                 <h3 className="mb-2 pb-1.5 text-sm font-bold border-b" style={{ color: '#e2e8f0', borderColor: 'rgba(212,175,55,0.25)' }}>हिंदी में</h3>
                 <MuhuratHub items={HUB_HI} />
               </div>
+              {HUB_EN.length > 0 && (
               <div>
                 <h3 className="mb-2 pb-1.5 text-sm font-bold border-b" style={{ color: '#e2e8f0', borderColor: 'rgba(212,175,55,0.25)' }}>In English</h3>
                 <MuhuratHub items={HUB_EN} />
               </div>
+              )}
             </div>
           </section>
 

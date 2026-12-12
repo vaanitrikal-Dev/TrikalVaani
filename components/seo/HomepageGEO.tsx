@@ -3,7 +3,8 @@
  * TRIKAL VAANI — trikalvaani.com
  * Chief Vedic Architect: Rohiit Gupta
  * FILE: components/seo/HomepageGEO.tsx
- * Version: 2.5 (27 Sep 2026) — 27 Sep 2026 — delivery text sach kiya (CEO Option A): WhatsApp/Email auto-delivery ka koi system nahi hai, isliye 'PDF on/via WhatsApp + Email' → 'PDF download + WhatsApp share'.
+ * Version: 2.6 (12 Dec 2026) — Rohiit approved 12 Dec 2026: no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
+ * (previous) Version: 2.5 (27 Sep 2026) — 27 Sep 2026 — delivery text sach kiya (CEO Option A): WhatsApp/Email auto-delivery ka koi system nahi hai, isliye 'PDF on/via WhatsApp + Email' → 'PDF download + WhatsApp share'.
  * Version: 2.4 — GEO Element 3 extracted to DeepReadingsGrid (June 2026)
  * Date: 2026-06-27
  * 🔱 JAI MAA SHAKTI
@@ -158,7 +159,7 @@ export default function HomepageGEO() {
               </Link>
             </p>
             <p className="text-gray-500 text-xs mt-3">
-              Last updated: June 2026 · Verified by Rohiit Gupta · Powered by
+              Method by Rohiit Gupta · Powered by
               Swiss Ephemeris
             </p>
           </div>

@@ -2,7 +2,8 @@
 
 // ============================================================
 // File: app/calculators/free-weak-planet-finder/page.tsx
-// Version: 2.2 (19 Oct 2026) — competitor brand names removed from visible copy (Rohiit rule 18 Oct 2026). Content/logic otherwise unchanged.
+// Version: 2.3 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+// (previous) Version: 2.2 (19 Oct 2026) — competitor brand names removed from visible copy (Rohiit rule 18 Oct 2026). Content/logic otherwise unchanged.
 // (previous) Version: 2.1 (1 Oct 2026 — "📜 Granth ke Upay — BPHS 84" dabba (components/calculators/GranthUpayBox); upay heading "(Parashar)" -> "(Parampara)") (05 Sep 2026) — Free Weak Planet Finder
 // API: /api/calc/kundali (calcType: 'weak-planet')
 // Logic: weakest planet (Shadbala) → life areas + remedies to strengthen
@@ -274,7 +275,7 @@ const SECTIONS: WpSection[] = [
     paras: [
       '"Kamzor graha" ka arth wahi nahi hai jo zyadatar log samajhte hain. Kamzor ka matlab **ashubh nahi** hota, aur na hi iska matlab hai ki wo graha aapko nuksan pahunchayega.',
       'Shastriya arth ye hai: **wo graha apna phal poori taakat se dene mein saksham nahi hai.** Guru agar kamzor hai to gyaan, dhan aur santan ke kshetra mein cheezein dheere chalti hain — rukti nahi, dheere chalti hain. Yahi antar samajhna is poore page ka aadhaar hai.',
-      'Isi liye ye tool "bura graha" nahi dhoondhta. Wo dhoondhta hai ki **aapki kundali mein kis graha ko sahare ki zaroorat hai** — aur upay usi ke liye bante hain. Poora sidhant [Shadbala — planetary strength](/learn/shadbala-planetary-strength-vedic-astrology) mein khola gaya hai.',
+      'Isi liye ye tool "bura graha" nahi dhoondhta. Wo dhoondhta hai ki **aapki kundali mein kis graha ko sahare ki zaroorat hai** — aur upay usi ke liye bante hain. Poora sidhant Shadbala — planetary strength mein khola gaya hai.',
     ],
   },
   {
@@ -391,7 +392,7 @@ const SECTIONS: WpSection[] = [
     paras: [
       'Ye is vishay ki sabse mehngi galatfehmi hai, aur iske naam par sabse zyada upay beche jaate hain.',
       '**Neech (debilitation)** ek hi cheez par tikta hai — rashi. Har graha ki ek nishchit neech rashi hai: Surya ki Tula, Chandra ki Vrishchik, Mangal ki Karka, Budh ki Meen, Guru ki Makar, Shukra ki Kanya, Shani ki Mesh. Bas itna.',
-      '**Shadbala** chhe cheezein jodti hai, jinme rashi sirf ek hissa hai. Isliye **neech graha ki Shadbala achhi ho sakti hai** — agar use Dig Bala, Kala Bala aur Drik Bala mil rahe hon. Aur uske ulta, **uchch graha ki Shadbala kamzor ho sakti hai.** Jo koi sirf neech dekh kar "aapka graha kamzor hai, mehnga upay kijiye" kahe, wo aadhi jaankari par baat kar raha hai. Poora antar [Planetary dignity — exaltation aur debilitation](/learn/planetary-dignity-exaltation-debilitation) mein hai.',
+      '**Shadbala** chhe cheezein jodti hai, jinme rashi sirf ek hissa hai. Isliye **neech graha ki Shadbala achhi ho sakti hai** — agar use Dig Bala, Kala Bala aur Drik Bala mil rahe hon. Aur uske ulta, **uchch graha ki Shadbala kamzor ho sakti hai.** Jo koi sirf neech dekh kar "aapka graha kamzor hai, mehnga upay kijiye" kahe, wo aadhi jaankari par baat kar raha hai. Poora antar Planetary dignity — exaltation aur debilitation mein hai.',
     ],
   },
   {
@@ -400,7 +401,7 @@ const SECTIONS: WpSection[] = [
     paras: [
       'Neech ki baat ho to Neech Bhang ka zikr zaroori hai, kyunki ye bahut si kundaliyon mein hota hai aur bataya kam jaata hai.',
       '**Neech Bhang** tab banta hai jab neech graha ka dosh kisi niyam se radd ho jaata hai — jaise us neech rashi ka swami kendra mein ho, ya neech graha swayam kendra mein ho, ya us rashi ka uchch graha kendra mein baitha ho. Shastra kehta hai aisa vyakti neeche se uth kar ooncha pad paata hai, aur wahi chadhai uski pehchaan ban jaati hai.',
-      'Shadbala ke sandarbh mein iska matlab ye hai: **neech dekh kar ghabrana nahi chahiye jab tak Neech Bhang ki jaanch na ho jaaye.** Ye calculator bal ki sankhya deta hai, jisme ye sthitiyaan pehle se ghul chuki hoti hain. Vistaar se [Neech Bhang Raj Yoga](/learn/neech-bhang-raj-yoga) mein.',
+      'Shadbala ke sandarbh mein iska matlab ye hai: **neech dekh kar ghabrana nahi chahiye jab tak Neech Bhang ki jaanch na ho jaaye.** Ye calculator bal ki sankhya deta hai, jisme ye sthitiyaan pehle se ghul chuki hoti hain. Vistaar se Neech Bhang Raj Yoga mein.',
     ],
   },
   {
@@ -418,7 +419,7 @@ const SECTIONS: WpSection[] = [
     paras: [
       'Kamzor graha ka arth tabhi banta hai jab pata ho ki wo graha **kya** chalata hai. Classical kaarakattva ye hain.',
       '**Surya** — aatma, pita, pad, sarkar, aatmvishwas, swasthya. **Chandra** — mann, maa, bhavnaayein, neend, poshan. **Mangal** — urja, saahas, bhai, sampatti, shalya. **Budh** — buddhi, sanvaad, vyapaar, ganana, tvacha. **Guru** — gyaan, dhan, santan, guru, dharm. **Shukra** — sambandh, kala, sukh, jeevansaathi, vaahan. **Shani** — sewa, anushasan, aayu, dheeraj, karm.',
-      'Ek zaroori sudhar: **graha ka kaarakattva aur uska bhaav-swamitva alag cheezein hain.** Shukra sabke liye sambandh ka kaarak hai, par aapki kundali mein wo kis bhaav ka swami hai — ye lagna par nirbhar karta hai. Result dono ko alag-alag dikhata hai. Har graha ka vistaar [Planets in Astrology](/learn/planets-in-astrology) mein hai.',
+      'Ek zaroori sudhar: **graha ka kaarakattva aur uska bhaav-swamitva alag cheezein hain.** Shukra sabke liye sambandh ka kaarak hai, par aapki kundali mein wo kis bhaav ka swami hai — ye lagna par nirbhar karta hai. Result dono ko alag-alag dikhata hai. Har graha ka vistaar Planets in Astrology mein hai.',
     ],
   },
   {
@@ -472,7 +473,7 @@ const SECTIONS: WpSection[] = [
     paras: [
       'Ye sabse zaroori chetavni hai jo is page par ho sakti hai, aur zyadatar jagah ye nahi milti.',
       'Aam salah hai: "graha kamzor hai to uska ratna pehan lo." **Ye adhoora aur kabhi-kabhi nuksandeh hai.** Ratna graha ki urja badhata hai. Agar wo graha aapke lagna ke liye **marak (6, 8, 12 ka swami)** ya **badhak** hai, to uski urja badhana samasya ko badhana hai, ghatana nahi.',
-      'Isi liye ratna ka faisla **bal se nahi, bhaav-swamitva se** hota hai. Pehle dekha jaata hai ki graha aapke lagna ke liye shubh hai ya nahi; balvardhan uske baad ki baat hai. Apne lagna ke hisaab se jaanchne ke liye [Gemstone Suitability Calculator](/calculators/free-gemstone-suitability-calculator) free hai, aur pehanne ki vidhi [How to wear a gemstone](/learn/how-to-wear-gemstone-vedic) mein.',
+      'Isi liye ratna ka faisla **bal se nahi, bhaav-swamitva se** hota hai. Pehle dekha jaata hai ki graha aapke lagna ke liye shubh hai ya nahi; balvardhan uske baad ki baat hai. Apne lagna ke hisaab se jaanchne ke liye [Gemstone Suitability Calculator](/calculators/free-gemstone-suitability-calculator) free hai, aur pehanne ki vidhi How to wear a gemstone mein.',
     ],
   },
   {
@@ -481,7 +482,7 @@ const SECTIONS: WpSection[] = [
     paras: [
       'Shadbala batati hai **kya**; dasha batati hai **kab**. Dono ko alag rakhna zaroori hai, warna nishkarsh galat nikalta hai.',
       'Ek kamzor graha poore jeevan bhar barabar mehsoos nahi hota. Uska asar sabse zyada tab dikhta hai jab **uski Mahadasha ya Antardasha chal rahi ho.** Kamzor Shani ki 19 saal ki Mahadasha wahi baat nahi hai jo kisi doosri dasha mein baitha kamzor Shani hai.',
-      'Iska ek sakaratmak pehlu bhi hai: **agar kamzor graha ki dasha abhi nahi chal rahi, to us kshetra mein abhi zyada dabav nahi hoga** — aur upay ke liye yahi sabse achha samay hai, kyunki taiyari pehle ho jaati hai. Apni chal rahi dasha [Dasha Calculator](/calculators/free-dasha-calculator) se dekhiye; sidhant [Mahadasha explained](/learn/mahadasha-explained) mein.',
+      'Iska ek sakaratmak pehlu bhi hai: **agar kamzor graha ki dasha abhi nahi chal rahi, to us kshetra mein abhi zyada dabav nahi hoga** — aur upay ke liye yahi sabse achha samay hai, kyunki taiyari pehle ho jaati hai. Apni chal rahi dasha [Dasha Calculator](/calculators/free-dasha-calculator) se dekhiye; sidhant Mahadasha explained mein.',
     ],
   },
   {
@@ -562,7 +563,7 @@ const SECTIONS: WpSection[] = [
     paras: [
       'Maa-baap ye prashn le kar aate hain aur prayah chintit hote hain, isliye jawab santulit hona chahiye.',
       'Pehli baat: **har bachche ki kundali mein koi na koi graha sabse kamzor hoga** — ye kram hai, dosh nahi. Doosri baat: chhote bachchon par bhaari upay — lambe vrat, mehnge ratna, kathin anushthan — shastra mein kahin nahi kahe gaye. Bachche ke liye upay saral hote hain: us graha ke din daan, ghar mein mantra, aur bas.',
-      'Aur teesri baat, jo shayad sabse zaroori hai: **kamzor graha bachche ki kshamta ki seema nahi hai.** Shiksha, mahaul, poshan aur maa-baap ka samay — inka asar kisi bhi graha se zyada hai. Kundali pravritti dikhati hai, seema nahi. Bachche se jude prashnon ke liye [Child Birth Prediction](/learn/child-birth-prediction) alag se hai.',
+      'Aur teesri baat, jo shayad sabse zaroori hai: **kamzor graha bachche ki kshamta ki seema nahi hai.** Shiksha, mahaul, poshan aur maa-baap ka samay — inka asar kisi bhi graha se zyada hai. Kundali pravritti dikhati hai, seema nahi. Bachche se jude prashnon ke liye Child Birth Prediction alag se hai.',
     ],
   },
   {
@@ -578,9 +579,9 @@ const SECTIONS: WpSection[] = [
     id: 'aage-kya',
     h2: 'Aage kya padhein',
     paras: [
-      'Sidhant samajhna ho to — [Shadbala: planetary strength](/learn/shadbala-planetary-strength-vedic-astrology), [Planets in Astrology](/learn/planets-in-astrology) aur [Planetary dignity](/learn/planetary-dignity-exaltation-debilitation). Hindi mein [कुंडली में षड्बल और ग्रह बल](/blog/kundali-mein-shadbala-grah-bal-hindi).',
+      'Sidhant samajhna ho to — Shadbala: planetary strength, Planets in Astrology aur Planetary dignity. Hindi mein कुंडली में षड्बल और ग्रह बल.',
       'Doosre kon se maap dekhne hain — bhaav ka bal [Kundali Strength Calculator](/calculators/free-kundali-strength-calculator) se, graha-wise vibhajan [Graha Bal Calculator](/calculators/free-graha-bal-calculator) se, lagna ka bal [Lagna Bal Calculator](/calculators/free-lagna-bal-calculator) se, aur chal rahi dasha [Dasha Calculator](/calculators/free-dasha-calculator) se.',
-      'Kamzori kisi khaas kshetra mein mehsoos ho rahi ho to — [Sade Sati Calculator](/calculators/free-sade-sati-calculator), [Manglik Dosh Calculator](/calculators/free-manglik-dosh-calculator), [Pitra Dosh Calculator](/calculators/free-pitra-dosh-calculator) aur [Kaal Sarp Dosh Calculator](/calculators/free-kaal-sarp-dosh-calculator) — sab free hain. Yog ke liye [Raj Yoga](/learn/raj-yoga) aur [Vipreet Raj Yoga](/learn/vipreet-raj-yoga).',
+      'Kamzori kisi khaas kshetra mein mehsoos ho rahi ho to — [Sade Sati Calculator](/calculators/free-sade-sati-calculator), [Manglik Dosh Calculator](/calculators/free-manglik-dosh-calculator), [Pitra Dosh Calculator](/calculators/free-pitra-dosh-calculator) aur [Kaal Sarp Dosh Calculator](/calculators/free-kaal-sarp-dosh-calculator) — sab free hain. Yog ke liye Raj Yoga aur Vipreet Raj Yoga.',
     ],
   },
 ];
@@ -588,15 +589,6 @@ const SECTIONS: WpSection[] = [
 type WpLink = { href: string; label: string; note: string };
 
 const HUB_LEARN: WpLink[] = [
-  { href: '/learn/shadbala-planetary-strength-vedic-astrology', label: 'Shadbala — planetary strength', note: 'Poora sidhant' },
-  { href: '/learn/planets-in-astrology', label: 'Planets in Astrology', note: 'Har graha ka kaarakattva' },
-  { href: '/learn/planetary-dignity-exaltation-debilitation', label: 'Dignity — uchch aur neech', note: 'Neech vs kamzor' },
-  { href: '/learn/neech-bhang-raj-yoga', label: 'Neech Bhang Raj Yoga', note: 'Jab neech ka dosh kat jaaye' },
-  { href: '/learn/mahadasha-explained', label: 'Mahadasha explained', note: 'Asar kab dikhega' },
-  { href: '/learn/raj-yoga', label: 'Raj Yoga', note: 'Bal aur yog ka antar' },
-  { href: '/learn/vipreet-raj-yoga', label: 'Vipreet Raj Yoga', note: '6, 8, 12 se banta yog' },
-  { href: '/learn/how-to-wear-gemstone-vedic', label: 'Ratna pehanne ki vidhi', note: 'Faisle ke baad' },
-  { href: '/blog/kundali-mein-shadbala-grah-bal-hindi', label: 'षड्बल और ग्रह बल — हिंदी में', note: 'Hindi mein poora lekh' },
 ];
 
 const HUB_CALC: WpLink[] = [
@@ -1077,10 +1069,12 @@ export default function FreeWeakPlanetFinderPage() {
               Shadbala ke baad agla kadam prayah do mein se ek hota hai — sidhant samajhna, ya doosra maap dekhna. Dono neeche hain, sab free.
             </p>
             <div className="grid gap-6 md:grid-cols-2">
+              {HUB_LEARN.length > 0 && (
               <div>
                 <h3 className="mb-2 pb-1.5 text-sm font-bold border-b" style={{ color: '#e2e8f0', borderColor: 'rgba(212,175,55,0.25)' }}>Sidhant samjhiye</h3>
                 <WpHub items={HUB_LEARN} />
               </div>
+              )}
               <div>
                 <h3 className="mb-2 pb-1.5 text-sm font-bold border-b" style={{ color: '#e2e8f0', borderColor: 'rgba(212,175,55,0.25)' }}>Aur bhi free calculators</h3>
                 <WpHub items={HUB_CALC} />

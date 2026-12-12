@@ -2,7 +2,8 @@
 
 // ============================================================
 // File: app/calculators/free-pitra-dosh-calculator/page.tsx
-// Version: v2.5 (15 Nov 2026) — Radar 14 Nov (report 15): +0 H2 (every report intent already has an H2),
+// Version: v2.6 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden; no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
+// (previous) Version: v2.5 (15 Nov 2026) — Radar 14 Nov (report 15): +0 H2 (every report intent already has an H2),
 //   +3 FAQ (पितृ दोष कब खत्म होता है, How long does Pitra Dosh last, Pitra Dosh symptoms EN). No new verse.
 // (previous) Version: v2.4 (07 Nov 2026) — Radar 31 Oct + 7 Nov: +2 H2 (14 types calculator — what it actually checks,
 //   with BPHS 11.10/11.11 9th = bhagya/dharma, father = 10th; Pitra Dosh puja at home, EN), +2 FAQ.
@@ -75,6 +76,7 @@ import Link from 'next/link';
 import SiteNav from '@/components/layout/SiteNav';
 import { buildCalcJsonLd } from '@/lib/seo/calcJsonLd';
 
+import { isPublicBlog } from '@/lib/public-blog'; // 12 Dec 2026 — no links to 404 blog pages
 const GOLD = '#D4AF37';
 const GOLD_RGBA = (a: number) => `rgba(212,175,55,${a})`;
 
@@ -311,7 +313,7 @@ const PILLAR: PillarSection[] = [
     h2: "Pitra Dosh Calculator by Date of Birth — Free Online Check",
     paras: [
       "The calculator above checks Pitra Dosh from your **date, exact time and place of birth** — free, with no signup. It builds your chart with Swiss Ephemeris (Lahiri ayanamsa) and tests the four classical conditions: **Rahu or Ketu with the Sun**, **Saturn with or aspecting the Sun**, **Rahu, Ketu or Saturn in the 9th house**, and **their aspect on the 9th house**. You get a Yes/No verdict, the severity, the reason it formed, likely signs and three free tarpan-based remedies.",
-      "Why the birth time matters so much here: the 9th house — the house of ancestors — comes from the Lagna, and a 15-minute error can rotate every house and flip the answer. Take the time from a hospital record or birth certificate. If the result is \"No\", no Pitra Dosh puja is needed at all — and that alone saves most people the money they were about to spend. Common questions about the result are answered in [Pitra Dosh Myths vs Facts](/blog/pitra-dosh-myths-facts).",
+      "Why the birth time matters so much here: the 9th house — the house of ancestors — comes from the Lagna, and a 15-minute error can rotate every house and flip the answer. Take the time from a hospital record or birth certificate. If the result is \"No\", no Pitra Dosh puja is needed at all — and that alone saves most people the money they were about to spend. Common questions about the result are answered in Pitra Dosh Myths vs Facts.",
     ],
   },
   {
@@ -319,7 +321,7 @@ const PILLAR: PillarSection[] = [
     h2: 'पितृ दोष कैलकुलेटर — कुंडली से कैसे पता करें कि पितृ दोष लगा है?',
     paras: [
       'पक्का पता **कुंडली से** चलता है, लक्षणों से नहीं। कुंडली में चार बातें देखी जाती हैं: **सूर्य के साथ राहु या केतु** (ग्रहण-सम योग), **सूर्य पर शनि** का प्रभाव, **नवम भाव (पितृ स्थान) में राहु, केतु या शनि**, और **नवम भाव पर इनकी दृष्टि**। इनमें से एक भी हो तो पितृ दोष माना जाता है — और कितना भारी है, यह साथ बैठे शुभ ग्रह और चल रही दशा तय करते हैं।',
-      'खुद देखना हो तो पहले [मुफ्त कुंडली](/calculators/free-janam-kundali-calculator) बनाइए और सूर्य व नवम भाव देखिए; पर सबसे तेज़ तरीका ऊपर वाला कैलकुलेटर है, जो यही चारों शर्तें डिग्री और दृष्टि सहित जाँचकर हाँ/ना देता है। सिर्फ़ "बार-बार रुकावट" या "सपने में पूर्वज" देखकर पितृ दोष मान लेना सबसे आम गलती है — ये लक्षण [साढ़ेसाती](/calculators/free-sade-sati-calculator) या कमज़ोर दशा से भी आते हैं। लक्षणों की ईमानदार सूची [पितृ दोष के 10 लक्षण](/blog/signs-of-pitra-dosh-hindi) में है।',
+      'खुद देखना हो तो पहले [मुफ्त कुंडली](/calculators/free-janam-kundali-calculator) बनाइए और सूर्य व नवम भाव देखिए; पर सबसे तेज़ तरीका ऊपर वाला कैलकुलेटर है, जो यही चारों शर्तें डिग्री और दृष्टि सहित जाँचकर हाँ/ना देता है। सिर्फ़ "बार-बार रुकावट" या "सपने में पूर्वज" देखकर पितृ दोष मान लेना सबसे आम गलती है — ये लक्षण [साढ़ेसाती](/calculators/free-sade-sati-calculator) या कमज़ोर दशा से भी आते हैं। लक्षणों की ईमानदार सूची पितृ दोष के 10 लक्षण में है।',
     ],
   },
   {
@@ -327,8 +329,8 @@ const PILLAR: PillarSection[] = [
     h2: 'घातक पितृ दोष — क्या ऐसा कुछ सचमुच होता है?',
     paras: [
       'सीधा जवाब: **शास्त्र में "घातक पितृ दोष" नाम की कोई श्रेणी नहीं है।** यह शब्द इंटरनेट पर बना है, और लगभग हमेशा किसी महँगी पूजा से ठीक पहले इस्तेमाल होता है। पितृ दोष अपने आप में घातक नहीं होता — यह एक कर्मिक पैटर्न है, दंड नहीं।',
-      'फिर भी कुछ स्थितियाँ व्यवहार में ज्यादा भारी पड़ती हैं, और उन्हें साफ नाम देना उचित है: जब **सूर्य पर राहु और शनि दोनों** का प्रभाव हो; जब दोष **नवम भाव में ही** बने, यानी [पितृ स्थान पर सीधा](/blog/pitra-dosh-in-9th-house-hindi); और जब साथ में **राहु या शनि की महादशा** चल रही हो। तीनों एक साथ हों तो असर लगातार महसूस होता है — पर तब भी यह "घातक" नहीं, बस सक्रिय है।',
-      'जो असल में मायने रखता है वह तीव्रता है, नाम नहीं। ऊपर वाला कैलकुलेटर severity भी बताता है, और चल रही दशा [मुफ्त दशा कैलकुलेटर](/calculators/free-dasha-calculator) से देखी जा सकती है। जो ज्योतिषी पहले "घातक" कहकर डराए और फिर तुरंत लाख रुपये की पूजा बताए, वह शास्त्र नहीं, स्क्रिप्ट पढ़ रहा है — यही बात [पितृ दोष मिथक बनाम तथ्य](/blog/pitra-dosh-myths-facts-hindi) में प्रमाण सहित लिखी है।',
+      'फिर भी कुछ स्थितियाँ व्यवहार में ज्यादा भारी पड़ती हैं, और उन्हें साफ नाम देना उचित है: जब **सूर्य पर राहु और शनि दोनों** का प्रभाव हो; जब दोष **नवम भाव में ही** बने, यानी पितृ स्थान पर सीधा; और जब साथ में **राहु या शनि की महादशा** चल रही हो। तीनों एक साथ हों तो असर लगातार महसूस होता है — पर तब भी यह "घातक" नहीं, बस सक्रिय है।',
+      'जो असल में मायने रखता है वह तीव्रता है, नाम नहीं। ऊपर वाला कैलकुलेटर severity भी बताता है, और चल रही दशा [मुफ्त दशा कैलकुलेटर](/calculators/free-dasha-calculator) से देखी जा सकती है। जो ज्योतिषी पहले "घातक" कहकर डराए और फिर तुरंत लाख रुपये की पूजा बताए, वह शास्त्र नहीं, स्क्रिप्ट पढ़ रहा है — यही बात पितृ दोष मिथक बनाम तथ्य में प्रमाण सहित लिखी है।',
     ],
   },
   {
@@ -336,8 +338,8 @@ const PILLAR: PillarSection[] = [
     h2: 'पितृ दोष के प्रकार — वर्गीकरण कैसे होता है',
     paras: [
       'यहाँ एक ईमानदार बात पहले: **शास्त्र में पितृ दोष के प्रकारों की कोई निश्चित गिनी-गिनाई सूची नहीं है।** आपको इंटरनेट पर "14 प्रकार", "7 प्रकार", "12 प्रकार" — सब मिलेंगे, और हर सूची अलग होगी, क्योंकि वे किसी एक ग्रंथ से नहीं आतीं। इसलिए हम कोई मनगढ़ंत संख्या नहीं देंगे।',
-      'जो सचमुच शास्त्रीय है वह वर्गीकरण के **तीन आधार** हैं। पहला, **कौन सा ग्रह पीड़ा दे रहा है** — राहु, केतु या शनि, और हर एक का असर अलग होता है। दूसरा, **दोष किस भाव में बन रहा है** — नवम भाव का पितृ दोष और पंचम भाव का पितृ दोष एक जैसे बिल्कुल नहीं होते। तीसरा, **कर्मिक कारण** — पितृ ऋण, अधूरा श्राद्ध, या वंश में कोई अकाल मृत्यु; यह [पितृ दोष बनाम पितृ ऋण](/blog/pitra-dosh-vs-pitru-rin-hindi) में अलग से समझाया गया है।',
-      'नीचे दी गई दोनों तालिकाएँ यही दो आधार खोलती हैं — ग्रह के अनुसार और भाव के अनुसार। पूरा वर्गीकरण एक साथ पढ़ना हो तो [पितृ दोष के प्रकार](/blog/types-of-pitra-dosh-hindi) देखिए।',
+      'जो सचमुच शास्त्रीय है वह वर्गीकरण के **तीन आधार** हैं। पहला, **कौन सा ग्रह पीड़ा दे रहा है** — राहु, केतु या शनि, और हर एक का असर अलग होता है। दूसरा, **दोष किस भाव में बन रहा है** — नवम भाव का पितृ दोष और पंचम भाव का पितृ दोष एक जैसे बिल्कुल नहीं होते। तीसरा, **कर्मिक कारण** — पितृ ऋण, अधूरा श्राद्ध, या वंश में कोई अकाल मृत्यु; यह पितृ दोष बनाम पितृ ऋण में अलग से समझाया गया है।',
+      'नीचे दी गई दोनों तालिकाएँ यही दो आधार खोलती हैं — ग्रह के अनुसार और भाव के अनुसार। पूरा वर्गीकरण एक साथ पढ़ना हो तो पितृ दोष के प्रकार देखिए।',
     ],
   },
   {
@@ -353,15 +355,15 @@ const PILLAR: PillarSection[] = [
     h2: "14 Types of Pitra Dosh Calculator — What This Calculator Actually Checks",
     paras: [
       "No calculator can honestly sort you into one of 14 types, because the classical texts give no list of fourteen. The nearest real count is in **Brihat Parashara Hora Shastra, adhyaya 83**, which names eight shaaps behind obstacles to children — pitri shaap is only one of them, and the same chapter gives a remedy after each. What the calculator above actually checks is four conditions: **Rahu or Ketu with the Sun**, **Saturn with or aspecting the Sun**, **Rahu, Ketu or Saturn in the 9th house (bhagya and dharma)**, and **their aspect on the 9th house**.",
-      "One point the 14-type lists get wrong: in BPHS (adhyaya 11, shlok 11) the father himself is judged from the **10th house (kaam aur pehchaan)** — **राज्यं चाकाशंवृत्तिं च मानं चैव पितुस्तथा** — while shlok 10 gives the 9th as bhagya, dharma and pilgrimage: **भाग्यं श्यालं च धर्मं च**. So a 9th-house affliction speaks of fortune and dharma, not a verdict on your father. A \"No\" means no puja is needed; a \"Yes\" is a pattern you can work with through free Amavasya tarpan. How to read each part of the result is in [Pitra Dosh Calculator Check](/blog/pitra-dosh-calculator-check), and the Hindi classification guide is [पितृ दोष के प्रकार](/blog/types-of-pitra-dosh-hindi).",
+      "One point the 14-type lists get wrong: in BPHS (adhyaya 11, shlok 11) the father himself is judged from the **10th house (kaam aur pehchaan)** — **राज्यं चाकाशंवृत्तिं च मानं चैव पितुस्तथा** — while shlok 10 gives the 9th as bhagya, dharma and pilgrimage: **भाग्यं श्यालं च धर्मं च**. So a 9th-house affliction speaks of fortune and dharma, not a verdict on your father. A \"No\" means no puja is needed; a \"Yes\" is a pattern you can work with through free Amavasya tarpan. How to read each part of the result is in Pitra Dosh Calculator Check, and the Hindi classification guide is पितृ दोष के प्रकार.",
     ],
   },
   {
     id: 'bphs-pitri-shaap',
     h2: 'बृहत पाराशर होरा शास्त्र में पितृ शाप — ग्रंथ असल में क्या कहता है',
     paras: [
-      'जो लोग "14 प्रकार" खोजते हैं, उनके लिए ग्रंथ की असली गिनती यह है: **बृहत पाराशर होरा शास्त्र (अध्याय 83)** संतान में बाधा के योग बताते हुए आठ तरह के शाप गिनाता है — सर्प, पितृ, मातृ, भ्रातृ, मातुल, ब्रह्म, पत्नी और प्रेत शाप। पितृ शाप उनमें से एक है, और उसके योग मुख्यतः **सूर्य और पंचम भाव (संतान और शिक्षा)** से बनते हैं — जैसे श्लोक 20 में पंचम भाव में नीच सूर्य, शनि के नवांश में, जिसके दोनों ओर पाप ग्रह हों। यह संतान से जुड़ा प्रसंग है, पूरे जीवन का फैसला नहीं, और कोई एक योग अकेले कुछ तय नहीं करता। पंचम भाव का विस्तार [पंचम भाव में पितृ दोष](/blog/pitra-dosh-in-5th-house-hindi) में है।',
-      'और सबसे जरूरी बात ग्रंथ खुद कहता है: अपने बताए दान-उपायों के बाद श्लोक 32 में लिखा है "पितुः शापान्मुच्यते नाऽत्र संशयः" — यानी पिता के शाप से मुक्ति मिलती है, इसमें संदेह नहीं। घर पर करने लायक सरल उपाय यह है: **क्या:** काले तिल मिले जल से तर्पण। **कब:** हर अमावस्या, सुबह स्नान के बाद। **कितने का:** ₹10–20। **कितने दिन:** 12 अमावस्या (एक वर्ष)। **आपके लिए क्यों:** इसी अध्याय के श्लोक 95-96 ("कर्मलोपे पितृणां") में पितरों के लिए किए जाने वाले कर्म छूटने को प्रेत शाप से संतान-बाधा का कारण बताया गया है; तर्पण वही छूटा हुआ कर्म है, जिसे आप घर पर नियम से कर सकते हैं। संतान की चिंता हो तो पहले डॉक्टर, फिर [पितृ दोष व संतान](/blog/pitra-dosh-childbirth-hindi) पढ़िए।',
+      'जो लोग "14 प्रकार" खोजते हैं, उनके लिए ग्रंथ की असली गिनती यह है: **बृहत पाराशर होरा शास्त्र (अध्याय 83)** संतान में बाधा के योग बताते हुए आठ तरह के शाप गिनाता है — सर्प, पितृ, मातृ, भ्रातृ, मातुल, ब्रह्म, पत्नी और प्रेत शाप। पितृ शाप उनमें से एक है, और उसके योग मुख्यतः **सूर्य और पंचम भाव (संतान और शिक्षा)** से बनते हैं — जैसे श्लोक 20 में पंचम भाव में नीच सूर्य, शनि के नवांश में, जिसके दोनों ओर पाप ग्रह हों। यह संतान से जुड़ा प्रसंग है, पूरे जीवन का फैसला नहीं, और कोई एक योग अकेले कुछ तय नहीं करता। पंचम भाव का विस्तार पंचम भाव में पितृ दोष में है।',
+      'और सबसे जरूरी बात ग्रंथ खुद कहता है: अपने बताए दान-उपायों के बाद श्लोक 32 में लिखा है "पितुः शापान्मुच्यते नाऽत्र संशयः" — यानी पिता के शाप से मुक्ति मिलती है, इसमें संदेह नहीं। घर पर करने लायक सरल उपाय यह है: **क्या:** काले तिल मिले जल से तर्पण। **कब:** हर अमावस्या, सुबह स्नान के बाद। **कितने का:** ₹10–20। **कितने दिन:** 12 अमावस्या (एक वर्ष)। **आपके लिए क्यों:** इसी अध्याय के श्लोक 95-96 ("कर्मलोपे पितृणां") में पितरों के लिए किए जाने वाले कर्म छूटने को प्रेत शाप से संतान-बाधा का कारण बताया गया है; तर्पण वही छूटा हुआ कर्म है, जिसे आप घर पर नियम से कर सकते हैं। संतान की चिंता हो तो पहले डॉक्टर, फिर पितृ दोष व संतान पढ़िए।',
     ],
   },
   {
@@ -369,8 +371,8 @@ const PILLAR: PillarSection[] = [
     h2: 'पितृ दोष के लक्षण और उपाय',
     paras: [
       'लक्षण पहले, और बिना बढ़ा-चढ़ाकर: सबसे आम शिकायत है **बार-बार एक ही तरह की रुकावट** — काम बनते-बनते रुक जाना, वह भी बिना किसी साफ बाहरी कारण के। इसके बाद आते हैं संतान या विवाह में विलंब, घर-परिवार में लगातार अनबन, और पितृ पक्ष या अमावस्या के आसपास असामान्य बेचैनी या पूर्वजों से जुड़े सपने।',
-      'अब सावधानी, क्योंकि यहीं सबसे ज्यादा गलत निदान होता है: **ये सारे लक्षण [शनि की साढ़े साती](/calculators/free-sade-sati-calculator), कमजोर ग्रह-बल, या [काल सर्प दोष](/calculators/free-kaal-sarp-dosh-calculator) से भी आ सकते हैं।** लक्षण देखकर खुद पर पितृ दोष का लेबल लगा लेना गलती है — इसीलिए ऊपर का कैलकुलेटर चलाइए, अनुमान नहीं। दोनों में फर्क कैसे करें, यह [काल सर्प दोष बनाम पितृ दोष](/blog/kaal-sarp-dosh-vs-pitra-dosh-hindi) साफ करता है। पूरे तेरह लक्षण [पितृ दोष के 10 लक्षण](/blog/signs-of-pitra-dosh-hindi) में दिए हैं।',
-      'उपाय तीन स्तर पर चलते हैं और तीनों लगभग मुफ्त हैं: **तर्पण** (पितृ पक्ष और हर अमावस्या को जल-तर्पण), **दान** (ब्राह्मण, गरीब, गाय, कौआ और कुत्ते को भोजन), और **सेवा** (जीवित माता-पिता और बुजुर्गों का आदर — शास्त्र में यही सबसे बड़ा उपाय कहा गया है)। विस्तार से [सर्वोत्तम पितृ दोष उपाय](/blog/best-pitra-dosh-remedies-hindi) में है।',
+      'अब सावधानी, क्योंकि यहीं सबसे ज्यादा गलत निदान होता है: **ये सारे लक्षण [शनि की साढ़े साती](/calculators/free-sade-sati-calculator), कमजोर ग्रह-बल, या [काल सर्प दोष](/calculators/free-kaal-sarp-dosh-calculator) से भी आ सकते हैं।** लक्षण देखकर खुद पर पितृ दोष का लेबल लगा लेना गलती है — इसीलिए ऊपर का कैलकुलेटर चलाइए, अनुमान नहीं। दोनों में फर्क कैसे करें, यह काल सर्प दोष बनाम पितृ दोष साफ करता है। पूरे तेरह लक्षण पितृ दोष के 10 लक्षण में दिए हैं।',
+      'उपाय तीन स्तर पर चलते हैं और तीनों लगभग मुफ्त हैं: **तर्पण** (पितृ पक्ष और हर अमावस्या को जल-तर्पण), **दान** (ब्राह्मण, गरीब, गाय, कौआ और कुत्ते को भोजन), और **सेवा** (जीवित माता-पिता और बुजुर्गों का आदर — शास्त्र में यही सबसे बड़ा उपाय कहा गया है)। विस्तार से सर्वोत्तम पितृ दोष उपाय में है।',
     ],
   },
   {
@@ -387,8 +389,8 @@ const PILLAR: PillarSection[] = [
     h2: 'स्त्री पितृ दोष — महिलाओं की कुंडली में',
     paras: [
       'गणित के स्तर पर **महिलाओं और पुरुषों के पितृ दोष में कोई अंतर नहीं है।** वही नियम — सूर्य या नवम भाव पर राहु, केतु या शनि का प्रभाव। कोई अलग गणना नहीं, कोई अलग गंभीरता नहीं। जो कोई "स्त्री पितृ दोष" को एक अलग दोष बताकर अलग पूजा बेचे, वह शास्त्र नहीं बोल रहा।',
-      'फिर भी एक वास्तविक सामाजिक अंतर है जिसे नकारना बेईमानी होगी: **श्राद्ध और तर्पण की परंपरा अधिकतर पुरुष वंश के इर्द-गिर्द बनी है**, और इसी वजह से महिलाओं के मन में यह सवाल उठता है कि क्या वे तर्पण कर सकती हैं। शास्त्रीय उत्तर हाँ है — पुत्र के अभाव में पुत्री, पत्नी या पौत्री द्वारा किया गया श्राद्ध मान्य है, और इसके शास्त्रीय संदर्भ [स्त्री पितृ दोष](/blog/stri-pitra-dosh-hindi) में दिए गए हैं।',
-      'दूसरी बात जो अक्सर छूट जाती है: पितृ दोष केवल पिता-पक्ष का नहीं होता। **मातृ-पक्ष के पितर भी उतने ही मायने रखते हैं**, और उनका संकेत चंद्रमा से पढ़ा जाता है — यह [चंद्र व पितृ दोष](/blog/moon-and-pitra-dosh-hindi) में खोला गया है। विवाह में देरी को लेकर चिंता हो तो [पितृ दोष व विवाह विलंब](/blog/pitra-dosh-marriage-delay-hindi) पढ़िए, और संतान को लेकर हो तो [पितृ दोष व प्रसव](/blog/pitra-dosh-childbirth-hindi) — दोनों में डराया नहीं गया है।',
+      'फिर भी एक वास्तविक सामाजिक अंतर है जिसे नकारना बेईमानी होगी: **श्राद्ध और तर्पण की परंपरा अधिकतर पुरुष वंश के इर्द-गिर्द बनी है**, और इसी वजह से महिलाओं के मन में यह सवाल उठता है कि क्या वे तर्पण कर सकती हैं। शास्त्रीय उत्तर हाँ है — पुत्र के अभाव में पुत्री, पत्नी या पौत्री द्वारा किया गया श्राद्ध मान्य है, और इसके शास्त्रीय संदर्भ स्त्री पितृ दोष में दिए गए हैं।',
+      'दूसरी बात जो अक्सर छूट जाती है: पितृ दोष केवल पिता-पक्ष का नहीं होता। **मातृ-पक्ष के पितर भी उतने ही मायने रखते हैं**, और उनका संकेत चंद्रमा से पढ़ा जाता है — यह चंद्र व पितृ दोष में खोला गया है। विवाह में देरी को लेकर चिंता हो तो पितृ दोष व विवाह विलंब पढ़िए, और संतान को लेकर हो तो पितृ दोष व प्रसव — दोनों में डराया नहीं गया है।',
     ],
   },
   {
@@ -396,7 +398,7 @@ const PILLAR: PillarSection[] = [
     h2: 'पितृ दोष क्या होता है?',
     paras: [
       '**पितृ दोष तब बनता है जब कुंडली में सूर्य या नवम भाव पर राहु, केतु या शनि का प्रभाव पड़े।** सूर्य पितृ कारक है — पिता और पूर्वजों का प्रतिनिधि — और नवम भाव पितृ स्थान कहलाता है। इनमें से किसी पर छाया ग्रह या शनि की छाया पड़ना, शास्त्र में पूर्वजों से जुड़े अधूरे कर्म का संकेत माना गया है।',
-      'शब्द का अर्थ भी यही बताता है: **पितृ** यानी पूर्वज, **दोष** यानी कमी — दंड नहीं, कमी। यह किसी पाप की सज़ा नहीं, बल्कि एक अधूरा हिसाब है जो पीढ़ी से पीढ़ी चला आ रहा है। यही कारण है कि इसके उपाय दंडात्मक नहीं बल्कि पूरक हैं — तर्पण, दान, सेवा। पूरा शास्त्रीय आधार [पितृ दोष: लक्षण, कारण, प्रभाव व उपाय](/blog/pitra-dosh-hindi) में है।',
+      'शब्द का अर्थ भी यही बताता है: **पितृ** यानी पूर्वज, **दोष** यानी कमी — दंड नहीं, कमी। यह किसी पाप की सज़ा नहीं, बल्कि एक अधूरा हिसाब है जो पीढ़ी से पीढ़ी चला आ रहा है। यही कारण है कि इसके उपाय दंडात्मक नहीं बल्कि पूरक हैं — तर्पण, दान, सेवा। पूरा शास्त्रीय आधार पितृ दोष: लक्षण, कारण, प्रभाव व उपाय में है।',
       'एक भ्रम यहीं दूर कर देना चाहिए: पितृ दोष का यह अर्थ **नहीं** है कि आपके पूर्वज आपसे नाराज़ हैं या आपको श्राप दे रहे हैं। शास्त्र में पितर आशीर्वाद देने वाले माने गए हैं, दंड देने वाले नहीं। जो व्याख्या आपको डराए, वह व्याख्या ही संदिग्ध है।',
     ],
   },
@@ -405,7 +407,7 @@ const PILLAR: PillarSection[] = [
     h2: 'पितृ दोष निवारण मंत्र — पूरी विधि',
     paras: [
       '**मुख्य मंत्र (पितृ गायत्री):** "ॐ देवताभ्यः पितृभ्यश्च महायोगिभ्य एव च। नमः स्वाहायै स्वधायै नित्यमेव नमो नमः॥" — यह पितरों के लिए सबसे प्रामाणिक और सबसे व्यापक रूप से प्रयुक्त मंत्र है, और इसे कोई भी, किसी भी दिन जप सकता है।',
-      '**सूर्य के लिए:** "ॐ घृणिः सूर्याय नमः" — 108 बार, सूर्योदय के समय, जल अर्पित करते हुए। चूँकि पितृ दोष में पीड़ित ग्रह सूर्य ही है, इसका बल बढ़ाना सीधा उपाय है; सूर्य की भूमिका [सूर्य व पितृ दोष](/blog/sun-and-pitra-dosh-hindi) में विस्तार से है। **राहु के लिए** "ॐ रां राहवे नमः" और **शनि के लिए** "ॐ शं शनैश्चराय नमः", यदि कैलकुलेटर इन्हीं को पीड़क बताए।',
+      '**सूर्य के लिए:** "ॐ घृणिः सूर्याय नमः" — 108 बार, सूर्योदय के समय, जल अर्पित करते हुए। चूँकि पितृ दोष में पीड़ित ग्रह सूर्य ही है, इसका बल बढ़ाना सीधा उपाय है; सूर्य की भूमिका सूर्य व पितृ दोष में विस्तार से है। **राहु के लिए** "ॐ रां राहवे नमः" और **शनि के लिए** "ॐ शं शनैश्चराय नमः", यदि कैलकुलेटर इन्हीं को पीड़क बताए।',
       '**विधि:** अमावस्या या पितृ पक्ष से आरंभ, प्रातः स्नान के बाद, दक्षिण दिशा की ओर मुख, 108 बार, लगातार। संख्या से ज्यादा **निरंतरता** मायने रखती है — बीच में छोड़कर दोबारा शुरू करना असर तोड़ देता है। सही तिथि के लिए [पंचांग](/panchang) देख लीजिए, जो प्रतिदिन अपडेट होता है और उसी दिन की अमावस्या, तिथि और मुहूर्त दिखाता है।',
     ],
   },
@@ -414,8 +416,8 @@ const PILLAR: PillarSection[] = [
     h2: 'Pitra Dosha Remedies — The Honest English Summary',
     paras: [
       'If you are reading in English, here is the whole remedy structure without the mysticism. **Three things work, and all three are nearly free.** First, **Tarpan** — offering water with black sesame to the ancestors, facing south, on every Amavasya and daily through Pitru Paksha. Second, **Daan** — feeding a Brahmin, a poor person, a cow, a crow or a dog, done quietly and repeatedly. Third, **Seva** — genuine care for living parents and elders, which the classical texts rank above every ritual.',
-      'What does **not** work, whatever you are told: a single expensive puja that "removes" the dosha permanently, a gemstone marketed as a Pitra Dosh cure, or any ritual you pay for and never repeat. A birth chart placement cannot be deleted. What changes is how much pressure it exerts, and that responds to consistency, not to expenditure. The full reasoning, with what the texts actually say, is in [Best Pitra Dosh Remedies](/blog/best-pitra-dosh-remedies) and [Pitra Dosh Myths vs Facts](/blog/pitra-dosh-myths-facts).',
-      'One practical sequence, if you want a place to start: run the calculator above to confirm the dosha actually exists; if it does, begin Amavasya tarpan this month and keep it going for a year; add Pitru Paksha shraddha when it falls; and consider [Pind Daan](/blog/pind-daan-pitra-dosh) only if a specific ancestral death was left without rites. That order costs almost nothing and skips every upsell.',
+      'What does **not** work, whatever you are told: a single expensive puja that "removes" the dosha permanently, a gemstone marketed as a Pitra Dosh cure, or any ritual you pay for and never repeat. A birth chart placement cannot be deleted. What changes is how much pressure it exerts, and that responds to consistency, not to expenditure. The full reasoning, with what the texts actually say, is in Best Pitra Dosh Remedies and Pitra Dosh Myths vs Facts.',
+      'One practical sequence, if you want a place to start: run the calculator above to confirm the dosha actually exists; if it does, begin Amavasya tarpan this month and keep it going for a year; add Pitru Paksha shraddha when it falls; and consider Pind Daan only if a specific ancestral death was left without rites. That order costs almost nothing and skips every upsell.',
     ],
   },
   {
@@ -423,7 +425,7 @@ const PILLAR: PillarSection[] = [
     h2: 'पितृ दोष की पूजा कहां पर होती है?',
     paras: [
       'सबसे प्रसिद्ध स्थान **गया (बिहार)** है, जहाँ फल्गु नदी के तट पर पिंडदान की परंपरा सबसे पुरानी और सबसे मान्य है। इसके अलावा **हरिद्वार** (नारायणी शिला), **प्रयागराज** (त्रिवेणी संगम), **वाराणसी** (पिशाच मोचन), **त्र्यंबकेश्वर** (त्रिपिंडी श्राद्ध) और **रामेश्वरम** भी पारंपरिक रूप से बताए जाते हैं।',
-      'अब वह बात जो वहाँ पहुँचने से पहले जाननी चाहिए: **तीर्थ जाना अनिवार्य नहीं है।** शास्त्र में कहीं यह नहीं लिखा कि पितृ शांति केवल किसी एक स्थान पर संभव है। घर पर नियमित अमावस्या तर्पण उतना ही मान्य है, और सालभर की निरंतरता एक दिन की यात्रा से अधिक असरदार मानी गई है। गया का पिंडदान किन विशेष परिस्थितियों में सचमुच जरूरी होता है, यह [पिंडदान — अर्थ, गया व यह कब आवश्यक है](/blog/pind-daan-pitra-dosh-hindi) में साफ लिखा है।',
+      'अब वह बात जो वहाँ पहुँचने से पहले जाननी चाहिए: **तीर्थ जाना अनिवार्य नहीं है।** शास्त्र में कहीं यह नहीं लिखा कि पितृ शांति केवल किसी एक स्थान पर संभव है। घर पर नियमित अमावस्या तर्पण उतना ही मान्य है, और सालभर की निरंतरता एक दिन की यात्रा से अधिक असरदार मानी गई है। गया का पिंडदान किन विशेष परिस्थितियों में सचमुच जरूरी होता है, यह पिंडदान — अर्थ, गया व यह कब आवश्यक है में साफ लिखा है।',
       'एक व्यावहारिक चेतावनी: गया और त्र्यंबकेश्वर दोनों जगह पूजा के नाम पर दस हजार से लाख रुपये तक की माँग आम हो चुकी है, अक्सर बिना यह जाँचे कि आपकी कुंडली में दोष है भी या नहीं। **पहले ऊपर का कैलकुलेटर चलाइए।** उत्तर "नहीं" आया तो कोई पूजा करानी ही नहीं है — और यही जानकारी आपके हजारों रुपये बचा देती है।',
     ],
   },
@@ -433,7 +435,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       'बनने की शर्तें चार हैं, और चारों गणितीय हैं। पहली: **सूर्य के साथ राहु या केतु की युति** — इसे ग्रहण-सम योग कहते हैं, क्योंकि छाया ग्रह सूर्य के प्रकाश को ढक देता है। दूसरी: **सूर्य के साथ शनि की युति या दृष्टि** — शनि कर्म-ऋण का कारक है, इसलिए यह योग अधूरे हिसाब का संकेत देता है।',
       'तीसरी: **नवम भाव में राहु, केतु या शनि की उपस्थिति** — नवम भाव स्वयं पितृ स्थान है, इसलिए यहाँ बैठा पाप ग्रह सीधा प्रभाव डालता है। चौथी: **नवम भाव पर इन ग्रहों की दृष्टि**, भले वे वहाँ बैठे न हों। इनमें से कोई एक भी पूरी हो तो कैलकुलेटर "हाँ" कहेगा, और साथ में severity भी बताएगा।',
-      'यहीं एक जरूरी तकनीकी बात: **नवम भाव जन्म समय से बनता है।** पंद्रह मिनट की गलती लग्न बदल सकती है, और उसके साथ पूरा भाव-चक्र घूम जाता है — यानी दोष है या नहीं, यह उत्तर ही पलट सकता है। इसलिए जन्म समय अस्पताल के रिकॉर्ड या जन्म प्रमाणपत्र से लीजिए। पूरी भाव-सहित कुंडली [मुफ्त कुंडली कैलकुलेटर](/calculators/free-janam-kundali-calculator) से बनाइए, और कारणों का शास्त्रीय विस्तार [पितृ दोष क्यों होता है](/blog/what-causes-pitra-dosh-hindi) में है।',
+      'यहीं एक जरूरी तकनीकी बात: **नवम भाव जन्म समय से बनता है।** पंद्रह मिनट की गलती लग्न बदल सकती है, और उसके साथ पूरा भाव-चक्र घूम जाता है — यानी दोष है या नहीं, यह उत्तर ही पलट सकता है। इसलिए जन्म समय अस्पताल के रिकॉर्ड या जन्म प्रमाणपत्र से लीजिए। पूरी भाव-सहित कुंडली [मुफ्त कुंडली कैलकुलेटर](/calculators/free-janam-kundali-calculator) से बनाइए, और कारणों का शास्त्रीय विस्तार पितृ दोष क्यों होता है में है।',
     ],
   },
   {
@@ -441,7 +443,7 @@ const PILLAR: PillarSection[] = [
     h2: "How to Know If There Is Pitra Dosh in the Family",
     paras: [
       "The reliable way is to **check more than one chart**. Pitra Dosh is read in an individual birth chart, but when the same signature — the Sun or the 9th house afflicted by Rahu, Ketu or Saturn — shows up in the charts of a father and his children, or in several siblings, tradition reads it as a family pattern rather than a personal one. Run the calculator above for each family member whose birth details you have.",
-      "Two family histories are also traditionally taken seriously: **an untimely death in the line whose last rites were not completed**, and **shraddha or tarpan that a branch of the family stopped doing**. Neither proves anything on its own, and no astrologer can read your great-grandfather's deeds from your chart — but if the charts show the pattern and the history fits, resuming Amavasya tarpan as a family is the simplest, classical response. The difference between a family debt and a dosha is explained in [Pitra Dosh vs Pitru Rin](/blog/pitra-dosh-vs-pitru-rin-hindi).",
+      "Two family histories are also traditionally taken seriously: **an untimely death in the line whose last rites were not completed**, and **shraddha or tarpan that a branch of the family stopped doing**. Neither proves anything on its own, and no astrologer can read your great-grandfather's deeds from your chart — but if the charts show the pattern and the history fits, resuming Amavasya tarpan as a family is the simplest, classical response. The difference between a family debt and a dosha is explained in Pitra Dosh vs Pitru Rin.",
     ],
   },
   {
@@ -450,7 +452,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       'परंपरा में चार कारण बार-बार गिनाए जाते हैं। पहला, **श्राद्ध और तर्पण का छूट जाना** — किसी पीढ़ी में अंतिम संस्कार या वार्षिक श्राद्ध अधूरा रह गया हो। दूसरा, **वंश में अकाल मृत्यु** — जिसका विधिवत संस्कार न हुआ हो। तीसरा, **पूर्वजों द्वारा किया गया अन्याय** जिसका प्रायश्चित नहीं हुआ। चौथा, और सबसे कम बताया जाने वाला, **जीवित माता-पिता का अनादर** — शास्त्र इसे मृत पितरों की उपेक्षा से कम नहीं मानता।',
       'पर यहाँ एक बात साफ कहनी है, क्योंकि इसी जगह सबसे ज्यादा अपराध-बोध बेचा जाता है: **आपको यह जानने की जरूरत नहीं है कि कौन सा कर्म कारण बना।** कोई ज्योतिषी आपकी कुंडली देखकर यह नहीं बता सकता कि आपके परदादा ने क्या किया था — जो ऐसा दावा करे, वह कहानी सुना रहा है। कुंडली पैटर्न बताती है, इतिहास नहीं।',
-      'व्यावहारिक रूप से इससे कोई फर्क भी नहीं पड़ता, क्योंकि **उपाय हर कारण के लिए एक ही हैं** — तर्पण, दान, सेवा। कारण जाने बिना भी वे उतने ही काम करते हैं। पितृ ऋण की अवधारणा और वह दोष से कैसे अलग है, यह [पितृ दोष बनाम पितृ ऋण](/blog/pitra-dosh-vs-pitru-rin-hindi) में खोला गया है।',
+      'व्यावहारिक रूप से इससे कोई फर्क भी नहीं पड़ता, क्योंकि **उपाय हर कारण के लिए एक ही हैं** — तर्पण, दान, सेवा। कारण जाने बिना भी वे उतने ही काम करते हैं। पितृ ऋण की अवधारणा और वह दोष से कैसे अलग है, यह पितृ दोष बनाम पितृ ऋण में खोला गया है।',
     ],
   },
   {
@@ -467,7 +469,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       'शास्त्र में सबसे पहले **पितृ देवता स्वयं** आते हैं — पितर एक देव-श्रेणी माने गए हैं, और तर्पण सीधे उन्हीं को अर्पित होता है। किसी बिचौलिये की जरूरत नहीं; यही कारण है कि तर्पण घर पर, स्वयं किया जा सकता है।',
       'इसके बाद तीन देवता विशेष रूप से जुड़े हैं। **भगवान विष्णु** — गया का पिंडदान विष्णुपद मंदिर से जुड़ा है, और श्राद्ध कर्म में विष्णु का स्मरण अनिवार्य माना गया है। **यमराज** — पितृ लोक के अधिपति, जिनकी आराधना पितृ पक्ष में होती है। **भगवान शिव** — मृत्यु और मोक्ष के अधिष्ठाता; त्र्यंबकेश्वर का त्रिपिंडी श्राद्ध इसी आधार पर होता है।',
-      'साथ ही **सूर्य देव**, क्योंकि पितृ दोष में पीड़ित ग्रह सूर्य ही है — प्रतिदिन सूर्य को जल अर्पित करना इसीलिए इतना बार बताया जाता है, और वह [सूर्य व पितृ दोष](/blog/sun-and-pitra-dosh-hindi) में समझाया गया है। अगर यह सब जटिल लगे तो सरल सत्य यह है: **पितृ गायत्री और सूर्य को जल — दोनों मिलकर पर्याप्त हैं।** बाकी सब विस्तार है, अनिवार्यता नहीं।',
+      'साथ ही **सूर्य देव**, क्योंकि पितृ दोष में पीड़ित ग्रह सूर्य ही है — प्रतिदिन सूर्य को जल अर्पित करना इसीलिए इतना बार बताया जाता है, और वह सूर्य व पितृ दोष में समझाया गया है। अगर यह सब जटिल लगे तो सरल सत्य यह है: **पितृ गायत्री और सूर्य को जल — दोनों मिलकर पर्याप्त हैं।** बाकी सब विस्तार है, अनिवार्यता नहीं।',
     ],
   },
   {
@@ -476,7 +478,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       'The honest answer has two halves, and most pages only give you the comfortable one. **Mathematically: you cannot.** Your birth chart is fixed. The Sun sat where it sat, Rahu sat where it sat, and no puja, gemstone or donation rewrites that. Anyone promising permanent removal is selling you something that does not exist.',
       '**Practically: the effect can go quiet, and usually does.** Two mechanisms do it. The first is sustained remedial practice — a year of Amavasya tarpan and Pitru Paksha shraddha changes what people actually report, and it costs almost nothing. The second is **Dasha change**: the pressure of Pitra Dosh is felt most sharply while Rahu, Ketu, Saturn or a weak Sun period is running, and it eases noticeably when a benefic period takes over. Check which period you are in with the [free Dasha Calculator](/calculators/free-dasha-calculator).',
-      'So the useful question is not "how do I remove it" but "how long is this phase, and what should I not do inside it". That reframing is the entire practical value of the diagnosis, and it is why [Pitra Dosh Myths vs Facts](/blog/pitra-dosh-myths-facts) matters more than any remedy list. For a full personal reading of the karmic pattern, the [Karmic Background Reading](/karmic-background-reading) is built for exactly this.',
+      'So the useful question is not "how do I remove it" but "how long is this phase, and what should I not do inside it". That reframing is the entire practical value of the diagnosis, and it is why Pitra Dosh Myths vs Facts matters more than any remedy list. For a full personal reading of the karmic pattern, the [Karmic Background Reading](/karmic-background-reading) is built for exactly this.',
     ],
   },
   {
@@ -484,16 +486,16 @@ const PILLAR: PillarSection[] = [
     h2: 'Pitru Dosha Effects — Where It Actually Shows Up',
     paras: [
       'The effect most consistently reported is **repetition**: the same category of obstacle returning, in a way that starts to feel patterned rather than accidental. A deal collapses at signature stage; then another one does. That repeating quality, more than any single misfortune, is what classical texts associate with an ancestral pattern.',
-      'Beyond that, effects cluster in four areas. **Children and lineage** — delay in conception or in marriage, which is why the [5th house placement](/blog/pitra-dosh-in-5th-house) is the most searched of all. **Career and money** — steady effort producing unsteady results, covered honestly in [Pitra Dosh, Career and Money](/blog/pitra-dosh-career-money). **Family harmony** — recurring friction with the paternal side specifically. And **health of the father or father-figure**, since the Sun is the karaka.',
-      'The necessary caution, again: **none of these on its own proves Pitra Dosh.** Delay in marriage is far more often [Mangal Dosh](/calculators/free-manglik-dosh-calculator) or simply a Saturn period; career stagnation is very often [Sade Sati](/calculators/free-sade-sati-calculator). Which dosha is actually driving what is exactly what [Mangal vs Kaal Sarp vs Pitra Dosh](/blog/mangal-dosh-vs-kaal-sarp-vs-pitra-dosh) separates. A remedy aimed at the wrong dosha wastes both time and money.',
+      'Beyond that, effects cluster in four areas. **Children and lineage** — delay in conception or in marriage, which is why the 5th house placement is the most searched of all. **Career and money** — steady effort producing unsteady results, covered honestly in Pitra Dosh, Career and Money. **Family harmony** — recurring friction with the paternal side specifically. And **health of the father or father-figure**, since the Sun is the karaka.',
+      'The necessary caution, again: **none of these on its own proves Pitra Dosh.** Delay in marriage is far more often [Mangal Dosh](/calculators/free-manglik-dosh-calculator) or simply a Saturn period; career stagnation is very often [Sade Sati](/calculators/free-sade-sati-calculator). Which dosha is actually driving what is exactly what Mangal vs Kaal Sarp vs Pitra Dosh separates. A remedy aimed at the wrong dosha wastes both time and money.',
     ],
   },
   {
     id: "effects-on-children",
     h2: "Pitru Dosh Effects on Children — What It Does and Doesn't Mean",
     paras: [
-      "Tradition links Pitra Dosh to children mainly through the **5th house** — the house of children and past-life karma. When the dosha forms there, or when the 5th lord is also afflicted, the classical concerns are **delay in conception**, and worries around a child's health, studies or direction. That is why the [5th house placement](/blog/pitra-dosh-in-5th-house) is the most searched of all.",
-      "What it does **not** mean: that your children are cursed, or that a child is born \"with\" your dosha as a punishment. Each child has their own chart, judged on its own. The practical response is the same as for any Pitra Dosh — the parent's own Amavasya tarpan and care for living elders — and, where conception is the concern, a doctor first and astrology alongside. The fuller, non-frightening discussion is in [पितृ दोष व संतान](/blog/pitra-dosh-childbirth-hindi).",
+      "Tradition links Pitra Dosh to children mainly through the **5th house** — the house of children and past-life karma. When the dosha forms there, or when the 5th lord is also afflicted, the classical concerns are **delay in conception**, and worries around a child's health, studies or direction. That is why the 5th house placement is the most searched of all.",
+      "What it does **not** mean: that your children are cursed, or that a child is born \"with\" your dosha as a punishment. Each child has their own chart, judged on its own. The practical response is the same as for any Pitra Dosh — the parent's own Amavasya tarpan and care for living elders — and, where conception is the concern, a doctor first and astrology alongside. The fuller, non-frightening discussion is in पितृ दोष व संतान.",
     ],
   },
   {
@@ -502,7 +504,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       'पहले एक साफ घोषणा, क्योंकि यह ईमानदारी की बात है: **त्रिकाल वाणी पराशर BPHS परंपरा में काम करता है, लाल किताब में नहीं।** लाल किताब एक अलग पद्धति है — बीसवीं सदी की, अपने अलग नियमों और अलग तर्क वाली। हम उसके उपाय अपनी रीडिंग में नहीं देते, और यहाँ जो बताया जा रहा है वह सूचना है, हमारी सिफारिश नहीं।',
       'लाल किताब में पितृ ऋण के लिए जो टोटके सबसे अधिक बताए जाते हैं वे हैं: **बहते जल में काले तिल या नारियल प्रवाहित करना**, **मंदिर में मुफ्त जल की व्यवस्था**, **किसी वृद्ध या ब्राह्मण को कंबल और भोजन**, और **घर की दक्षिण दीवार पर पूर्वजों का चित्र रखना**। इनमें से कोई भी हानिकारक नहीं है, और कई शास्त्रीय दान-परंपरा से मेल भी खाते हैं।',
-      'हमारी सलाह सीधी है: **अगर आप लाल किताब मानते हैं तो किसी लाल किताब के जानकार से ही परामर्श लीजिए**, दो पद्धतियों को मिलाइए मत — क्योंकि मिलाने पर न कोई नियम पूरा लागू होता है, न कोई परिणाम जाँचा जा सकता है। जो शास्त्रीय पराशर-आधारित उपाय हम देते हैं वे [सर्वोत्तम पितृ दोष उपाय](/blog/best-pitra-dosh-remedies-hindi) में हैं, और वे अपने आप में पूर्ण हैं।',
+      'हमारी सलाह सीधी है: **अगर आप लाल किताब मानते हैं तो किसी लाल किताब के जानकार से ही परामर्श लीजिए**, दो पद्धतियों को मिलाइए मत — क्योंकि मिलाने पर न कोई नियम पूरा लागू होता है, न कोई परिणाम जाँचा जा सकता है। जो शास्त्रीय पराशर-आधारित उपाय हम देते हैं वे सर्वोत्तम पितृ दोष उपाय में हैं, और वे अपने आप में पूर्ण हैं।',
     ],
   },
   {
@@ -511,7 +513,7 @@ const PILLAR: PillarSection[] = [
     paras: [
       '**सामग्री:** एक ताँबे या पीतल का पात्र, शुद्ध जल, काले तिल, कुश (यदि उपलब्ध हो), सफेद फूल, और एक दीपक। बस इतना। कोई महँगी सामग्री शास्त्र में अनिवार्य नहीं बताई गई।',
       '**विधि:** प्रातः स्नान के बाद, **दक्षिण दिशा** की ओर मुख करके बैठिए। जनेऊ हो तो उसे दाहिने कंधे पर करिए (अपसव्य)। पात्र में जल लेकर काले तिल मिलाइए। दोनों हाथों की **अनामिका और अंगूठे के बीच** से, हथेली के पितृ-तीर्थ भाग से जल गिराते हुए पितृ गायत्री का जप कीजिए और अपने ज्ञात पूर्वजों के नाम लेकर तर्पण अर्पित कीजिए। अंत में दीपक जलाकर पाँच मिनट मौन बैठिए।',
-      '**कब:** हर अमावस्या को, और पितृ पक्ष के पंद्रह दिन प्रतिदिन। **कौन कर सकता है:** कोई भी — पुत्र, पुत्री, पत्नी या पौत्र; इस पर [स्त्री पितृ दोष](/blog/stri-pitra-dosh-hindi) में शास्त्रीय संदर्भ दिए हैं। पूरी विस्तृत विधि चित्रण सहित [अमावस्या तर्पण विधि](/blog/amavasya-tarpan-remedies-hindi) में है, और इस वर्ष की श्राद्ध तिथियाँ [पितृ पक्ष 2026](/blog/pitru-paksha-2026-hindi) में। अमावस्या की सही तारीख हर महीने [पंचांग](/panchang) पर अपडेट होती रहती है।',
+      '**कब:** हर अमावस्या को, और पितृ पक्ष के पंद्रह दिन प्रतिदिन। **कौन कर सकता है:** कोई भी — पुत्र, पुत्री, पत्नी या पौत्र; इस पर स्त्री पितृ दोष में शास्त्रीय संदर्भ दिए हैं। पूरी विस्तृत विधि चित्रण सहित [अमावस्या तर्पण विधि](/blog/amavasya-tarpan-remedies-hindi) में है, और इस वर्ष की श्राद्ध तिथियाँ पितृ पक्ष 2026 में। अमावस्या की सही तारीख हर महीने [पंचांग](/panchang) पर अपडेट होती रहती है।',
     ],
   },
   {
@@ -519,7 +521,7 @@ const PILLAR: PillarSection[] = [
     h2: "How to Perform Pitra Dosh Puja at Home — Step by Step",
     paras: [
       "You can do it yourself, at home, with no priest: the rite at the centre of Pitra Dosh remedies is **tarpan** — offering water mixed with black sesame to your ancestors. You need a copper or brass vessel, clean water, a pinch of black sesame, a few white flowers and a lamp. After your morning bath, sit **facing south**, mix the sesame into the water, and let it flow slowly off the thumb side of your palm (the pitru-tirtha) while you name each ancestor you know. End by lighting the lamp and sitting quietly for five minutes.",
-      "**What:** tarpan with black-sesame water, as above. **When:** every Amavasya morning after bath, and daily through the fifteen days of Pitru Paksha. **Cost:** ₹10–20. **How many days:** 12 Amavasyas (one year). **Why for you:** if the calculator above shows Rahu, Ketu or Saturn on your Sun or 9th house, this is the simplest rite to start with — BPHS adhyaya 83 (shlok 95-96, **कर्मलोपे पितृणां**) names the lapse of rites owed to the ancestors as a cause of obstacles to children through preta shaap, and tarpan is that rite, done by you. A son, daughter, wife or grandchild may perform it, as [Stri Pitra Dosh](/blog/stri-pitra-dosh) explains. Check each month's Amavasya on the [Panchang](/panchang), the coming season on [Pitru Paksha 2027](/events/pitru-paksha-2027), and the illustrated Hindi method in [अमावस्या तर्पण विधि](/blog/amavasya-tarpan-remedies-hindi).",
+      "**What:** tarpan with black-sesame water, as above. **When:** every Amavasya morning after bath, and daily through the fifteen days of Pitru Paksha. **Cost:** ₹10–20. **How many days:** 12 Amavasyas (one year). **Why for you:** if the calculator above shows Rahu, Ketu or Saturn on your Sun or 9th house, this is the simplest rite to start with — BPHS adhyaya 83 (shlok 95-96, **कर्मलोपे पितृणां**) names the lapse of rites owed to the ancestors as a cause of obstacles to children through preta shaap, and tarpan is that rite, done by you. A son, daughter, wife or grandchild may perform it, as Stri Pitra Dosh explains. Check each month's Amavasya on the [Panchang](/panchang), the coming season on Pitru Paksha 2027, and the illustrated Hindi method in [अमावस्या तर्पण विधि](/blog/amavasya-tarpan-remedies-hindi).",
     ],
   },
   {
@@ -535,7 +537,7 @@ const PILLAR: PillarSection[] = [
     h2: "Pitra Dosh Ke Upay — Saral, Muft Aur Ghar Par",
     paras: [
       "Do upay, paanch hisson mein. **Kya:** kauve aur kutte ko roti dena. **Kab:** roz ya kam se kam Shanivar aur Amavasya ko. **Kharch:** ₹10–20. **Kitne din:** 40 din lagatar. **Aapke liye kyun:** parampara mein kauva pitron ka doot maana gaya hai, aur yeh upay itna saral hai ki niyamit chal sakta hai.",
-      "**Kya:** Pitru Paksha mein ek din kisi bhookhe ko bhojan, apne pitron ke naam se. **Kab:** Pitru Paksha ki tithi par (pata na ho to Sarva Pitru Amavasya). **Kharch:** ₹100–200. **Kitne din:** har saal ek baar. **Aapke liye kyun:** shraddh ka mool bhaav annadaan hai, mehnga anushthan nahi. Poori soochi [सबसे अच्छे पितृ दोष उपाय](/blog/best-pitra-dosh-remedies-hindi) mein hai.",
+      "**Kya:** Pitru Paksha mein ek din kisi bhookhe ko bhojan, apne pitron ke naam se. **Kab:** Pitru Paksha ki tithi par (pata na ho to Sarva Pitru Amavasya). **Kharch:** ₹100–200. **Kitne din:** har saal ek baar. **Aapke liye kyun:** shraddh ka mool bhaav annadaan hai, mehnga anushthan nahi. Poori soochi सबसे अच्छे पितृ दोष उपाय mein hai.",
     ],
   },
 ];
@@ -823,17 +825,6 @@ export default function FreePitraDoshCalculatorPage() {
                   <p className="text-sm text-slate-300 leading-relaxed">
                     Aapki kundali mein <strong style={{ color: GOLD }}>Surya (pita/poorvaj ka karak)</strong> ya <strong style={{ color: GOLD }}>navam bhaav (pitru sthan)</strong> par Rahu/Ketu/Shani ka prabhav hai — isi yog ko Pitra Dosh kaha jaata hai. Yeh poorvajon ke adhoore karm ya unke prati shraddha-tarpan ki kami ka sanket mana jaata hai. <strong>Yeh shraap nahi</strong> — tarpan aur seva se shaant hota hai.
                   </p>
-                  <div className="mt-4 flex flex-wrap gap-3">
-                    <Link href="/blog/what-causes-pitra-dosh-hindi" className="text-sm font-semibold underline underline-offset-2" style={{ color: GOLD }}>
-                      पितृ दोष क्यों होता है →
-                    </Link>
-                    <Link href="/blog/types-of-pitra-dosh-hindi" className="text-sm font-semibold underline underline-offset-2" style={{ color: GOLD }}>
-                      प्रकार व वर्गीकरण →
-                    </Link>
-                    <Link href="/blog/pitra-dosh-myths-facts-hindi" className="text-sm font-semibold underline underline-offset-2" style={{ color: GOLD }}>
-                      मिथक बनाम तथ्य →
-                    </Link>
-                  </div>
                 </div>
               )}
 
@@ -846,7 +837,7 @@ export default function FreePitraDoshCalculatorPage() {
                   </ul>
                   <p className="text-[11px] text-slate-500 mt-3">
                     Ye samanya sanket hain — pakka nirnay poori kundali se hota hai. Poori soochi{' '}
-                    <Link href="/blog/signs-of-pitra-dosh-hindi" className="underline underline-offset-2" style={{ color: GOLD }}>पितृ दोष के 10 लक्षण</Link>{' '}mein.
+                    पितृ दोष के 10 लक्षण{' '}mein.
                   </p>
                 </div>
               )}
@@ -864,9 +855,9 @@ export default function FreePitraDoshCalculatorPage() {
                     Har upay ki poori vidhi:{' '}
                     <Link href="/blog/amavasya-tarpan-remedies-hindi" className="underline underline-offset-2" style={{ color: GOLD }}>अमावस्या तर्पण विधि</Link>
                     {' · '}
-                    <Link href="/blog/best-pitra-dosh-remedies-hindi" className="underline underline-offset-2" style={{ color: GOLD }}>सर्वोत्तम उपाय</Link>
+                    सर्वोत्तम उपाय
                     {' · '}
-                    <Link href="/blog/pitru-paksha-2026-hindi" className="underline underline-offset-2" style={{ color: GOLD }}>पितृ पक्ष 2026</Link>
+                    पितृ पक्ष 2026
                   </p>
                 </div>
               )}
@@ -963,9 +954,11 @@ export default function FreePitraDoshCalculatorPage() {
                           {PLANET_ROLES.map((p) => (
                             <tr key={p.en} style={{ borderTop: '1px solid rgba(255,255,255,0.08)' }}>
                               <td className="p-3 font-semibold">
-                                <Link href={`/blog/${p.slug}`} className="underline underline-offset-2" style={{ color: GOLD }}>
+                                {isPublicBlog(p.slug) ? <Link href={`/blog/${p.slug}`} className="underline underline-offset-2" style={{ color: GOLD }}>
                                   {p.hi} ({p.en})
-                                </Link>
+                                </Link> : <>
+                                  {p.hi} ({p.en})
+                                </>}
                               </td>
                               <td className="p-3">{p.role}</td>
                             </tr>
@@ -990,9 +983,11 @@ export default function FreePitraDoshCalculatorPage() {
                           {HOUSE_EFFECTS.map((h) => (
                             <tr key={h.house} style={{ borderTop: '1px solid rgba(255,255,255,0.08)' }}>
                               <td className="p-3 font-semibold">
-                                <Link href={`/blog/${h.slug}`} className="underline underline-offset-2" style={{ color: GOLD }}>
+                                {isPublicBlog(h.slug) ? <Link href={`/blog/${h.slug}`} className="underline underline-offset-2" style={{ color: GOLD }}>
                                   {h.house} भाव
-                                </Link>
+                                </Link> : <>
+                                  {h.house} भाव
+                                </>}
                               </td>
                               <td className="p-3">{h.theme}</td>
                             </tr>
@@ -1050,7 +1045,7 @@ export default function FreePitraDoshCalculatorPage() {
             <h2 className="text-2xl font-serif font-bold mb-4" style={{ color: GOLD }}>Pitra Dosh Par Poora Guide Padhein</h2>
             <p className="text-slate-300 leading-relaxed mb-5">
               Yeh calculator verdict deta hai. Uske peeche ka poora shastra in guides mein hai — sabse pehle{' '}
-              <Link href="/blog/pitra-dosh-myths-facts-hindi" className="underline underline-offset-2 font-semibold" style={{ color: GOLD }}>mithak bनाम tathya wala lekh</Link>{' '}
+              mithak bनाम tathya wala lekh{' '}
               padhiye, kyunki Pitra Dosh ke naam par sabse zyada dar isi ek gap se becha jaata hai.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -1071,7 +1066,7 @@ export default function FreePitraDoshCalculatorPage() {
                 { slug: 'pitra-dosh-career-money-hindi', label: 'पितृ दोष, करियर व धन' },
                 { slug: 'kaal-sarp-dosh-vs-pitra-dosh-hindi', label: 'काल सर्प दोष बनाम पितृ दोष — कौन सा है?' },
                 { slug: 'mangal-dosh-vs-kaal-sarp-vs-pitra-dosh-hindi', label: 'मंगल बनाम काल सर्प बनाम पितृ दोष' },
-              ].map((b) => (
+              ].filter((b) => isPublicBlog(b.slug)).map((b) => (
                 <Link key={b.slug} href={`/blog/${b.slug}`}
                   className="p-3 rounded-xl text-sm transition-all hover:opacity-90"
                   style={{ background: 'rgba(212,175,55,0.06)', border: '1px solid rgba(212,175,55,0.2)', color: '#cbd5e1' }}>
@@ -1115,7 +1110,7 @@ export default function FreePitraDoshCalculatorPage() {
           <footer className="mt-16 pt-8 text-sm text-slate-400" style={{ borderTop: '1px solid rgba(212,175,55,0.2)' }}>
             <p className="mb-2">
               <em>
-                Reviewed by{' '}
+                Published by{' '}
                 <Link href="/founder" className="underline underline-offset-2" style={{ color: GOLD }}>Rohiit Gupta</Link>,
                 Chief Vedic Architect, Trikaal Vaani · Dwarka, New Delhi · UDYAM-DL-10-0119070
               </em>

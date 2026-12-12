@@ -2,7 +2,8 @@
 
 // ============================================================
 // File: app/calculators/free-dasha-calculator/page.tsx
-// Version: 4.5 (8 Nov 2026) — Radar weekly job cycle 2026-11-07: +2 H2 (antardasha calculator online free — length formula; Free Mahadasha and Antardasha analysis — three checks) +2 FAQ
+// Version: 4.6 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden; no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
+// (previous) Version: 4.5 (8 Nov 2026) — Radar weekly job cycle 2026-11-07: +2 H2 (antardasha calculator online free — length formula; Free Mahadasha and Antardasha analysis — three checks) +2 FAQ
 // (previous) Version: 4.4 (19 Oct 2026) — Shani lagna rule corrected to BPHS 34.23 (Vrishabh = rajyogkarak; Tula, Kumbh shubh;
 //   Makar = lagnesh), matching the Neelam page. 3 lines changed, nothing else.
 // (previous) Version: 4.3 (19 Oct 2026 — Radar 17 Oct Content Edit Brief, page at rank 9: +3 H2, 1 H2 renamed, +2 FAQ)
@@ -315,7 +316,7 @@ const PILLAR: DzSection[] = [
     h2: "Antardasha Calculator Online Free — How Each Antardasha Length Is Worked Out",
     paras: [
       "An antardasha calculator splits one Mahadasha into its **nine sub-periods**. The first antardasha always belongs to the Mahadasha lord itself, and the rest follow the fixed Vimshottari order. Each length is **Mahadasha years × antardasha planet years ÷ 120**. Example: in Shani Mahadasha (19 years), Shukra antardasha is 19 × 20 ÷ 120 = about **3 years 2 months**, and Surya antardasha is 19 × 6 ÷ 120 = about **11 months 12 days**. The calculator above does this free online for all nine, with exact start and end dates.",
-      "The same rule runs one level deeper for Pratyantar: antardasha length × pratyantar planet years ÷ 120. Only the first Mahadasha of a life is cut short, because part of it had already passed before birth — that balance comes from how far the Moon had moved through your birth nakshatra, which is why the exact birth time matters. A worked manual method is in the [Pratyantar dasha calculator guide](/blog/pratyantar-dasha-calculator-guide).",
+      "The same rule runs one level deeper for Pratyantar: antardasha length × pratyantar planet years ÷ 120. Only the first Mahadasha of a life is cut short, because part of it had already passed before birth — that balance comes from how far the Moon had moved through your birth nakshatra, which is why the exact birth time matters. A worked manual method is in the Pratyantar dasha calculator guide.",
     ],
   },
   {
@@ -323,7 +324,7 @@ const PILLAR: DzSection[] = [
     h2: "Free Mahadasha and Antardasha Analysis — Three Checks for Your Chart",
     paras: [
       "A Mahadasha and Antardasha analysis asks three questions about the two running lords. **One:** which houses each planet rules for your Lagna, such as the 10th house (karma, career) or the 4th house (ghar, maata, sukh). **Two:** where the Antardasha lord sits counted from the Mahadasha lord — in the 1st, 4th, 7th, 10th, 5th or 9th place from it the two usually work together; in the 6th, 8th or 12th the period tends to ask for more effort. **Three:** how strong each planet is. The result above gives both lords and dates; these checks turn them into an analysis.",
-      "Check one needs your Lagna and houses — the free [Lagna Calculator](/calculators/free-lagna-calculator) gives the Lagna; check three is in the [Kundali Strength Calculator](/calculators/free-kundali-strength-calculator). No single check decides a period; the three together do. How one pair reads in practice is in [Rahu Mahadasha, Ketu Antardasha](/blog/rahu-mahadasha-ketu-antardasha).",
+      "Check one needs your Lagna and houses — the free [Lagna Calculator](/calculators/free-lagna-calculator) gives the Lagna; check three is in the [Kundali Strength Calculator](/calculators/free-kundali-strength-calculator). No single check decides a period; the three together do. How one pair reads in practice is in Rahu Mahadasha, Ketu Antardasha.",
     ],
   },
   {
@@ -341,7 +342,7 @@ const PILLAR: DzSection[] = [
     paras: [
       '**महादशा** एक ग्रह का बड़ा काल है — शनि की 19 साल, शुक्र की 20, सूर्य की सिर्फ 6। इस दौरान वह ग्रह जीवन की मुख्य दिशा तय करता है: किस क्षेत्र में मेहनत लगेगी, कहाँ फल मिलेगा, और कौन से विषय बार-बार सामने आएँगे।',
       '**अंतर्दशा (भुक्ति)** महादशा के अंदर का उप-काल है। हर महादशा में **नौ अंतर्दशाएँ** होती हैं — नौ ग्रहों की, उसी विंशोत्तरी क्रम में, और हर एक की लंबाई दोनों ग्रहों की अवधि के अनुपात से निकलती है। इसीलिए शनि की महादशा में शुक्र की अंतर्दशा सबसे लंबी होती है और सूर्य की सबसे छोटी।',
-      'असली भविष्यवाणी **दोनों के मेल** से बनती है, अकेले किसी एक से नहीं। शास्त्रीय नियम यह है कि **महादशा का स्वामी क्षेत्र तय करता है और अंतर्दशा का स्वामी घटना**। शनि/शुक्र और शनि/मंगल — दोनों शनि की ही महादशा हैं, पर अनुभव लगभग उल्टा होता है। पूरा ढाँचा [महादशा समझाया गया](/learn/mahadasha-explained) में है।',
+      'असली भविष्यवाणी **दोनों के मेल** से बनती है, अकेले किसी एक से नहीं। शास्त्रीय नियम यह है कि **महादशा का स्वामी क्षेत्र तय करता है और अंतर्दशा का स्वामी घटना**। शनि/शुक्र और शनि/मंगल — दोनों शनि की ही महादशा हैं, पर अनुभव लगभग उल्टा होता है। पूरा ढाँचा महादशा समझाया गया में है।',
     ],
   },
   {
@@ -350,7 +351,7 @@ const PILLAR: DzSection[] = [
     paras: [
       '**प्रत्यंतर दशा अंतर्दशा के अंदर का काल है** — विंशोत्तरी का तीसरा स्तर। हर अंतर्दशा में फिर नौ प्रत्यंतर होते हैं, उसी क्रम में। ऊपर वाला कैलकुलेटर आपकी वर्तमान अंतर्दशा के **सभी नौ प्रत्यंतर तिथि सहित** दिखाता है, और यह बताता है कि अभी कौन सा चल रहा है।',
       'यह क्यों मायने रखता है, इसका एक व्यावहारिक कारण है। महादशा वर्षों तक चलती है और अंतर्दशा महीनों-सालों तक — दोनों बहुत बड़े खंड हैं। जब कोई पूछता है *"यह महीना ऐसा क्यों जा रहा है"*, तो जवाब अक्सर महादशा में नहीं, **प्रत्यंतर में** मिलता है। शनि/गुरु जैसी शुभ अंतर्दशा में भी राहु का प्रत्यंतर कुछ हफ्तों के लिए भ्रम ला सकता है, और वह हफ्ते बीत जाते हैं।',
-      'यही बात उल्टी दिशा में भी काम करती है, और यही इसका सबसे बड़ा उपयोग है: **कठिन महादशा में भी अनुकूल प्रत्यंतर की खिड़कियाँ होती हैं।** अगर कोई बड़ा काम करना है और दौर भारी चल रहा है, तो प्रत्यंतर देखकर कुछ महीने आगे-पीछे करना अक्सर संभव होता है — और यह अनुमान नहीं, तिथि से निकलता है। इसका विस्तार [दशा, प्रत्यंतर और समय](/blog/dasha-pratyantar-timing-manifestation-astrology-hindi) में है।',
+      'यही बात उल्टी दिशा में भी काम करती है, और यही इसका सबसे बड़ा उपयोग है: **कठिन महादशा में भी अनुकूल प्रत्यंतर की खिड़कियाँ होती हैं।** अगर कोई बड़ा काम करना है और दौर भारी चल रहा है, तो प्रत्यंतर देखकर कुछ महीने आगे-पीछे करना अक्सर संभव होता है — और यह अनुमान नहीं, तिथि से निकलता है। इसका विस्तार दशा, प्रत्यंतर और समय में है।',
     ],
   },
   {
@@ -404,7 +405,7 @@ const PILLAR: DzSection[] = [
     paras: [
       'नीचे हर ग्रह की अवधि और उसका मुख्य स्वभाव है। याद रखिए — यह **सामान्य प्रवृत्ति** है; आपके लिए फल आपके लग्न और उस ग्रह की स्थिति से बदलेगा।',
       '**गुरु (16 साल)** — विस्तार, ज्ञान, संतान, धर्म; आमतौर पर सबसे शुभ माना जाता है: [गुरु महादशा](/blog/guru-mahadasha-wisdom-growth)। **शुक्र (20 साल)** — सबसे लंबी; प्रेम, विवाह, सुख-सुविधा, कला। **बुध (17 साल)** — बुद्धि, संवाद, व्यापार, लेखन: [बुध महादशा](/blog/budh-mahadasha-career-mercury)। **चंद्र (10 साल)** — मन, माता, भावनाएँ; मानसिक उतार-चढ़ाव का दौर: [चंद्र महादशा](/blog/chandra-mahadasha-mental-health)।',
-      '**मंगल (7 साल)** — ऊर्जा, साहस, भूमि, पर क्रोध भी: [मंगल महादशा](/blog/mangal-mahadasha-energy-anger-hindi)। **सूर्य (6 साल)** — सबसे छोटी; अधिकार, पहचान, सरकारी क्षेत्र: [सूर्य महादशा](/blog/surya-mahadasha-government-job)। **केतु (7 साल)** — वैराग्य, अध्यात्म, अचानक अलगाव: [केतु महादशा](/blog/ketu-mahadasha-vairagya-symptoms)। और विवाह से जुड़ी सबसे महत्वपूर्ण अंतर्दशा [शुक्र अंतर्दशा और विवाह योग](/blog/shukra-antardasha-vivah-yog) में है।',
+      '**मंगल (7 साल)** — ऊर्जा, साहस, भूमि, पर क्रोध भी: मंगल महादशा। **सूर्य (6 साल)** — सबसे छोटी; अधिकार, पहचान, सरकारी क्षेत्र: [सूर्य महादशा](/blog/surya-mahadasha-government-job)। **केतु (7 साल)** — वैराग्य, अध्यात्म, अचानक अलगाव: [केतु महादशा](/blog/ketu-mahadasha-vairagya-symptoms)। और विवाह से जुड़ी सबसे महत्वपूर्ण अंतर्दशा [शुक्र अंतर्दशा और विवाह योग](/blog/shukra-antardasha-vivah-yog) में है।',
     ],
   },
   {
@@ -439,8 +440,8 @@ const PILLAR: DzSection[] = [
     h2: 'दशा से समय कैसे तय करें — किस काम के लिए कौन सी खिड़की',
     paras: [
       'दशा का सबसे व्यावहारिक उपयोग भविष्य जानना नहीं, **समय चुनना** है। जब आपके पास तीनों स्तर की तिथियाँ हों, तो बड़े कामों को अनुकूल खिड़कियों में रखा जा सकता है।',
-      'क्षेत्र के अनुसार अलग-अलग लेख हैं, और हर एक में यह बताया गया है कि कौन सी दशा उस काम को सहारा देती है: [करियर और नौकरी बदलने की खिड़की](/blog/dasha-timing-career-window-skills-astrology-hindi) · [संपत्ति खरीदने का समय](/blog/dasha-timing-property-buy-window-astrology-hindi) · [कर्ज़ से मुक्ति](/blog/dasha-timing-debt-free-window-astrology-hindi) · [संतान और बच्चे का विकास](/blog/dasha-timing-child-development-astrology-hindi)।',
-      'और भी: [रिश्ते सुधरने का समय](/blog/dasha-timing-reconnection-astrology-hindi) · [ट्रांसफर और कार्यस्थल टकराव](/blog/dasha-timing-transfer-conflict-peak-astrology-hindi) · [विदेश बसने का समय](/blog/dasha-transit-foreign-settlement-astrology-hindi) · [परीक्षा में सफलता का वर्ष](/blog/best-year-dasha-exam-success-astrology-hindi)। सरकारी नौकरी का समय अलग से [Government job dasha timing](/learn/government-job-dasha-timing) में, और धन-वृद्धि का [Wealth growth timing](/learn/wealth-growth-timing) में।',
+      'क्षेत्र के अनुसार अलग-अलग लेख हैं, और हर एक में यह बताया गया है कि कौन सी दशा उस काम को सहारा देती है: करियर और नौकरी बदलने की खिड़की · संपत्ति खरीदने का समय · कर्ज़ से मुक्ति · संतान और बच्चे का विकास।',
+      'और भी: रिश्ते सुधरने का समय · ट्रांसफर और कार्यस्थल टकराव · विदेश बसने का समय · परीक्षा में सफलता का वर्ष। सरकारी नौकरी का समय अलग से Government job dasha timing में, और धन-वृद्धि का Wealth growth timing में।',
     ],
   },
   {
@@ -491,7 +492,7 @@ const PILLAR: DzSection[] = [
     h2: "Rahu Mahadasha Remedies — What Genuinely Helps",
     paras: [
       "Use these only if the calculator shows a **Rahu Mahadasha or Antardasha** running. **What:** chant \"ॐ रां राहवे नमः\" 108 times (about 10 minutes). **When:** Saturday evening. **Cost:** free. **How long:** 21 Saturdays. **Why for you:** a mantra calms Rahu without amplifying it, so it is safe in any chart.",
-      "**What:** offer a coconut at a temple, or give a dark-coloured blanket to someone who needs one. **When:** Saturday. **Cost:** ₹30–300. **How long:** 11 Saturdays. **Why for you:** these are Rahu's traditional daan items. And one behavioural remedy that matters more than either: write every big decision down and wait seven days before acting — Rahu's signature is false urgency. Hessonite (Gomed) is not a first remedy; check [Gomed suitability](/calculators/free-should-i-wear-gomed) first. More in [Rahu Mahadasha](/blog/rahu-mahadasha-effects-guide).",
+      "**What:** offer a coconut at a temple, or give a dark-coloured blanket to someone who needs one. **When:** Saturday. **Cost:** ₹30–300. **How long:** 11 Saturdays. **Why for you:** these are Rahu's traditional daan items. And one behavioural remedy that matters more than either: write every big decision down and wait seven days before acting — Rahu's signature is false urgency. Hessonite (Gomed) is not a first remedy; check Gomed suitability first. More in [Rahu Mahadasha](/blog/rahu-mahadasha-effects-guide).",
     ],
   },
   {
@@ -515,7 +516,7 @@ const PILLAR: DzSection[] = [
     h2: "Ketu Mahadasha Remedies",
     paras: [
       "**What:** offer durva grass to Lord Ganesha and chant \"ॐ गं गणपतये नमः\" 108 times. **When:** Wednesday morning. **Cost:** ₹10. **How long:** 21 Wednesdays. **Why for you:** tradition links Ketu with Ganesha, and this is the gentlest way to steady a Ketu period.",
-      "**What:** feed a stray dog. **When:** Saturday. **Cost:** ₹20. **How long:** 11 Saturdays. **Why for you:** the dog is Ketu's traditional animal. Cat's Eye (Lehsunia) is not a first remedy; check [Cat's Eye suitability](/calculators/free-should-i-wear-cats-eye) before considering it.",
+      "**What:** feed a stray dog. **When:** Saturday. **Cost:** ₹20. **How long:** 11 Saturdays. **Why for you:** the dog is Ketu's traditional animal. Cat's Eye (Lehsunia) is not a first remedy; check Cat's Eye suitability before considering it.",
     ],
   },
   {
@@ -523,7 +524,7 @@ const PILLAR: DzSection[] = [
     h2: "Shani Mahadasha Ke Upay — Jo Sach Mein Kaam Karte Hain",
     paras: [
       "Pehle yeh dekhiye ki Shani aapke lagna ke liye shubh hain ya nahi — **Vrishabh lagna ke liye Shani rajyogkarak (BPHS 34.23), Tula aur Kumbh ke liye shubh, aur Makar ke liye lagnesh** maane jaate hain. Agar aisa hai, to upay ka matlab Shani se ladna nahi, unhe sahara dena hai.",
-      "**Kya:** kisi buzurg, mazdoor ya safai-karmi ki ek thos madad. **Kab:** Shanivar. **Kharch:** ₹50–200. **Kitne din:** 19 Shanivar. **Aapke liye kyun:** Shani seva-varg ke karak hain, aur shastra mein Shani ka sabse prabhavi upay seva aur anyaay sudharna hai. Neelam pehla upay nahi — pehle [Neelam suit karega ya nahi](/calculators/free-should-i-wear-neelam) dekhiye. Poori guide [Shani Mahadasha](/blog/shani-mahadasha-effects-guide) mein hai.",
+      "**Kya:** kisi buzurg, mazdoor ya safai-karmi ki ek thos madad. **Kab:** Shanivar. **Kharch:** ₹50–200. **Kitne din:** 19 Shanivar. **Aapke liye kyun:** Shani seva-varg ke karak hain, aur shastra mein Shani ka sabse prabhavi upay seva aur anyaay sudharna hai. Neelam pehla upay nahi — pehle Neelam suit karega ya nahi dekhiye. Poori guide [Shani Mahadasha](/blog/shani-mahadasha-effects-guide) mein hai.",
     ],
   },
 ];
@@ -1050,15 +1051,12 @@ export default function FreeDashaCalculatorPage() {
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
               {[
-                { s: '/blog/dasha-pratyantar-timing-manifestation-astrology-hindi', l: 'दशा, प्रत्यंतर और समय', n: 'तीसरा स्तर विस्तार से' },
                 { s: '/blog/vimshottari-dasha-kaise-calculate-karein', l: 'विंशोत्तरी दशा कैसे निकालें', n: 'पूरी गणना विधि' },
-                { s: '/learn/mahadasha-explained', l: 'Mahadasha explained', n: 'The full reference' },
                 { s: '/blog/shani-mahadasha-effects-guide', l: 'शनि महादशा — 19 साल', n: 'सबसे बदनाम, सबसे गलत समझा' },
                 { s: '/blog/rahu-mahadasha-effects-guide', l: 'राहु महादशा — 18 साल', n: 'सबसे अप्रत्याशित' },
                 { s: '/blog/guru-mahadasha-wisdom-growth', l: 'गुरु महादशा — 16 साल', n: 'विस्तार और ज्ञान' },
                 { s: '/blog/budh-mahadasha-career-mercury', l: 'बुध महादशा — 17 साल', n: 'व्यापार और संवाद' },
                 { s: '/blog/chandra-mahadasha-mental-health', l: 'चंद्र महादशा — 10 साल', n: 'मन और भावनाएँ' },
-                { s: '/blog/mangal-mahadasha-energy-anger-hindi', l: 'मंगल महादशा — 7 साल', n: 'ऊर्जा और क्रोध' },
                 { s: '/blog/surya-mahadasha-government-job', l: 'सूर्य महादशा — 6 साल', n: 'अधिकार और सरकारी क्षेत्र' },
                 { s: '/blog/ketu-mahadasha-vairagya-symptoms', l: 'केतु महादशा — 7 साल', n: 'वैराग्य के लक्षण' },
                 { s: '/blog/shukra-antardasha-vivah-yog', l: 'शुक्र अंतर्दशा और विवाह', n: 'शादी कब — दशा से' },
@@ -1099,7 +1097,7 @@ export default function FreeDashaCalculatorPage() {
 
           <footer className="mt-16 pt-8 text-sm text-slate-400" style={{ borderTop: '1px solid rgba(212,175,55,0.2)' }}>
             <p className="mb-2">
-              <em>Reviewed by <Link href="/founder" className="underline underline-offset-2" style={{ color: GOLD }}>Rohiit Gupta</Link>, Chief Vedic Architect, Trikaal Vaani · Dwarka, New Delhi · UDYAM-DL-10-0119070</em>
+              <em>Published by <Link href="/founder" className="underline underline-offset-2" style={{ color: GOLD }}>Rohiit Gupta</Link>, Chief Vedic Architect, Trikaal Vaani · Dwarka, New Delhi · UDYAM-DL-10-0119070</em>
             </p>
             <p className="mb-2">
               <strong style={{ color: GOLD }}>Classical sources:</strong> Brihat Parashara Hora Shastra Ch.46-49 (Vimshottari Dasha, Antardasha and Pratyantar computation), Phaladeepika, Saravali. Swiss Ephemeris with Lahiri Ayanamsha for all computation.

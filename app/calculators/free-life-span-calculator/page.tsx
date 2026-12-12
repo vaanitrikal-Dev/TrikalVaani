@@ -2,7 +2,8 @@
 
 // ============================================================
 // File: app/calculators/free-life-span-calculator/page.tsx
-// Version: v1.0 — Life Span (Ayushya) Calculator — 22 Sep 2026
+// Version: v1.1 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+// (previous) Version: v1.0 — Life Span (Ayushya) Calculator — 22 Sep 2026
 // CEO: Rohiit Gupta | Chief Vedic Architect | Trikaal Vaani
 // API: /api/calc/yog (type: 'life-span') · Engine: lib/life-span-engine.ts
 //      (ADAPTER — band VM ke granth_api v4.1 aayushya() se, EK jagah)
@@ -67,7 +68,7 @@ const PILLAR: PillarSection[] = [
     h2: "Life Span Calculator by Date of Birth — ye kaise kaam karta hai",
     paras: [
       "Ye calculator aapki **janm-tithi, samay aur sthan** se Swiss Ephemeris par kundali banata hai aur Parashar ke **Brihat Parashara Hora Shastra, adhyay 43 (aayurdaya)** ke niyam se aapki aayu ki shreni nikalta hai — **Alpayu, Madhyayu ya Deerghayu**. Koi saal, koi umar ka number aur koi tareekh nahi.",
-      "Nateeje mein chaar cheezein milti hain: band aur uska saral arth, teen jodon ki table jisse band bana, **maraka — saavdhaani ke daur** (BPHS adhyay 44) aur graha-shanti ke upay. Sab kuch muft. Vishay ki poori jaankari hamare [Longevity aur Vitality guide](/learn/longevity-life-span-prediction) mein bhi hai.",
+      "Nateeje mein chaar cheezein milti hain: band aur uska saral arth, teen jodon ki table jisse band bana, **maraka — saavdhaani ke daur** (BPHS adhyay 44) aur graha-shanti ke upay. Sab kuch muft. Vishay ki poori jaankari hamare Longevity aur Vitality guide mein bhi hai.",
       "Sabse zaroori baat pehle: **ye granth ka classical anumaan hai, nishchit bhavishya nahi — upay aur samay se badalta hai.** Parashar khud BPHS 43.2 mein kehte hain ki aayu ka gyaan devtaon ke liye bhi kathin hai.",
       "Calculator teen sawaalon ka jawab deta hai: granth ke hisaab se aayu kis shreni mein hai, kaunse daur mein sehat par vishesh dhyan chahiye, aur kaunse grah ki shanti karni hai. Teeno jawab ek hi kundali se, ek hi engine par, har baar ek jaise — kyunki koi AI yahan kuch nahi likhta.",
     ],
@@ -77,7 +78,7 @@ const PILLAR: PillarSection[] = [
     h2: "Ayurdaya kya hai? — BPHS adhyay 43 ka aayu-adhyay",
     paras: [
       "**Ayurdaya** yani aayu ka hisaab. BPHS ka 43va adhyay (sanskritdocuments e-text ki ginti) poora isi par hai — 78 shlok. Isme Parashar aayu jaanne ke kai tareeke dete hain aur saaf kehte hain ki ye vishay kathin hai (43.2-3).",
-      "Hamara calculator in mein se wo tareeka leta hai jo **bina kisi apne ank ke** chalta hai — teen jodon ka niyam (43.33-40). Isme ganit hamari pasand ka nahi, seedha shlok ka hai. Dasha ki paddhati samajhni ho to [Mahadasha Explained](/learn/mahadasha-explained) padhiye.",
+      "Hamara calculator in mein se wo tareeka leta hai jo **bina kisi apne ank ke** chalta hai — teen jodon ka niyam (43.33-40). Isme ganit hamari pasand ka nahi, seedha shlok ka hai. Dasha ki paddhati samajhni ho to Mahadasha Explained padhiye.",
       "Adhyay 43 ka aakhri hissa (43.59-78) yogon ki soochi hai — kaunsi graha-sthiti poorna aayu deti hai aur kaunsi dhyan dilati hai. Adhyay 44 maraka ka hai — kaunsa grah kab kasht de sakta hai. Calculator in teeno hisson ko ek saath jodta hai, aur har hisse ke saath uska shlok likhta hai.",
     ],
   },
@@ -155,7 +156,7 @@ const PILLAR: PillarSection[] = [
     h2: "Shani aur aayu — kya Shani hamesha umar ghatata hai?",
     paras: [
       "Nahi. Shani ka band neeche karna sirf ek khaas sthiti mein hai — jab wo faisla dene wale jode mein ho aur apni ya uchcha raashi mein na ho. Apni raashi (Makar, Kumbh) ya uchcha (Tula) mein Shani band nahi ghatata.",
-      "Shani ko har baat par dosh dena galat hai. Sade Sati ke dar par [Kya Sade Sati hamesha buri hai](/blog/is-sade-sati-always-bad) padhiye, aur apni chal rahi sade sati [Sade Sati Calculator](/calculators/free-sade-sati-calculator) se jaaniye.",
+      "Shani ko har baat par dosh dena galat hai. Sade Sati ke dar par Kya Sade Sati hamesha buri hai padhiye, aur apni chal rahi sade sati [Sade Sati Calculator](/calculators/free-sade-sati-calculator) se jaaniye.",
     ],
   },
   {
@@ -163,7 +164,7 @@ const PILLAR: PillarSection[] = [
     h2: "Guru lagna ya 7ve mein — aayu ka sahara",
     paras: [
       "Guru shubh grah hai. Lagna ya 7ve ghar mein, sirf shubh grahon ke saath ho to granth band ek shreni upar karta hai (43.48). Ye sahi mayne mein aayu ka sahara hai.",
-      "Guru ki bhoomika vistaar se [Guru Mahadasha](/blog/guru-mahadasha-wisdom-growth) mein hai. Guru ka ratna Pukhraj pehnna ho to pehle [Should I Wear Pukhraj](/calculators/free-should-i-wear-pukhraj) se jaanchiye.",
+      "Guru ki bhoomika vistaar se [Guru Mahadasha](/blog/guru-mahadasha-wisdom-growth) mein hai. Guru ka ratna Pukhraj pehnna ho to pehle Should I Wear Pukhraj se jaanchiye.",
     ],
   },
   {
@@ -171,7 +172,7 @@ const PILLAR: PillarSection[] = [
     h2: "8th house aur aayu — aathva bhav kya batata hai",
     paras: [
       "Aathva bhav **aayu-bhav** hai. 8vesh ki raashi pehle jode mein aati hai, aur 8ve ghar ki haalat maraka ke niyamon mein bhi dekhi jaati hai.",
-      "8ve ghar se jude doosre vishay — jaise pitra dosh — [8th house pitra dosh](/blog/pitra-dosh-in-8th-house) aur [Mangal 8ve ghar mein](/blog/mangal-dosh-8th-house-effects) mein samjhaye gaye hain. 8ve aur 12ve ghar ka karmic arth [yahan](/blog/past-life-karmic-bond-8th-12th-house-astrology) hai.",
+      "8ve ghar se jude doosre vishay — jaise pitra dosh — 8th house pitra dosh aur Mangal 8ve ghar mein mein samjhaye gaye hain. 8ve aur 12ve ghar ka karmic arth yahan hai.",
     ],
   },
   {
@@ -195,7 +196,7 @@ const PILLAR: PillarSection[] = [
     h2: "Poorna aayu ke yog — BPHS 43.60-65",
     paras: [
       "Granth kuch yog ginata hai jo poorna ya deergha aayu dete hain. Jaise **43.60**: kendra mein shubh grah hon aur lagnesh shubh ke saath ya Guru ki drishti mein ho. **43.61**: lagnesh kendra mein Guru ya Shukra ke saath. **43.65**: paap grah 3, 6, 11 mein aur shubh kendra-trikon mein, lagnesh balwaan.",
-      "Aapki kundali par jo yog sach mein lagte hain, sirf wahi report mein aate hain, shlok ke hawale ke saath. Granth ke yog-niyamon ka aam roop [Raj Yoga](/learn/raj-yoga) jaise pannon par bhi dekh sakte hain.",
+      "Aapki kundali par jo yog sach mein lagte hain, sirf wahi report mein aate hain, shlok ke hawale ke saath. Granth ke yog-niyamon ka aam roop Raj Yoga jaise pannon par bhi dekh sakte hain.",
     ],
   },
   {
@@ -229,7 +230,7 @@ const PILLAR: PillarSection[] = [
     h2: "2nd aur 7th house maraka kyun?",
     paras: [
       "Kyunki ye aayu-sthan (3 aur 8) ke 12ve ghar hain — BPHS 44.2. Jyotish mein kisi ghar se 12va ghar uska vyaya maana jaata hai.",
-      "7va ghar vivah ka bhi hai, isliye log ghabra jaate hain. Par maraka ka arth vivah se nahi judta. 7ve ghar ke doosre arth [7va ghar kamzor](/blog/7th-house-weak-marriage-delay-reasons) aur [Mangal 7ve ghar mein](/blog/mangal-dosh-7th-house-effects) mein hain.",
+      "7va ghar vivah ka bhi hai, isliye log ghabra jaate hain. Par maraka ka arth vivah se nahi judta. 7ve ghar ke doosre arth [7va ghar kamzor](/blog/7th-house-weak-marriage-delay-reasons) aur Mangal 7ve ghar mein mein hain.",
     ],
   },
   {
@@ -312,7 +313,7 @@ const PILLAR: PillarSection[] = [
     h2: "Aayu ke liye upay — BPHS graha-shanti",
     paras: [
       "BPHS ke graha-shanti adhyay har grah ke liye jaap ki sankhya, havan ki samidha aur daan batate hain — jaise Surya 7,000 jaap, Chandra 11,000, Mangal 10,000, Budh 9,000, Guru 19,000, Shukra 16,000, Shani 23,000, Rahu 18,000, Ketu 17,000. Mantra vaidik ya pauranik, maun rehkar.",
-      "Report aapke **mukhya maraka** grah ka upay deti hai. Upay dawa ki jagah nahi, dawa ke saath hai. Graha-shanti ke saath sade sati ke upay [yahan](/blog/sade-sati-remedies) hain.",
+      "Report aapke **mukhya maraka** grah ka upay deti hai. Upay dawa ki jagah nahi, dawa ke saath hai. Graha-shanti ke saath sade sati ke upay yahan hain.",
       "Upay ka kram: pehle mukhya maraka ki shanti, phir jo daur chal raha ho uske grah ki. Graha-shanti adhyay (BPHS) kehta hai ki shanti ka samay bhi dekha jaaye — tithi aur din achhe hon. Ek saath bahut saare upay karne se achha hai ek upay niyam aur shraddha se karna.",
     ],
   },
@@ -321,7 +322,7 @@ const PILLAR: PillarSection[] = [
     h2: "Mahamrityunjaya mantra — parampara",
     paras: [
       "Aayu aur sehat ke liye Mahamrityunjaya mantra **parampara** mein sabse prasiddh hai. Ye BPHS ka niyam nahi, lok-parampara hai — hum ise isi label ke saath batate hain.",
-      "Jaap shraddha se karein, par ilaaj kabhi na rokein. Mann ki shanti aur sehat ke rishte par [Kundli aur Mansik Swasthya](/blog/manasik-swasthya-kundli-se) padhiye.",
+      "Jaap shraddha se karein, par ilaaj kabhi na rokein. Mann ki shanti aur sehat ke rishte par Kundli aur Mansik Swasthya padhiye.",
     ],
   },
   {
@@ -329,7 +330,7 @@ const PILLAR: PillarSection[] = [
     h2: "Ratna aur aayu — pehle jaanch",
     paras: [
       "Ratna aayu nahi badhate; wo kamzor grah ko sahara dete hain. Galat grah ka ratna nuksaan bhi kar sakta hai.",
-      "Pehle jaanchiye: [Gemstone Calculator](/calculators/free-gemstone-calculator), [Should I Wear Neelam](/calculators/free-should-i-wear-neelam) aur [Neelam ke fayde-nuksaan](/blog/neelam-blue-sapphire-benefits-side-effects-hindi).",
+      "Pehle jaanchiye: [Gemstone Calculator](/calculators/free-gemstone-calculator), Should I Wear Neelam aur Neelam ke fayde-nuksaan.",
     ],
   },
   {
@@ -337,7 +338,7 @@ const PILLAR: PillarSection[] = [
     h2: "Sade Sati aur aayu — dar ki zaroorat nahi",
     paras: [
       "Sade Sati ko log aayu se jod dete hain. Granth ka aayu ka niyam sade sati par nahi, teen jodon aur maraka dasha par hai.",
-      "Sade Sati ke asar aur charan [Sade Sati ke charan](/blog/sade-sati-phases-which-is-worst) aur [Sade Sati — sehat, career, paisa](/blog/sade-sati-career-money-health-marriage) mein samjhaye gaye hain.",
+      "Sade Sati ke asar aur charan Sade Sati ke charan aur Sade Sati — sehat, career, paisa mein samjhaye gaye hain.",
     ],
   },
   {
@@ -345,7 +346,7 @@ const PILLAR: PillarSection[] = [
     h2: "Kaun si mahadasha sehat par asar daalti hai",
     paras: [
       "Jo grah maraka ho aur uski dasha mein paap grah ki antardasha chale — wahi saavdhaani ka samay. Ye grah par nirbhar hai, \"bure grah\" par nahi.",
-      "Grahon ki mahadasha ke saamanya asar: [Mangal Mahadasha](/blog/mangal-mahadasha-energy-anger), [Ketu Mahadasha](/blog/ketu-mahadasha-vairagya-symptoms), [Surya Mahadasha](/blog/surya-mahadasha-government-job), [Budh Mahadasha](/blog/budh-mahadasha-career-mercury) aur [Chandra Mahadasha](/blog/chandra-mahadasha-mental-health).",
+      "Grahon ki mahadasha ke saamanya asar: Mangal Mahadasha, [Ketu Mahadasha](/blog/ketu-mahadasha-vairagya-symptoms), [Surya Mahadasha](/blog/surya-mahadasha-government-job), [Budh Mahadasha](/blog/budh-mahadasha-career-mercury) aur [Chandra Mahadasha](/blog/chandra-mahadasha-mental-health).",
     ],
   },
   {
@@ -353,7 +354,7 @@ const PILLAR: PillarSection[] = [
     h2: "Health aur Ayushya — do alag calculator kyun",
     paras: [
       "Health calculator batata hai ki sharir kitna mazboot hai aur kin angon ka dhyan rakhein. Ayushya batata hai ki granth ke hisaab se aayu kis shreni mein hai aur kaunsa samay kathin hai. Sawaal alag, granth ka tareeka alag.",
-      "Dono saath chalaiye: [Health Prediction](/calculators/free-health-prediction-calculator) aur ye Life Span Calculator. Sehat ki poori jaankari [Health Astrology guide](/blog/vedic-health-astrology-kundli-guide) aur [Health Prediction Astrology](/learn/health-prediction-astrology) mein hai.",
+      "Dono saath chalaiye: [Health Prediction](/calculators/free-health-prediction-calculator) aur ye Life Span Calculator. Sehat ki poori jaankari Health Astrology guide aur Health Prediction Astrology mein hai.",
     ],
   },
   {
@@ -463,10 +464,7 @@ const COMPARE = [
 ];
 
 const READ_MORE = [
-  { href: "/learn/longevity-life-span-prediction", t: "Longevity & Vitality in Astrology" },
-  { href: "/blog/vedic-health-astrology-kundli-guide", t: "Health Astrology — Complete Guide" },
   { href: "/blog/shani-mahadasha-effects-guide", t: "Shani Mahadasha — asar aur upay" },
-  { href: "/learn/mahadasha-explained", t: "Mahadasha Explained" },
 ];
 
 const MORE_CALC = [

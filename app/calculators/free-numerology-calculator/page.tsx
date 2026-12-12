@@ -2,7 +2,8 @@
 
 // ============================================================
 // File: app/calculators/free-numerology-calculator/page.tsx
-// Version: v2.1 (03 Oct 2026) — Free Numerology Calculator (Mulank / Bhagyank / Naamank)
+// Version: v2.2 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+// (previous) Version: v2.1 (03 Oct 2026) — Free Numerology Calculator (Mulank / Bhagyank / Naamank)
 // NO VM, NO API — pure client-side date/name math (Cheiro / Vedic numerology)
 // CEO: Rohiit Gupta | Chief Vedic Architect | Trikaal Vaani
 // Changelog:
@@ -472,7 +473,7 @@ const SECTIONS: NmSection[] = [
     paras: [
       'Internet par "aapke mulank ke liye best career" jaisi soochiyaan bhari padi hain. Unka aadhaar kamzor hai aur wajah samajh leni chahiye.',
       'Paramapara jo kehti hai: mulank ka graha aapke jhukav mein dikhta hai — 5 (Budh) sanvaad aur vyapaar ki taraf, 8 (Shani) lambe anushasit kaam ki taraf, 3 (Guru) shiksha aur salah ki taraf. Ek mota sanket, aur bas.',
-      'Jo saaf hona chahiye: **duniya ke har nauve vyakti ka mulank aapka hi hai.** Agar mulank se career tay hota to karodon log ek hi kaam kar rahe hote. Career ka asli vishleshan **dasham bhaav, uska swami, Dasamsa (D-10) aur chal rahi dasha** se hota hai — aur wo har vyakti ka alag hai. Uske liye [Career Prediction Astrology](/learn/career-prediction-astrology) aur [Best career from your birth chart](/learn/best-career-birth-chart) hain.',
+      'Jo saaf hona chahiye: **duniya ke har nauve vyakti ka mulank aapka hi hai.** Agar mulank se career tay hota to karodon log ek hi kaam kar rahe hote. Career ka asli vishleshan **dasham bhaav, uska swami, Dasamsa (D-10) aur chal rahi dasha** se hota hai — aur wo har vyakti ka alag hai. Uske liye Career Prediction Astrology aur Best career from your birth chart hain.',
     ],
   },
   {
@@ -531,7 +532,7 @@ const SECTIONS: NmSection[] = [
     paras: [
       'Agar aapko **shubh din** ke prashn mein ruchi hai to [Lucky Day Calculator](/calculators/free-lucky-day-calculator) uske liye alag bana hai aur free hai.',
       'Agar aap **jyotish** ki taraf jaana chahte hain — jo isse gehra uttar deta hai — to [Kundali Calculator](/calculators/free-janam-kundali-calculator) se shuru kijiye, apni Chandra rashi [Rashi Calculator](/calculators/free-rashi-calculator) se dekhiye, aur nakshatra [Nakshatra Calculator](/calculators/free-nakshatra-calculator) se.',
-      'Aur agar prashn kisi khaas kshetra ka hai — kaunsa graha kamzor hai [Weak Planet Finder](/calculators/free-weak-planet-finder), kundali kitni mazboot hai [Kundali Strength Calculator](/calculators/free-kundali-strength-calculator), ya kaunsi dasha chal rahi hai [Dasha Calculator](/calculators/free-dasha-calculator) — sab free hain. Sidhant ke liye [Planets in Astrology](/learn/planets-in-astrology).',
+      'Aur agar prashn kisi khaas kshetra ka hai — kaunsa graha kamzor hai [Weak Planet Finder](/calculators/free-weak-planet-finder), kundali kitni mazboot hai [Kundali Strength Calculator](/calculators/free-kundali-strength-calculator), ya kaunsi dasha chal rahi hai [Dasha Calculator](/calculators/free-dasha-calculator) — sab free hain. Sidhant ke liye Planets in Astrology.',
     ],
   },
   {
@@ -575,15 +576,6 @@ const HUB_CALC: NmLink[] = [
 ];
 
 const HUB_LEARN: NmLink[] = [
-  { href: '/learn/planets-in-astrology', label: 'Planets in Astrology', note: 'Graha ka asli kaarakattva' },
-  { href: '/learn/nakshatra-guide', label: 'Nakshatra Guide', note: 'Naamkaran ka asli aadhaar' },
-  { href: '/learn/mahadasha-explained', label: 'Mahadasha explained', note: 'Samay jyotish se aata hai' },
-  { href: '/learn/shadbala-planetary-strength-vedic-astrology', label: 'Shadbala', note: 'Graha ka maapa hua bal' },
-  { href: '/learn/planetary-dignity-exaltation-debilitation', label: 'Dignity — uchch aur neech', note: 'Graha ki sthiti' },
-  { href: '/learn/raj-yoga', label: 'Raj Yoga', note: 'Yog ka sidhant' },
-  { href: '/learn/gemstone-astrology-vedic', label: 'Gemstone Astrology', note: 'Ratna ka aadhaar' },
-  { href: '/learn/how-to-wear-gemstone-vedic', label: 'Ratna pehanne ki vidhi', note: 'Faisle ke baad' },
-  { href: '/learn/child-birth-prediction', label: 'Child Birth Prediction', note: 'Bachche se jude prashn' },
 ];
 
 function NmRich({ text, k }: { text: string; k: string }) {
@@ -901,10 +893,12 @@ export default function FreeNumerologyCalculatorPage() {
                 <h3 className="mb-2 pb-1.5 text-sm font-bold border-b" style={{ color: '#e2e8f0', borderColor: 'rgba(212,175,55,0.25)' }}>Aur bhi free calculators</h3>
                 <NmHub items={HUB_CALC} />
               </div>
+              {HUB_LEARN.length > 0 && (
               <div>
                 <h3 className="mb-2 pb-1.5 text-sm font-bold border-b" style={{ color: '#e2e8f0', borderColor: 'rgba(212,175,55,0.25)' }}>Sidhant samjhiye</h3>
                 <NmHub items={HUB_LEARN} />
               </div>
+              )}
             </div>
           </section>
 
