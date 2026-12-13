@@ -1,7 +1,11 @@
 // ============================================================
 // File: app/calculators/free-janam-kundali-calculator/page.tsx
 // Purpose: Free AI Kundli Calculator — SEO/GEO/AEO/E-E-A-T page
-// Version: v3.3 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+// Version: v3.4 (13 Dec 2026) — Rohiit approved 13 Dec 2026 ("kindly do these 2 changes"): H1 "Janm" → "Janam"
+//   (Free Janam Kundli Online — Kundali Maker by Date of Birth) and 4 H2 wordings carry missing search
+//   terms (kundali making 40.5K, kundli in hindi 33.1K, कुंडली देखे ऑनलाइन 12.1K, free kundali prediction
+//   3.6K — Radar keyword_volume Oct 2026). Section ids, paragraphs, title, meta, form, JSON-LD unchanged.
+// (previous) Version: v3.3 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
 // (previous) Version: v3.2 (19 Oct 2026) — Radar 17 Oct Content Edit Brief (calc-kundali, rank 2): +4 H2,
 //   7 H2 renamed (ids unchanged except vs-astrosage -> tulna), +3 FAQ, competitor names removed
 //   from visible copy. NEW: dob-se-kundali (Date of birth से कुंडली कैसे निकाले 19), janam-kundli-kya
@@ -210,7 +214,7 @@ const SECTIONS: KcSection[] = [
   },
   {
     id: "online-kundali-maker",
-    h2: "Online Kundali Maker — Free Kundli by Date, Time and Place",
+    h2: "Online Kundali Maker — Free Kundali Making by Date, Time and Place",
     paras: [
       "This page is a free **online kundali maker**: enter your date of birth, exact time and place, and the free tier returns your birth chart — the **North Indian chart**, all nine planets with their **rashi, house, nakshatra, dignity and strength (Shadbala)**, and the **dasha running now**. No payment is needed for the chart itself.",
       "The chart is calculated with Swiss Ephemeris and Lahiri ayanamsa, the standard used in Indian astrology, so the planetary positions match any serious software to the minute. What separates a good kundali maker from a weak one is not the drawing but the inputs: a birth time off by 15 minutes can change the Lagna, so take the time from a birth certificate or hospital record if you can. Once the chart is ready, [Kundli check online](#kundli-check-online) on this page explains the five things to look at first.",
@@ -390,7 +394,7 @@ const SECTIONS: KcSection[] = [
   },
   {
     id: 'mobile-par-kundali',
-    h2: 'मोबाइल से कुंडली कैसे बनाएं और देखें — ऐप चाहिए?',
+    h2: 'कुंडली देखे ऑनलाइन — मोबाइल से बनाएं, ऐप चाहिए?',
     paras: [
       'यह प्रश्न बहुत खोजा जाता है, और उत्तर राहत देने वाला है: **किसी ऐप की ज़रूरत नहीं।**',
       'यह पेज मोबाइल ब्राउज़र में उसी तरह चलता है जैसे कंप्यूटर पर — वही गणना, वही Swiss Ephemeris, वही परिणाम। कोई डाउनलोड नहीं, कोई साइनअप नहीं, और फ़ोन में जगह भी नहीं जाती।',
@@ -498,7 +502,7 @@ const SECTIONS: KcSection[] = [
   },
   {
     id: 'kya-free-hai',
-    h2: 'Free Janam Kundali Analysis — is page par kya-kya milta hai, bilkul muft',
+    h2: 'Free Kundali Prediction ya Analysis? — is page par kya-kya free milta hai',
     paras: [
       'Poora page free hai. Milta hai: **lagna aur uska swami**, **Chandra rashi**, **Surya rashi**, **nakshatra aur pada**, **nau grahon ki sthiti degree ke saath**, unka **bhaav**, **vakri** hone ki sthiti, **dignity**, aur **chal rahi Mahadasha tatha Antardasha.**',
       'Koi signup nahi, koi card nahi, koi email nahi maanga jaata, aur koi hissa chhupa kar nahi rakha jaata.',
@@ -567,7 +571,7 @@ const SECTIONS: KcSection[] = [
   },
   {
     id: 'kundali-hindi',
-    h2: 'हिंदी में ऑनलाइन कुंडली कैसे बनाएं — भाषा से गणना बदलती है?',
+    h2: 'जन्म कुंडली हिंदी में (Kundli in Hindi) — भाषा से गणना बदलती है?',
     paras: [
       'यह प्रश्न बहुत खोजा जाता है और उत्तर सरल है: **नहीं, भाषा से गणना नहीं बदलती।**',
       'ग्रहों की स्थिति खगोलीय तथ्य है। मेष को अंग्रेज़ी में Aries कहें या तमिल में Mesham — राशि वही रहती है। इसी तरह गुरु, Jupiter और Brihaspati एक ही ग्रह हैं।',
@@ -678,7 +682,7 @@ export default function KundaliCalculatorPage() {
           </nav>
 
           <h1 className="text-3xl md:text-5xl font-serif font-bold mb-4" style={{ color: GOLD }}>
-            Free AI Kundli Calculator — Janm Kundali Online
+            Free Janam Kundli Online — Kundali Maker by Date of Birth
           </h1>
 
           <div className="tv-aeo-answer rounded-xl p-5 mb-6" style={{ background: 'rgba(212,175,55,0.06)', border: `1px solid rgba(212,175,55,0.2)` }}>
