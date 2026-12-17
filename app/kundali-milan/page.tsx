@@ -1,4 +1,8 @@
-// TRIKAL VAANI | app/kundali-milan/page.tsx | v2.7 (12 Dec 2026)
+// TRIKAL VAANI | app/kundali-milan/page.tsx | v2.8 (17 Dec 2026)
+// v2.8 (17 Dec 2026): Rohiit approved 17 Dec 2026: only 3 headings reworded for search terms —
+//   H1 → "Kundali Milan — Free Kundali Matching by Date of Birth (36 Guna)";
+//   H2 "36 Guna Ashtakoot Explained" → "36 Guna Ashtakoot Explained — Kundli Matching ke 8 Koot";
+//   H2 online-free-milan → adds "(Kundali Matching Online Free)". Title, meta, text, form untouched.
 // v2.7 (12 Dec 2026): Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden; the rashi-pair grid (12 links to /compatibility/<pair>, 410 Gone) and the "144 pages" sentence removed. Nothing else changed.
 // v2.6 (27 Nov 2026): hreflang hi-IN → /hi/kundali-milan removed (404). Rohiit approved. Nothing else changed.
 // v2.5 (21 Nov 2026): Radar 21 Nov (report 16) PUSH: +2 KM_SECTIONS H2 (कुंडली मिलान इन हिंदी
@@ -367,7 +371,7 @@ const KM_SECTIONS: KmSection[] = [
   },
   {
     id: 'online-free-milan',
-    h2: 'कुंडली मिलान ऑनलाइन फ्री — और "फ्री" में क्या मिलता है',
+    h2: 'कुंडली मिलान ऑनलाइन फ्री (Kundali Matching Online Free) — और "फ्री" में क्या मिलता है',
     paras: [
       '**मुफ्त में क्या मिलता है:** आठों कूट के अलग-अलग अंक, कुल 36 में से स्कोर, नाड़ी और भकूट की स्थिति, और सीधा निष्कर्ष। इसके लिए न साइनअप चाहिए, न कार्ड। गणना **स्विस एफेमेरिस** और **लाहिड़ी अयनांश** से होती है — वही मानक जो पेशेवर सॉफ्टवेयर इस्तेमाल करते हैं।',
       '**₹51 में क्या मिलता है:** आठों कूट के **मूल संस्कृत श्लोक** (मुहूर्त चिन्तामणि, विवाह प्रकरण) और उनका हिन्दी अर्थ, नाड़ी-भकूट-गण दोष और ग्रन्थ का परिहार, दोनों का **मांगलिक विश्लेषण**, युगल के लिए हिंग्लिश और माता-पिता के लिए शुद्ध हिन्दी संस्करण, और 10 उपाय। सप्तम भाव और नवमांश (D-9) का मिलान अष्टकूट से बाहर है — उसके लिए व्यक्तिगत परामर्श सबसे सही है।',
@@ -556,7 +560,7 @@ export default function KundaliMilanPage() {
                 Vedic Compatibility Matching
               </span>
               <h1 className="text-white text-3xl sm:text-4xl md:text-5xl font-serif font-bold leading-tight mb-4">
-                Kundali Milan - Free 36 Guna Matching & <span style={{ color: GOLD }}>Vedic Compatibility</span>
+                Kundali Milan — Free Kundali Matching by Date of Birth <span style={{ color: GOLD }}>(36 Guna)</span>
               </h1>
               <p style={{
                 color: '#94a3b8', fontSize: '15px', lineHeight: 1.7,
@@ -712,7 +716,7 @@ export default function KundaliMilanPage() {
                   The Eight Koots
                 </p>
                 <h2 className="text-white text-3xl font-serif font-bold mb-3">
-                  36 Guna Ashtakoot Explained
+                  36 Guna Ashtakoot Explained — Kundli Matching ke 8 Koot
                 </h2>
                 <p className="text-slate-400 text-sm max-w-2xl mx-auto">
                   The classical Ashtakoot system from Brihat Parashara Hora Shastra. Each koot measures one dimension of marriage compatibility. Maximum score: 36.
@@ -909,4 +913,4 @@ export default function KundaliMilanPage() {
   )
 }
 
-// END app/kundali-milan/page.tsx v1.3
+// END app/kundali-milan/page.tsx v2.8

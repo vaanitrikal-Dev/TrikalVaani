@@ -2,7 +2,11 @@
 
 // ============================================================
 // File: app/hast-rekha-calculator/HastRekhaClient.tsx
-// Version: 3.5 (12 Dec 2026) — Rohiit approved 12 Dec 2026: no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
+// Version: 3.6 (17 Dec 2026) — Rohiit approved 17 Dec 2026: only 2 headings reworded for search terms —
+//   H1 "Hast Rekha Calculator" → "Hast Rekha Calculator — Online Palm Reading by Photo";
+//   H2 "Haath Ki Rekhaen Kya Batati Hain?" → "Haath Ki Rekha Kya Batati Hai? — Bhagya Rekha, Dhan Rekha aur Aayu Rekha".
+//   No "AI" in H1 (report is granth-based since v3.0). Nothing else changed.
+// (previous) Version: 3.5 (12 Dec 2026) — Rohiit approved 12 Dec 2026: no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
 // (previous) Version: 3.4 (28 Oct 2026 — RESULT DIKHAO, BAHANA NAHI + 45s ANALYSIS) | 3.3 (28 Oct 2026 — JEEVAN KE SAWAAL + SHAADI KAB + SAAF PHOTO) | 3.2 (27 Oct 2026 — SHUBH VARSH JANM TITHI) | 3.1 (27 Oct 2026 — RETRY LINK) | 3.0 (27 Oct 2026 — HAST REKHA v3: GRANTH-AADHARIT, BINA AI) | v2.6 (11 Oct 2026 — GOOGLE PLAY BILLING) | v2.4 (29 Aug 2026 — INTERNATIONAL PAYMENT)
 // CEO: Rohiit Gupta | Chief Vedic Architect | Trikaal Vaani
 //
@@ -600,7 +604,7 @@ export default function HastRekhaClient({ faqs }: { faqs: FAQ[] }) {
               HASTASANJEEVANAM · ग्रंथ-आधारित
             </p>
             <h1 className="text-3xl md:text-5xl font-serif font-bold mb-4 leading-tight" style={{ color: GOLD }}>
-              Hast Rekha Calculator
+              Hast Rekha Calculator — Online Palm Reading by Photo
             </h1>
             <p className="text-base md:text-lg text-slate-300 max-w-xl mx-auto leading-relaxed">
               Bas hatheli ki photo — aur aapki report granth <strong>Hastasanjeevanam</strong> ke shlokon se:
@@ -758,7 +762,7 @@ export default function HastRekhaClient({ faqs }: { faqs: FAQ[] }) {
           </section>
 
           <section className="mt-12">
-            <h2 className="text-xl font-serif font-bold mb-4" style={{ color: GOLD }}>Haath Ki Rekhaen Kya Batati Hain?</h2>
+            <h2 className="text-xl font-serif font-bold mb-4" style={{ color: GOLD }}>Haath Ki Rekha Kya Batati Hai? — Bhagya Rekha, Dhan Rekha aur Aayu Rekha</h2>
             <p className="text-sm text-slate-400 leading-relaxed">
               Granth Hastasanjeevanam (3.3.6) ke anusaar Pitr Rekha (angoothe ko gherne wali) bachpan batati hai,
               Matr ya Dhan Rekha (hatheli ke beech ki aadi) jawani aur kamaai ka daur, aur Aayu Rekha (ungliyon ke neeche)

@@ -3,7 +3,11 @@
  * TRIKAL VAANI — Karmic Background Reading — SEO Landing Pillar
  * CEO & Chief Vedic Architect: Rohiit Gupta
  * File: app/karmic-background-reading/page.tsx
- * VERSION: 2.3 (12 Dec 2026) — Rohiit approved 12 Dec 2026: no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
+ * VERSION: 2.4 (17 Dec 2026) — Rohiit approved 17 Dec 2026: only 2 headings reworded for search terms —
+ *   H1 → "Karmic Background Reading — Past Life Karma by Date of Birth";
+ *   H2 "The 6 Karmic Dimensions" → "Past Life Karma in the Birth Chart — The 6 Karmic Dimensions".
+ *   (Page already reads purva janm — Phaladipika 14.24-25, BPHS 83.) Nothing else changed.
+ * (previous) VERSION: 2.3 (12 Dec 2026) — Rohiit approved 12 Dec 2026: no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
  * (previous) VERSION: 2.2 (18 Oct 2026) — Site menu (SiteNav) added — the page had no menu; pt-16 so the
  *   fixed 64px menu does not cover content (the page's own hero <header> stays, now below the menu).
  *   Nothing else changed.
@@ -117,7 +121,7 @@ export default function KarmicLandingPage() {
             Trikaal Vaani · BPHS · Phaladipika
           </div>
           <h1 className="text-3xl sm:text-5xl font-semibold leading-tight">
-            Karmic Background <span style={{ color: GOLD }}>Reading</span>
+            Karmic Background <span style={{ color: GOLD }}>Reading</span> — Past Life Karma by Date of Birth
           </h1>
           <p className="mt-4 text-gray-400 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
             Understand a person’s karmic patterns — personality, loyalty, money, family and marriage outlook —
@@ -143,7 +147,7 @@ export default function KarmicLandingPage() {
 
       {/* 6 DIMENSIONS EXPLAINED (EEAT depth) */}
       <section className="max-w-3xl mx-auto px-5 py-10">
-        <h2 className="text-2xl font-semibold text-center mb-2">The 6 Karmic Dimensions</h2>
+        <h2 className="text-2xl font-semibold text-center mb-2">Past Life Karma in the Birth Chart — The 6 Karmic Dimensions</h2>
         <p className="text-center text-gray-400 text-sm mb-8">Each dimension is read from specific houses and planets, per BPHS, Phaladipika and Jataka Parijata.</p>
         <div className="space-y-4">
           {DIMENSIONS.map((d, i) => (

@@ -2,7 +2,10 @@
 
 // ============================================================
 // File: app/calculators/free-upay-calculator/page.tsx
-// Version: v2.2 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
+// Version: v2.3 (17 Dec 2026) — Rohiit approved 17 Dec 2026: only 1 heading reworded for search terms —
+//   H2 "चट मंगनी पट विवाह के उपाय — vivah mein deri" → "चट मंगनी पट विवाह के उपाय — तुरंत शादी के उपाय"
+//   (the section text already says "turant shaadi ke upay"). Section id unchanged. Nothing else changed.
+// (previous) Version: v2.2 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden. Nothing else changed.
 // (previous) Version: v2.1 — Upay Calculator — 11 Oct 2026
 //   v2.1 (11 Oct, UpayCalculator v1.3 + VM v5.1 ke saath):
 //         * Mangal jap 10,000 → 11,000 (Rohiit).
@@ -298,7 +301,7 @@ const SECTIONS: Section[] = [
   // ───────── 6. Vivah aur rishte ─────────
   {
     id: 'jaldi-shaadi-ke-upay',
-    h2: 'चट मंगनी पट विवाह के उपाय — vivah mein deri',
+    h2: 'चट मंगनी पट विवाह के उपाय — तुरंत शादी के उपाय',
     paras: [
       '**Chat mangni pat vivah ke upay** aur **turant shaadi ke upay** sabse zyada khoje jaate hain. Hamari library mein vivah-deri ke 36 upay hain. Ek misaal Kaushika Sutra (9.6-9.7) se: roz subah kaanse ya peetal ke lote mein jal lein, Atharvaveda 1.6 **«शं नो देवीर् अभिष्टय»** shuru aur ant mein bol kar abhimantrit karein, phir piyein.',
       'Doosra — snaan ka upay (Kaushika 9.7, 54.5): Atharvaveda 1.33 **«शिवेन मा चक्षुषा पश्यतापः»** se snaan-jal abhimantrit karke nahaayein, baad mein chandan lagaayein. Shaadi ka yog kab ban raha hai, ye [Shadi Kab Hogi Calculator](/calculators/free-shadi-kab-hogi-calculator) se dekhein.',
@@ -732,4 +735,4 @@ export default function FreeUpayCalculatorPage() {
     </>
   );
 }
-// END — app/calculators/free-upay-calculator/page.tsx v2.1
+// END — app/calculators/free-upay-calculator/page.tsx v2.3
