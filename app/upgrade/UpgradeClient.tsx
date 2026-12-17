@@ -5,9 +5,21 @@
  * TRIKAL VAANI — Upgrade Client (Rs.51 Deep Reading unlock)
  * CEO & Chief Vedic Architect: Rohiit Gupta
  * File: app/upgrade/UpgradeClient.tsx
- * VERSION: 1.2 (11 Nov 2026)
+ * VERSION: 1.3 (17 Dec 2026)
  * SIGNED: ROHIIT GUPTA, CEO
  * ============================================================
+ * v1.3 (17 Dec 2026, Rohiit approved) — INTERNATIONAL BUYERS GET PAYPAL.
+ *   17 Dec ko UK ke ek buyer ko yahan Razorpay mila aur unka card mana ho
+ *   gaya (Razorpay account international card nahi leta). Ab page /api/geo se
+ *   desh poochhta hai (BirthForm v9.1 jaisa). India ke bahar wale visitor ko
+ *   Razorpay button ki jagah <PayPalCheckout productKey="deep"> ($7) dikhta
+ *   hai; payment ke baad wahi rasta jo BirthForm.handlePayPalPaid mein live
+ *   hai: /api/verify-payment { paypal_order_id, productKey:'deep' } →
+ *   /api/predict { paypalVerification: { paypal_order_id, amount } }.
+ *   `?intl=1` India se PayPal view test karne ke liye (sirf rupee→dollar).
+ *   India ka Razorpay path (startUpgrade) aur Play app path (startPlayUpgrade)
+ *   EK LINE NAHI BADLE. Geo fail ho to India maana jaata hai (purana behaviour).
+ *
  * v1.2 (11 Nov 2026) — report/result par jaana ab window.location.assign aur
  *   "Poori Reading Kholein" plain <a> (poora page load). In-app navigation
  *   par [slug] chunk double-encoded (%255Bslug%255D) → 404 → "Application
@@ -46,13 +58,14 @@
  * ============================================================
  */
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { loadRazorpayScript, openRazorpayCheckout } from '@/lib/razorpay-helper'
 import type { UpgradeSeed } from './page'
 import { usePlayApp } from '@/components/payment/usePlayApp'                          // v1.1
 import { isPlayBillingAvailable, purchaseWithPlay, PLAY_PRODUCTS } from '@/lib/play-billing' // v1.1
+import PayPalCheckout, { type PayPalProof } from '@/components/payment/PayPalCheckout'    // v1.3
 
 const GOLD = '#D4AF37'
 
@@ -89,6 +102,29 @@ export default function UpgradeClient({ seed }: { seed: UpgradeSeed | null }) {
   // v1.1 — true SIRF Play Store app ke andar. Early return se pehle, taaki
   // har render mein hooks ki ginti same rahe.
   const inPlayApp = usePlayApp()
+
+  // v1.3 — desh check (BirthForm v9.1 jaisa). null = abhi pata nahi.
+  // Geo fail ho to India maana jaata hai, yaani purana Razorpay behaviour.
+  // Play app ke andar PayPal KABHI nahi: pehle app check, app ho to geo skip
+  // (usePlayApp async hai, isliye PayPal ek pal ke liye bhi na dikhe).
+  const [isIndia, setIsIndia] = useState<boolean | null>(null)
+  useEffect(() => {
+    let cancelled = false
+    isPlayBillingAvailable()
+      .catch(() => false)
+      .then((app) => {
+        if (cancelled) return
+        if (app) { setIsIndia(true); return }
+        const forced = new URLSearchParams(window.location.search).get('intl') === '1'
+        if (forced) { setIsIndia(false); return }
+        return fetch('/api/geo')
+          .then((r) => r.json())
+          .then((g) => { if (!cancelled) setIsIndia(g?.isIndia !== false) })
+      })
+      .catch(() => { if (!cancelled) setIsIndia(true) })
+    return () => { cancelled = true }
+  }, [])
+  const showPayPal = !inPlayApp && isIndia === false
 
   /* ── Recovery screen: bad or missing link ─────────────────── */
   if (!seed || !seed.birthData) {
@@ -225,6 +261,72 @@ export default function UpgradeClient({ seed }: { seed: UpgradeSeed | null }) {
       return
     }
     await startUpgrade()
+  }
+
+  /* ── v1.3: PayPal (international) — runs after PayPal took the money ── */
+  // Same sequence as BirthForm.handlePayPalPaid (live since Aug 2026).
+  const onPayPalPaid = async (proof: PayPalProof) => {
+    setError(null)
+    setBusy(true)
+    try {
+      const verifyRes = await fetch('/api/verify-payment', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ paypal_order_id: proof.paypal_order_id, productKey: 'deep' }),
+      })
+      if (!verifyRes.ok) {
+        const e = await verifyRes.json().catch(() => ({}))
+        setError(e.error || 'Payment received but could not be verified. Please WhatsApp us — do not pay again.')
+        setBusy(false)
+        return
+      }
+
+      setWorking(true)
+      const ticker = setInterval(() => setStepIdx((i) => (i + 1) % STEPS.length), 15000)
+      try {
+        const res = await fetch('/api/predict', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            sessionId: generateSessionId(),
+            domainId: seed.domainId,
+            domainLabel: seed.domainLabel,
+            predictionTier: 'paid',
+            paymentVerification: null,
+            paypalVerification: { paypal_order_id: proof.paypal_order_id, amount: proof.usdCents },
+            birthData: seed.birthData,
+            userContext: seed.userContext,
+            person2Data: null,
+            numerologyCompatibility: null,
+          }),
+        })
+        const data = await res.json().catch(() => ({} as any))
+        clearInterval(ticker)
+        if (!res.ok) {
+          setError(data?.error || 'Reading could not be generated. Your payment is safe — please WhatsApp us.')
+          setWorking(false)
+          setBusy(false)
+          return
+        }
+        const publicSlug = data?._meta?.publicSlug ?? null
+        const predictionId = data?._meta?.predictionId ?? null
+        if (publicSlug) window.location.assign(`/report/${publicSlug}`)
+        else if (predictionId) window.location.assign(`/result/${predictionId}`)
+        else {
+          setError('Reading was created but not saved. Please WhatsApp us — we will send it right away.')
+          setWorking(false)
+          setBusy(false)
+        }
+      } catch {
+        clearInterval(ticker)
+        setError('Network error. Your payment is safe — please WhatsApp us.')
+        setWorking(false)
+        setBusy(false)
+      }
+    } catch {
+      setError('Payment flow error. Please WhatsApp us before paying again.')
+      setBusy(false)
+    }
   }
 
   /* ── Payment + paid generation ────────────────────────────── */
@@ -414,20 +516,37 @@ export default function UpgradeClient({ seed }: { seed: UpgradeSeed | null }) {
         ))}
       </div>
 
-      <button
-        type="button"
-        onClick={onUnlockClick}
-        disabled={busy}
-        style={{ ...btnStyle, opacity: busy ? 0.6 : 1, border: 'none' }}
-      >
-        {busy ? 'Payment khul raha hai...' : '🔓 Unlock Karein — ₹51'}
-      </button>
+      {showPayPal ? (
+        // v1.3 — international visitor: PayPal ($7), card works without a PayPal account.
+        <div style={{ maxWidth: '360px', margin: '8px auto 0' }}>
+          <PayPalCheckout
+            productKey="deep"
+            onPaid={onPayPalPaid}
+            onError={(m) => setError(m)}
+            disabled={busy}
+          />
+          <p style={{ margin: '10px 0 0', color: '#475569', fontSize: '11px' }}>
+            One-time · Instant access · PayPal secure (card accepted)
+          </p>
+        </div>
+      ) : (
+        <>
+          <button
+            type="button"
+            onClick={onUnlockClick}
+            disabled={busy || (!inPlayApp && isIndia === null)}
+            style={{ ...btnStyle, opacity: busy ? 0.6 : 1, border: 'none' }}
+          >
+            {busy ? 'Payment khul raha hai...' : '🔓 Unlock Karein — ₹51'}
+          </button>
 
-      <p style={{ margin: '10px 0 0', color: '#475569', fontSize: '11px' }}>
-        {inPlayApp
-          ? 'One-time · Secure payment via Google Play. Instant unlock.'
-          : 'One-time · Instant access · Razorpay secure'}
-      </p>
+          <p style={{ margin: '10px 0 0', color: '#475569', fontSize: '11px' }}>
+            {inPlayApp
+              ? 'One-time · Secure payment via Google Play. Instant unlock.'
+              : 'One-time · Instant access · Razorpay secure'}
+          </p>
+        </>
+      )}
 
       {error && <ErrorLine text={error} />}
       <WhatsAppLine />
@@ -531,4 +650,4 @@ const btnStyle: React.CSSProperties = {
   cursor: 'pointer',
   boxShadow: '0 0 30px rgba(212,175,55,0.35)',
 }
-// END — app/upgrade/UpgradeClient.tsx v1.2
+// END — app/upgrade/UpgradeClient.tsx v1.3
