@@ -2,7 +2,11 @@
 
 // ============================================================
 // File: app/calculators/free-manglik-dosh-calculator/page.tsx
-// Version: 2.6 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden; no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
+// Version: 2.7 (17 Dec 2026) — Rohiit approved 17 Dec 2026: only 3 H2 reworded for search terms (ids unchanged):
+//   'मांगलिक होने के लक्षण…पहचान' → 'मांगलिक दोष के लक्षण — और "मांगलिक लड़की कैसी होती है" वाला सवाल';
+//   'कैसे पता करें कि मंगल दोष है?' → 'कुंडली में मंगल दोष कैसे पता करें? (Manglik Dosh in Kundli)';
+//   'आंशिक (लो) मांगलिक दोष क्या है?' → '… — Anshik Manglik Kya Hota Hai'. FAQ, text, title untouched.
+// (previous) Version: 2.6 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden; no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
 // (previous) Version: 2.5 (8 Nov 2026) — Radar weekly job cycle 2026-11-07: +1 H2 (Date of Birth से मांगलिक कैसे निकालें — Hindi language twin of 'check-by-dob') +1 FAQ
 // (previous) Version: 2.4 (19 Oct 2026 — Radar 17 Oct PUSH: +2 H2 'Kya Main Manglik Hoon' + 'मांगलिक कैलकुलेटर', +2 FAQ, competitor-name H2 removed)
 //   Finding: the other PUSH keywords (How is manglik dosh calculated, कैसे पता करें, check online)
@@ -375,7 +379,7 @@ const PILLAR: PillarSection[] = [
   },
   {
     id: 'lakshan-pehchan',
-    h2: 'मांगलिक होने के लक्षण — और "मांगलिक लड़की की पहचान" वाला सवाल',
+    h2: 'मांगलिक दोष के लक्षण — और "मांगलिक लड़की कैसी होती है" वाला सवाल',
     paras: [
       'यह सवाल बहुत खोजा जाता है, और इसका ईमानदार जवाब असहज करने वाला है: **मांगलिक होने की कोई शारीरिक, चेहरे की या स्वभाव की पहचान नहीं होती।** न रंग से, न चाल से, न बोलने के ढंग से। यह पूरी तरह **कुंडली का गणित** है — मंगल किस भाव में हैं, बस इतना। जो कोई कहे कि वह देखकर बता सकता है, वह अनुमान लगा रहा है।',
       'और यह भी कहना जरूरी है: यह खोज लगभग हमेशा **लड़की** के लिए की जाती है, लड़के के लिए नहीं। जबकि मांगलिक दोष का गणित दोनों के लिए बिल्कुल एक जैसा है, और आँकड़ों में यह पुरुषों और स्त्रियों में समान रूप से मिलता है। इसी असंतुलन के कारण हर साल बहुत से अच्छे रिश्ते सिर्फ एक शब्द पर टूट जाते हैं — बिना गंभीरता जाँचे, बिना भंग देखे।',
@@ -424,7 +428,7 @@ const PILLAR: PillarSection[] = [
   },
   {
     id: 'kaise-pata-karein',
-    h2: 'कैसे पता करें कि मंगल दोष है?',
+    h2: 'कुंडली में मंगल दोष कैसे पता करें? (Manglik Dosh in Kundli)',
     paras: [
       'सबसे तेज तरीका ऊपर वाला कैलकुलेटर है — बीस सेकंड, मुफ्त, और भंग सहित। पर अगर आप **खुद जाँचना** चाहते हैं तो विधि यह है, और यह सीखने लायक है।',
       '**पहला कदम:** अपनी कुंडली बनाइए — [मुफ्त कुंडली कैलकुलेटर](/calculators/free-janam-kundali-calculator) से, भाव सहित। **दूसरा कदम:** देखिए मंगल किस **भाव** में हैं, राशि में नहीं। भाव की गिनती लग्न से शुरू होती है — लग्न पहला भाव, उससे अगला दूसरा, और इसी तरह। **तीसरा कदम:** अगर वह भाव 1, 2, 4, 7, 8 या 12 में से है, तो मांगलिक दोष है। **चौथा कदम, और यही सबसे जरूरी है:** भंग जाँचिए — क्या मंगल मेष, वृश्चिक या मकर में हैं, क्या गुरु या चंद्र की दृष्टि उन पर है।',
@@ -477,7 +481,7 @@ const PILLAR: PillarSection[] = [
   },
   {
     id: "aanshik-manglik",
-    h2: "आंशिक (लो) मांगलिक दोष क्या है?",
+    h2: "आंशिक (लो) मांगलिक दोष क्या है? — Anshik Manglik Kya Hota Hai",
     paras: [
       "\"आंशिक\" या \"लो मांगलिक\" शास्त्र का शब्द नहीं, व्यवहार का है — इसका अर्थ है ऐसा मंगल दोष जो मौजूद तो है पर कमज़ोर है। तीन स्थितियों में ऐसा कहा जाता है: **मंगल दूसरे या बारहवें भाव में हों** (कम गंभीरता), **दोष केवल लग्न से बन रहा हो पर चंद्र और शुक्र से नहीं**, या **कोई आंशिक भंग मौजूद हो।**",
       "आंशिक दोष के लिए अलग उपाय नहीं हैं — ऊपर वाले उपाय ही काफ़ी हैं, और अक्सर कुछ करने की ज़रूरत भी नहीं होती। मिलान में आंशिक मांगलिक और ग़ैर-मांगलिक का विवाह आम तौर पर स्वीकार किया जाता है — विस्तार मांगलिक और ग़ैर-मांगलिक का विवाह में है।",

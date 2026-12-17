@@ -2,7 +2,12 @@
 
 // ============================================================
 // File: app/calculators/free-dasha-calculator/page.tsx
-// Version: 4.6 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden; no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
+// Version: 4.7 (17 Dec 2026) — Rohiit approved 17 Dec 2026: only headings reworded for search terms (ids unchanged):
+//   H1 → "Free Vimshottari Dasha Calculator — Mahadasha, Antardasha & Pratyantar";
+//   H2 'राहु की महादशा — 18 साल…' → 'राहु की महादशा के लक्षण (Rahu Mahadasha Effects) — 18 साल, सबसे अप्रत्याशित';
+//   H2 'बाकी ग्रहों की महादशा — एक नज़र में' → 'गुरु, शुक्र, बुध और बाकी ग्रहों की महादशा — एक नज़र में'.
+//   JSON-LD name, FAQ, text, title untouched.
+// (previous) Version: 4.6 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden; no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
 // (previous) Version: 4.5 (8 Nov 2026) — Radar weekly job cycle 2026-11-07: +2 H2 (antardasha calculator online free — length formula; Free Mahadasha and Antardasha analysis — three checks) +2 FAQ
 // (previous) Version: 4.4 (19 Oct 2026) — Shani lagna rule corrected to BPHS 34.23 (Vrishabh = rajyogkarak; Tula, Kumbh shubh;
 //   Makar = lagnesh), matching the Neelam page. 3 lines changed, nothing else.
@@ -392,7 +397,7 @@ const PILLAR: DzSection[] = [
   },
   {
     id: 'rahu-mahadasha',
-    h2: 'राहु की महादशा — 18 साल, सबसे अप्रत्याशित',
+    h2: 'राहु की महादशा के लक्षण (Rahu Mahadasha Effects) — 18 साल, सबसे अप्रत्याशित',
     paras: [
       '**राहु की महादशा 18 साल की होती है** और इसका स्वभाव सबसे कम अनुमान लगाने योग्य है। राहु छाया ग्रह हैं — उनका कोई राशि-स्वामित्व नहीं, इसलिए उनका फल इस पर निर्भर करता है कि वे **किस भाव में, किसके साथ, और किसकी राशि में** बैठे हैं।',
       'जो लक्षण सबसे आम हैं: अचानक उन्नति या अचानक गिरावट, विदेश या परंपरा से बाहर के अवसर, तकनीक और नए क्षेत्रों की ओर झुकाव, और साथ ही **भ्रम** — यह लगना कि जो दिख रहा है वह वास्तविकता से बड़ा है। राहु बढ़ा-चढ़ा कर दिखाते हैं, और यही उनका सबसे बड़ा जोखिम है।',
@@ -401,7 +406,7 @@ const PILLAR: DzSection[] = [
   },
   {
     id: 'baaki-mahadasha',
-    h2: 'बाकी ग्रहों की महादशा — एक नज़र में',
+    h2: 'गुरु, शुक्र, बुध और बाकी ग्रहों की महादशा — एक नज़र में',
     paras: [
       'नीचे हर ग्रह की अवधि और उसका मुख्य स्वभाव है। याद रखिए — यह **सामान्य प्रवृत्ति** है; आपके लिए फल आपके लग्न और उस ग्रह की स्थिति से बदलेगा।',
       '**गुरु (16 साल)** — विस्तार, ज्ञान, संतान, धर्म; आमतौर पर सबसे शुभ माना जाता है: [गुरु महादशा](/blog/guru-mahadasha-wisdom-growth)। **शुक्र (20 साल)** — सबसे लंबी; प्रेम, विवाह, सुख-सुविधा, कला। **बुध (17 साल)** — बुद्धि, संवाद, व्यापार, लेखन: [बुध महादशा](/blog/budh-mahadasha-career-mercury)। **चंद्र (10 साल)** — मन, माता, भावनाएँ; मानसिक उतार-चढ़ाव का दौर: [चंद्र महादशा](/blog/chandra-mahadasha-mental-health)।',
@@ -705,7 +710,7 @@ export default function FreeDashaCalculatorPage() {
           </nav>
 
           <h1 className="text-3xl md:text-5xl font-serif font-bold mb-4" style={{ color: GOLD }}>
-            Free Dasha Calculator — Mahadasha, Antardasha &amp; Pratyantar
+            Free Vimshottari Dasha Calculator — Mahadasha, Antardasha &amp; Pratyantar
           </h1>
 
           <div className="tv-aeo-answer rounded-xl p-5 mb-6" style={{ background: 'rgba(212,175,55,0.06)', border: `1px solid rgba(212,175,55,0.2)` }}>

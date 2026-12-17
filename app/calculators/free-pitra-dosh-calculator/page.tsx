@@ -2,7 +2,11 @@
 
 // ============================================================
 // File: app/calculators/free-pitra-dosh-calculator/page.tsx
-// Version: v2.6 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden; no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
+// Version: v2.7 (17 Dec 2026) — Rohiit approved 17 Dec 2026: only 3 H2 reworded for search terms (ids unchanged):
+//   'पितृ दोष क्या होता है?' → '… (Pitra Dosh Kya Hota Hai)'; 'पितृ दोष के लक्षण और उपाय' → '… (Pitra Dosh Ke Lakshan)';
+//   'Pitru Dosha Effects — Where It Actually Shows Up' → 'Pitra Dosh Symptoms and Effects — Where It Actually Shows Up'.
+//   FAQ, text, title untouched.
+// (previous) Version: v2.6 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden; no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
 // (previous) Version: v2.5 (15 Nov 2026) — Radar 14 Nov (report 15): +0 H2 (every report intent already has an H2),
 //   +3 FAQ (पितृ दोष कब खत्म होता है, How long does Pitra Dosh last, Pitra Dosh symptoms EN). No new verse.
 // (previous) Version: v2.4 (07 Nov 2026) — Radar 31 Oct + 7 Nov: +2 H2 (14 types calculator — what it actually checks,
@@ -368,7 +372,7 @@ const PILLAR: PillarSection[] = [
   },
   {
     id: 'lakshan-aur-upay',
-    h2: 'पितृ दोष के लक्षण और उपाय',
+    h2: 'पितृ दोष के लक्षण और उपाय (Pitra Dosh Ke Lakshan)',
     paras: [
       'लक्षण पहले, और बिना बढ़ा-चढ़ाकर: सबसे आम शिकायत है **बार-बार एक ही तरह की रुकावट** — काम बनते-बनते रुक जाना, वह भी बिना किसी साफ बाहरी कारण के। इसके बाद आते हैं संतान या विवाह में विलंब, घर-परिवार में लगातार अनबन, और पितृ पक्ष या अमावस्या के आसपास असामान्य बेचैनी या पूर्वजों से जुड़े सपने।',
       'अब सावधानी, क्योंकि यहीं सबसे ज्यादा गलत निदान होता है: **ये सारे लक्षण [शनि की साढ़े साती](/calculators/free-sade-sati-calculator), कमजोर ग्रह-बल, या [काल सर्प दोष](/calculators/free-kaal-sarp-dosh-calculator) से भी आ सकते हैं।** लक्षण देखकर खुद पर पितृ दोष का लेबल लगा लेना गलती है — इसीलिए ऊपर का कैलकुलेटर चलाइए, अनुमान नहीं। दोनों में फर्क कैसे करें, यह काल सर्प दोष बनाम पितृ दोष साफ करता है। पूरे तेरह लक्षण पितृ दोष के 10 लक्षण में दिए हैं।',
@@ -395,7 +399,7 @@ const PILLAR: PillarSection[] = [
   },
   {
     id: 'kya-hota-hai',
-    h2: 'पितृ दोष क्या होता है?',
+    h2: 'पितृ दोष क्या होता है? (Pitra Dosh Kya Hota Hai)',
     paras: [
       '**पितृ दोष तब बनता है जब कुंडली में सूर्य या नवम भाव पर राहु, केतु या शनि का प्रभाव पड़े।** सूर्य पितृ कारक है — पिता और पूर्वजों का प्रतिनिधि — और नवम भाव पितृ स्थान कहलाता है। इनमें से किसी पर छाया ग्रह या शनि की छाया पड़ना, शास्त्र में पूर्वजों से जुड़े अधूरे कर्म का संकेत माना गया है।',
       'शब्द का अर्थ भी यही बताता है: **पितृ** यानी पूर्वज, **दोष** यानी कमी — दंड नहीं, कमी। यह किसी पाप की सज़ा नहीं, बल्कि एक अधूरा हिसाब है जो पीढ़ी से पीढ़ी चला आ रहा है। यही कारण है कि इसके उपाय दंडात्मक नहीं बल्कि पूरक हैं — तर्पण, दान, सेवा। पूरा शास्त्रीय आधार पितृ दोष: लक्षण, कारण, प्रभाव व उपाय में है।',
@@ -483,7 +487,7 @@ const PILLAR: PillarSection[] = [
   },
   {
     id: 'pitru-dosha-effects',
-    h2: 'Pitru Dosha Effects — Where It Actually Shows Up',
+    h2: 'Pitra Dosh Symptoms and Effects — Where It Actually Shows Up',
     paras: [
       'The effect most consistently reported is **repetition**: the same category of obstacle returning, in a way that starts to feel patterned rather than accidental. A deal collapses at signature stage; then another one does. That repeating quality, more than any single misfortune, is what classical texts associate with an ancestral pattern.',
       'Beyond that, effects cluster in four areas. **Children and lineage** — delay in conception or in marriage, which is why the 5th house placement is the most searched of all. **Career and money** — steady effort producing unsteady results, covered honestly in Pitra Dosh, Career and Money. **Family harmony** — recurring friction with the paternal side specifically. And **health of the father or father-figure**, since the Sun is the karaka.',

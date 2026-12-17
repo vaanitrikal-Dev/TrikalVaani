@@ -2,7 +2,11 @@
 
 // ============================================================
 // File: app/calculators/free-kaal-sarp-dosh-calculator/page.tsx
-// Version: v2.6 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden; no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
+// Version: v2.7 (17 Dec 2026) — Rohiit approved 17 Dec 2026: only 2 H2 reworded for search terms (ids unchanged):
+//   'types-english' → "Types of Kaal Sarp Dosh — All 12 by Rahu's House: Anant, Kulik, Takshak, Karkotak and More";
+//   'puja-nashik' → "Kaal Sarp Dosh Puja in Nashik (Trimbakeshwar) and Ujjain — Cost and What to Check Before You Book"
+//   (section already names Ujjain and the cost range). FAQ, text, title untouched.
+// (previous) Version: v2.6 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden; no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
 // (previous) Version: v2.5 (15 Nov 2026) — Radar 14 Nov (report 15): +2 H2 ('puja-benefits', 'puja-at-home' = PUSH kw
 //   'Can Kaal Sarp Dosh Puja be done at home'), +3 FAQ, +2 verses (Phaladipika 26.50, 26.49 — conduct/japa,
 //   not Kaal Sarp itself). Skipped: Trimbakeshwar cost/reviews/best pandit (no sourced fact). Form/API unchanged.
@@ -497,7 +501,7 @@ const PILLAR: PillarSection[] = [
   },
   {
     id: "types-english",
-    h2: "Types of Kaal Sarp Dosh — All 12, by Rahu's House",
+    h2: "Types of Kaal Sarp Dosh — All 12 by Rahu's House: Anant, Kulik, Takshak, Karkotak and More",
     paras: [
       "There are **twelve types, and the type is decided only by the house Rahu sits in** — not by Ketu, not by the zodiac sign. Rahu in the 1st is **Anant**, 2nd **Kulik**, 3rd **Vasuki**, 4th **Shankhpal**, 5th **Padma**, 6th **Mahapadma**, 7th **Takshak**, 8th **Karkotak**, 9th **Shankhachur**, 10th **Ghatak**, 11th **Vishdhar** and 12th **Sheshnag**. The Hindi table in the section above links each type to its own guide.",
       "Because houses come from the birth time, a 15-minute error can change the Lagna and with it the whole type — which is why the calculator asks for an exact time. The name also does not tell you how hard it is: Mahapadma sounds heavy, yet Rahu in the 6th often helps win over competition. The complete English guide is 12 Types of Kaal Sarp Dosh.",
@@ -521,7 +525,7 @@ const PILLAR: PillarSection[] = [
   },
   {
     id: "puja-nashik",
-    h2: "Kaal Sarp Dosh Puja in Nashik (Trimbakeshwar) — What to Check Before You Book",
+    h2: "Kaal Sarp Dosh Puja in Nashik (Trimbakeshwar) and Ujjain — Cost and What to Check Before You Book",
     paras: [
       "**Trimbakeshwar near Nashik**, one of the twelve Jyotirlingas, is the best-known place for Kaal Sarp shanti puja, followed by Ujjain (Mahakaleshwar), Prayagraj and Kalahasti. The puja is traditionally done **once in a life**, usually on a single day, often timed to Amavasya, Nag Panchami or a Monday. It is a valid option — but **not compulsory**: the scriptures do not say Kaal Sarp shanti is possible only at one place, and 40 days of regular jaap at home is equally accepted.",
       "Before you book, check three things. **(1)** Run the calculator above — if the result is \"No\", no puja is needed at all. **(2)** Check for cancellation (bhang). **(3)** Ask for the full cost in writing before travelling; quotes from ten thousand to over a lakh are common, often without anyone checking your chart. Reviews online are mixed precisely because many people did the puja for a dosha they did not have. The Hindi section [निवारण कहां होता है](#nivaran-kahan) covers the places in more detail.",

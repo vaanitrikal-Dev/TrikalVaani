@@ -2,7 +2,11 @@
 
 // ============================================================
 // File: app/calculators/free-sade-sati-calculator/page.tsx
-// Version: v2.6 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden; no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
+// Version: v2.7 (17 Dec 2026) — Rohiit approved 17 Dec 2026: only 2 H2 reworded for search terms (ids unchanged):
+//   'meen-kab-tak' → "Meen Rashi Sade Sati Start and End Date — Kab Tak Rahegi?" (section gives 29 Apr 2022 → 17 Apr 2030);
+//   'kumbh-2026' → "Kumbh Rashi Sade Sati 2026 — Kab Khatam Hogi Aur Is Saal Kaun Sa Charan?" (section gives 23 Feb 2028).
+//   FAQ, text, title untouched.
+// (previous) Version: v2.6 (12 Dec 2026) — Rohiit approved 12 Dec 2026: links to pages taken off the site (410/404: learn, compatibility, swapna symbols, dated panchang, city/domain pages, unapproved blog posts) removed — link text kept, emptied link lists hidden; no false review claim ("Reviewed/Verified by Rohiit" → "Published by" / "Guided by Rohiit" / "Method by"). Nothing else changed.
 // (previous) Version: v2.5 (15 Nov 2026) — Radar 14 Nov (report 15) PUSH: +2 H2 ('mesh-kab-tak', 'kumbh-2026'), +3 FAQ,
 //   +2 verses (Phaladipika 26.49, 26.22). Dates reused from SADE_SATI_DATES / existing sections only.
 // Version (previous): v2.4 (07 Nov 2026) — Radar 31 Oct + 7 Nov: +3 H2, +3 FAQ, +1 verse (Phaladipika 26.25), +5 inline links
@@ -565,7 +569,7 @@ const PILLAR: PillarSection[] = [
   },
   {
     id: "kumbh-2026",
-    h2: "Kumbh Rashi Sade Sati 2026 — Is Saal Kaun Sa Charan Aur Kya Asar?",
+    h2: "Kumbh Rashi Sade Sati 2026 — Kab Khatam Hogi Aur Is Saal Kaun Sa Charan?",
     paras: [
       "Seedha jawab: **2026 bhar Kumbh rashi Sade Sati ke teesre yaani antim charan (avaroh) mein hai** — Shani Meen mein, jo Kumbh se 2nd bhaav (paisa, parivar aur vaani) hai. Is saal Shani ka vakri daur (27 July se 11 December 2026) bhi poora Meen ke andar hai, isliye 2026 mein charan nahi badalta. Badlav 2027 mein shuru hoga: Shani 3 June 2027 ko Mesh mein jaayenge, 20 October 2027 ko laut aayenge, aur Kumbh ki Sade Sati **23 February 2028** ko poori hogi. Apni sateek tareekh aur bache din upar wale calculator se dekhiye.",
       "Granth is charan ki disha bhi batata hai. Phaladipika (adhyaya 26, shlok 22) gochar ke Shani ka phal Chandra Rashi se kram se ginaata hai, aur doosre sthan ke liye kehta hai **धनसुतविहतिं** — dhan aur santaan se jude kaamon mein rukawat. Isi liye 2026 mein Kumbh walon ki chinta zyada paise aur parivar-santaan ki hoti hai, mann ki kam. Yeh rukawat hai, nuksaan ka faisla nahi — kitni lagegi yeh aapki kundali mein Shani ke bal par nirbhar hai, jo [Graha Bal Calculator](/calculators/free-graha-bal-calculator) dikhata hai. Is charan ke paanch-hisson wale upay upar [Shani Ki Sade Sati Ke Upay — Kumbh Rashi Ke Liye](#kumbh-upay) mein hain, aur Shani ke agle gochar ka poora chitra [Shani Gochar 2027](/blog/shani-gochar-2027-sampoorna-margdarshan) mein.",
@@ -591,7 +595,7 @@ const PILLAR: PillarSection[] = [
   },
   {
     id: "meen-kab-tak",
-    h2: "Meen Rashi Sade Sati Kab Tak Rahegi? — 2nd Phase End Date",
+    h2: "Meen Rashi Sade Sati Start and End Date — Kab Tak Rahegi?",
     paras: [
       "Meen rashi par Sade Sati **29 April 2022** se chal rahi hai aur **17 April 2030** ko poori hogi. Abhi doosra yaani **shikhar charan** chal raha hai — Shani seedhe Meen par. Yeh charan **3 June 2027** ko pehli baar badlega jab Shani Mesh mein jaayenge, 20 October 2027 ko vakri hokar Shani Meen mein laut aayenge, aur **23 February 2028** ko pakka teesra charan shuru hoga.",
       "Teesre charan mein Shani Meen se doosre bhaav (Mesh) mein honge — yeh dhan, parivar aur vaani ka bhaav hai, isliye dabav mann se hatkar hisaab-kitaab par aata hai. Ek baat jo raahat deti hai: shikhar charan ka sabse bhaari hissa beech mein hota hai, ant mein nahi. Poora vivaran Meen Rashi Sade Sati mein hai.",
