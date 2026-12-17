@@ -5,9 +5,14 @@
  * TRIKAL VAANI — Upgrade Client (Rs.51 Deep Reading unlock)
  * CEO & Chief Vedic Architect: Rohiit Gupta
  * File: app/upgrade/UpgradeClient.tsx
- * VERSION: 1.3 (17 Dec 2026)
+ * VERSION: 1.4 (17 Dec 2026)
  * SIGNED: ROHIIT GUPTA, CEO
  * ============================================================
+ * v1.4 (17 Dec 2026, Rohiit approved) — heading mein naam ki jagah email na
+ *   dikhe: UK buyer ne naam ke khaane mein email daala tha, heading
+ *   "Nmg…@gmail.com ji — …" ban gayi. Ab personName mein '@' ho to sirf
+ *   "Poora Jawab Unlock Karein". Payment code EK LINE NAHI BADLA.
+ *
  * v1.3 (17 Dec 2026, Rohiit approved) — INTERNATIONAL BUYERS GET PAYPAL.
  *   17 Dec ko UK ke ek buyer ko yahan Razorpay mila aur unka card mana ho
  *   gaya (Razorpay account international card nahi leta). Ab page /api/geo se
@@ -485,7 +490,7 @@ export default function UpgradeClient({ seed }: { seed: UpgradeSeed | null }) {
     <Shell>
       <div style={{ fontSize: '40px', marginBottom: '12px' }}>🔓</div>
       <h1 style={h1Style}>
-        {seed.personName
+        {seed.personName && !seed.personName.includes('@') // v1.4
           ? `${seed.personName} ji — Poora Jawab Unlock Karein`
           : 'Poora Jawab Unlock Karein'}
       </h1>
@@ -650,4 +655,4 @@ const btnStyle: React.CSSProperties = {
   cursor: 'pointer',
   boxShadow: '0 0 30px rgba(212,175,55,0.35)',
 }
-// END — app/upgrade/UpgradeClient.tsx v1.3
+// END — app/upgrade/UpgradeClient.tsx v1.4
