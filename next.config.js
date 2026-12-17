@@ -3,11 +3,34 @@
  * 🔱 TRIKAL VAANI — CEO PROTECTION HEADER 🔱
  * ============================================================================
  * File:        next.config.js
- * Version:     v2.1 — Noida / Gurgaon / Ghaziabad local pages redirect to /astrologer-delhi
- * Date:        2026-11-12
+ * Version:     v2.2 — 49 redirects that ended on a closed page now go to a live, matching page
+ * Date:        2026-12-17
  * Owner:       Rohiit Gupta, Chief Vedic Architect
  *
  * WHERE THIS FILE GOES: repo root -> next.config.js  (replace existing file)
+ *
+ * CHANGES vs v2.1 — 17 Dec 2026 (Rohiit approved 17 Dec 2026, "Dono sath"):
+ *   After the 12 Dec fresh start, many old redirects landed on pages that now answer
+ *   410/404 (/career, /wealth, /home, /legal, /family, /marriage, /health, /learn/*,
+ *   unpublished /blog/* Hindi twins), and the 5 city pages made two hops
+ *   (/astrologer-noida -> /astrologer-delhi -> /contact). Live-tested 17 Dec 2026.
+ *   Retargeted ONLY where a live page covers the same topic (all verified 200):
+ *     5 city pages            -> /contact (one hop)
+ *     career (5)              -> /services/career-pivot
+ *     wealth (7 + 2 Hindi)    -> /services/wealth-reading
+ *     property (4 + 1 + 8 Hindi) -> /services/property-yog (page covers dispute, land, videsh)
+ *     kundali Hindi (3)       -> /calculators/free-janam-kundali-calculator
+ *     construction, vehicle   -> /calculators/free-shubh-muhurat-calculator (has bhoomi pujan, vahan)
+ *     saturn-transit-2026 (3) -> /calculators/free-sade-sati-calculator
+ *     ascendant-lagna -> lagna calc, nakshatra-guide -> nakshatra calc, moon-sign -> rashi calc,
+ *     health-prediction-astrology -> health calc, number-of-children + child-birth-prediction ->
+ *     santan yog calc, second-marriage-possibility -> second marriage calc,
+ *     kundali-mein-vivah-yog -> shadi kab hogi calc, shadbala grah bal -> graha bal calc.
+ *   LEFT AS THEY WERE (17, no matching live page): what-is-vedic-astrology,
+ *   planets-in-astrology, navamsa-chart-guide, business-success, family-life, legal-case,
+ *   4 Hindi blog twins (12 bhav, 9 grah, dosh kaise dekhein, janm samay), and 7 festival
+ *   URLs (they work again when the festival comes inside the 92-day window).
+ *   Nothing else changed.
  *
  * CHANGES vs v2.0 — 12 Nov 2026 (Rohiit approved, Google thin-content recovery):
  *   /astrologer-noida, /astrologer-gurgaon, /astrologer-ghaziabad were 54% the same
@@ -226,8 +249,8 @@ const nextConfig = {
       // ══════════════════════════════════════════════════════════════
       {
         source: '/learn/saturn-transit-2026',
-        destination: '/blog/saturn-transit-2026',
-        permanent: true, // 301 — page never existed at /learn/, content lives at /blog/
+        destination: '/calculators/free-sade-sati-calculator', // v2.2 — /blog/saturn-transit-2026 is 404 now
+        permanent: true, // 301 — page never existed at /learn/
       },
       {
         source: '/learn/raksha-bandhan-shubh-muhurat-2026',
@@ -256,31 +279,33 @@ const nextConfig = {
       },
 
       // ── HINDI SLUG RENAME (3 Sep 2026) — Kundali Authority Hub (10) ──
-      { source: '/blog/kundali-kaise-dekhein-step-by-step-hindi', destination: '/blog/kundali-kaise-dekhein-step-by-step', permanent: true },
+      // v2.2 (17 Dec 2026): the Hindi-slug blog destinations below are unpublished (404) now;
+      // retargeted to a live page on the same topic where one exists, else left unchanged.
+      { source: '/blog/kundali-kaise-dekhein-step-by-step-hindi', destination: '/calculators/free-janam-kundali-calculator', permanent: true }, // v2.2
       { source: '/blog/kundali-ke-12-bhav-hindi', destination: '/blog/kundali-ke-12-bhav', permanent: true },
       { source: '/blog/kundali-ke-9-grah-hindi', destination: '/blog/kundali-ke-9-grah', permanent: true },
-      { source: '/blog/free-kundli-kitni-sahi-hoti-hai-hindi', destination: '/blog/free-kundli-kitni-sahi-hoti-hai', permanent: true },
-      { source: '/blog/kundali-mein-shadbala-grah-bal-hindi', destination: '/blog/kundali-mein-shadbala-grah-bal', permanent: true },
-      { source: '/blog/kundali-mein-dhan-yog-hindi', destination: '/blog/kundali-mein-dhan-yog', permanent: true },
+      { source: '/blog/free-kundli-kitni-sahi-hoti-hai-hindi', destination: '/calculators/free-janam-kundali-calculator', permanent: true }, // v2.2
+      { source: '/blog/kundali-mein-shadbala-grah-bal-hindi', destination: '/calculators/free-graha-bal-calculator', permanent: true }, // v2.2
+      { source: '/blog/kundali-mein-dhan-yog-hindi', destination: '/services/wealth-reading', permanent: true }, // v2.2
       { source: '/blog/kundali-mein-dosh-kaise-dekhein-hindi', destination: '/blog/kundali-mein-dosh-kaise-dekhein', permanent: true },
-      { source: '/blog/kundali-mein-vivah-yog-hindi', destination: '/blog/kundali-mein-vivah-yog', permanent: true },
+      { source: '/blog/kundali-mein-vivah-yog-hindi', destination: '/calculators/free-shadi-kab-hogi-calculator', permanent: true }, // v2.2
       { source: '/blog/kundali-janm-samay-shuddhata-hindi', destination: '/blog/kundali-janm-samay-shuddhata', permanent: true },
-      { source: '/blog/janam-kundali-hindi', destination: '/blog/meri-janam-kundali', permanent: true },
+      { source: '/blog/janam-kundali-hindi', destination: '/calculators/free-janam-kundali-calculator', permanent: true }, // v2.2
 
-      // ── Property Learn Hub (10) ──
-      { source: '/blog/property-prediction-astrology-hindi', destination: '/blog/sampatti-bhavishyavani-jyotish', permanent: true },
-      { source: '/blog/will-i-own-a-house-hindi', destination: '/blog/kya-mera-ghar-hoga', permanent: true },
-      { source: '/blog/best-time-to-buy-property-hindi', destination: '/blog/sampatti-kharidne-ka-sabse-accha-samay', permanent: true },
-      { source: '/blog/property-investment-prediction-hindi', destination: '/blog/sampatti-nivesh-bhavishyavani', permanent: true },
-      { source: '/blog/multiple-properties-yoga-hindi', destination: '/blog/kai-sampattiyon-ka-yog', permanent: true },
-      { source: '/blog/property-dispute-prediction-hindi', destination: '/blog/sampatti-vivad-bhavishyavani', permanent: true },
-      { source: '/blog/foreign-property-prediction-hindi', destination: '/blog/videsh-mein-sampatti-bhavishyavani', permanent: true },
-      { source: '/blog/renovation-construction-timing-hindi', destination: '/blog/grih-nirman-aur-navinikaran-ka-samay', permanent: true },
-      { source: '/blog/land-dispute-resolution-hindi', destination: '/blog/bhoomi-vivad-samadhan', permanent: true },
-      { source: '/blog/vehicle-purchase-prediction-hindi', destination: '/blog/vahan-kharid-bhavishyavani', permanent: true },
+      // ── Property Learn Hub (10) ── v2.2: all -> /services/property-yog except construction/vehicle -> shubh muhurat
+      { source: '/blog/property-prediction-astrology-hindi', destination: '/services/property-yog', permanent: true }, // v2.2
+      { source: '/blog/will-i-own-a-house-hindi', destination: '/services/property-yog', permanent: true }, // v2.2
+      { source: '/blog/best-time-to-buy-property-hindi', destination: '/services/property-yog', permanent: true }, // v2.2
+      { source: '/blog/property-investment-prediction-hindi', destination: '/services/property-yog', permanent: true }, // v2.2
+      { source: '/blog/multiple-properties-yoga-hindi', destination: '/services/property-yog', permanent: true }, // v2.2
+      { source: '/blog/property-dispute-prediction-hindi', destination: '/services/property-yog', permanent: true }, // v2.2
+      { source: '/blog/foreign-property-prediction-hindi', destination: '/services/property-yog', permanent: true }, // v2.2
+      { source: '/blog/renovation-construction-timing-hindi', destination: '/calculators/free-shubh-muhurat-calculator', permanent: true }, // v2.2
+      { source: '/blog/land-dispute-resolution-hindi', destination: '/services/property-yog', permanent: true }, // v2.2
+      { source: '/blog/vehicle-purchase-prediction-hindi', destination: '/calculators/free-shubh-muhurat-calculator', permanent: true }, // v2.2
 
       // ── Wealth Learn Hub (1) ──
-      { source: '/blog/wealth-prediction-astrology-hindi', destination: '/blog/dhan-bhavishyavani-jyotish', permanent: true },
+      { source: '/blog/wealth-prediction-astrology-hindi', destination: '/services/wealth-reading', permanent: true }, // v2.2
 
       // NOTE (5 Sep 2026): the /learn/sibling-prediction-astrology?lang=hi ->
       // /blog/kitne-bhai-bahan-honge-kundali-se redirect lives in middleware.ts
@@ -289,13 +314,14 @@ const nextConfig = {
       // ══════════════════════════════════════════════════════════════
       // v1.8 BLOCK A — 55 legacy root URLs from the GSC 404 export.
       // Every destination curl-verified 200 on 5 Sep 2026.
+      // v2.2 (17 Dec 2026): lines marked v2.2 retargeted — their old destination answers 410/404 now.
       // ══════════════════════════════════════════════════════════════
       { source: '/what-is-vedic-astrology', destination: '/learn/what-is-vedic-astrology', permanent: true },
-      { source: '/ascendant-lagna', destination: '/learn/ascendant-lagna', permanent: true },
+      { source: '/ascendant-lagna', destination: '/calculators/free-lagna-calculator', permanent: true }, // v2.2
       { source: '/planets-in-astrology', destination: '/learn/planets-in-astrology', permanent: true },
-      { source: '/nakshatra-guide', destination: '/learn/nakshatra-guide', permanent: true },
+      { source: '/nakshatra-guide', destination: '/calculators/free-nakshatra-calculator', permanent: true }, // v2.2
       { source: '/navamsa-chart-guide', destination: '/learn/navamsa-chart-guide', permanent: true },
-      { source: '/moon-sign', destination: '/learn/moon-sign', permanent: true },
+      { source: '/moon-sign', destination: '/calculators/free-rashi-calculator', permanent: true }, // v2.2
       { source: '/sade-sati-calculator', destination: '/calculators/free-sade-sati-calculator', permanent: true },
       { source: '/rashi-calculator', destination: '/calculators/free-rashi-calculator', permanent: true },
       { source: '/nakshatra-calculator', destination: '/calculators/free-nakshatra-calculator', permanent: true },
@@ -309,44 +335,44 @@ const nextConfig = {
       { source: '/about', destination: '/founder', permanent: true },
       { source: '/privacy-policy', destination: '/privacy', permanent: true },
       { source: '/refund-policy', destination: '/refund', permanent: true },
-      { source: '/astrologer-gurugram', destination: '/astrologer-delhi', permanent: true }, // v2.1
-      { source: '/astrologer-noida', destination: '/astrologer-delhi', permanent: true }, // v2.1
-      { source: '/astrologer-gurgaon', destination: '/astrologer-delhi', permanent: true }, // v2.1
-      { source: '/astrologer-ghaziabad', destination: '/astrologer-delhi', permanent: true }, // v2.1
+      { source: '/astrologer-gurugram', destination: '/contact', permanent: true }, // v2.2 (was 2 hops via /astrologer-delhi)
+      { source: '/astrologer-noida', destination: '/contact', permanent: true }, // v2.2
+      { source: '/astrologer-gurgaon', destination: '/contact', permanent: true }, // v2.2
+      { source: '/astrologer-ghaziabad', destination: '/contact', permanent: true }, // v2.2
       { source: '/astrologer-chennai', destination: '/services', permanent: true },
       { source: '/astrologer-ahmedabad', destination: '/services', permanent: true },
-      { source: '/astrologer-faridabad', destination: '/astrologer-delhi', permanent: true },
-      { source: '/career-prediction-astrology', destination: '/career', permanent: true },
-      { source: '/promotion-prediction-astrology', destination: '/career', permanent: true },
-      { source: '/best-career-birth-chart', destination: '/career', permanent: true },
-      { source: '/private-job-vs-business-prediction', destination: '/career', permanent: true },
-      { source: '/digital-career', destination: '/career', permanent: true },
+      { source: '/astrologer-faridabad', destination: '/contact', permanent: true }, // v2.2
+      { source: '/career-prediction-astrology', destination: '/services/career-pivot', permanent: true }, // v2.2
+      { source: '/promotion-prediction-astrology', destination: '/services/career-pivot', permanent: true }, // v2.2
+      { source: '/best-career-birth-chart', destination: '/services/career-pivot', permanent: true }, // v2.2
+      { source: '/private-job-vs-business-prediction', destination: '/services/career-pivot', permanent: true }, // v2.2
+      { source: '/digital-career', destination: '/services/career-pivot', permanent: true }, // v2.2
       { source: '/business-success-prediction', destination: '/business', permanent: true },
-      { source: '/health-prediction-astrology', destination: '/health', permanent: true },
+      { source: '/health-prediction-astrology', destination: '/calculators/free-health-prediction-calculator', permanent: true }, // v2.2
       { source: '/family-life-prediction-astrology', destination: '/family', permanent: true },
-      { source: '/number-of-children-prediction', destination: '/family', permanent: true },
-      { source: '/child-birth-prediction', destination: '/family', permanent: true },
-      { source: '/second-marriage-possibility', destination: '/marriage', permanent: true },
+      { source: '/number-of-children-prediction', destination: '/calculators/free-santan-yog-calculator', permanent: true }, // v2.2
+      { source: '/child-birth-prediction', destination: '/calculators/free-santan-yog-calculator', permanent: true }, // v2.2
+      { source: '/second-marriage-possibility', destination: '/calculators/free-second-marriage-calculator', permanent: true }, // v2.2
       { source: '/legal-case-prediction', destination: '/legal', permanent: true },
-      { source: '/land-dispute-resolution', destination: '/legal', permanent: true },
-      { source: '/dhan-yoga', destination: '/wealth', permanent: true },
-      { source: '/dhan-yoga-analysis', destination: '/wealth', permanent: true },
-      { source: '/millionaire-yoga-prediction', destination: '/wealth', permanent: true },
-      { source: '/sudden-wealth-prediction', destination: '/wealth', permanent: true },
-      { source: '/wealth-growth-timing', destination: '/wealth', permanent: true },
-      { source: '/financial-loss-prediction', destination: '/wealth', permanent: true },
-      { source: '/investment-success-prediction', destination: '/wealth', permanent: true },
-      { source: '/property-prediction-astrology', destination: '/home', permanent: true },
-      { source: '/property-investment-prediction', destination: '/home', permanent: true },
-      { source: '/real-estate-success-prediction', destination: '/home', permanent: true },
-      { source: '/best-time-to-buy-property', destination: '/home', permanent: true },
-      { source: '/saturn-transit-2026', destination: '/blog/saturn-transit-2026', permanent: true },
+      { source: '/land-dispute-resolution', destination: '/services/property-yog', permanent: true }, // v2.2
+      { source: '/dhan-yoga', destination: '/services/wealth-reading', permanent: true }, // v2.2
+      { source: '/dhan-yoga-analysis', destination: '/services/wealth-reading', permanent: true }, // v2.2
+      { source: '/millionaire-yoga-prediction', destination: '/services/wealth-reading', permanent: true }, // v2.2
+      { source: '/sudden-wealth-prediction', destination: '/services/wealth-reading', permanent: true }, // v2.2
+      { source: '/wealth-growth-timing', destination: '/services/wealth-reading', permanent: true }, // v2.2
+      { source: '/financial-loss-prediction', destination: '/services/wealth-reading', permanent: true }, // v2.2
+      { source: '/investment-success-prediction', destination: '/services/wealth-reading', permanent: true }, // v2.2
+      { source: '/property-prediction-astrology', destination: '/services/property-yog', permanent: true }, // v2.2
+      { source: '/property-investment-prediction', destination: '/services/property-yog', permanent: true }, // v2.2
+      { source: '/real-estate-success-prediction', destination: '/services/property-yog', permanent: true }, // v2.2
+      { source: '/best-time-to-buy-property', destination: '/services/property-yog', permanent: true }, // v2.2
+      { source: '/saturn-transit-2026', destination: '/calculators/free-sade-sati-calculator', permanent: true }, // v2.2
       { source: '/navratri-astrology-2026', destination: '/events/sharad-navratri-2026', permanent: true },
       { source: '/guru-purnima-astrology', destination: '/events/guru-purnima-2026', permanent: true },
       { source: '/amavasya-significance-astrology', destination: '/panchang', permanent: true },
       { source: '/report', destination: '/pricing', permanent: true },
       { source: '/blog/rahu-ketu-axis-2026-karmic-shift', destination: '/blog', permanent: true },
-      { source: '/blog/shani-gochar-2026-saturn-transit', destination: '/blog/saturn-transit-2026', permanent: true },
+      { source: '/blog/shani-gochar-2026-saturn-transit', destination: '/calculators/free-sade-sati-calculator', permanent: true }, // v2.2
       { source: '/learn/raksha-bandhan-swapna-shastra', destination: '/swapna', permanent: true },
 
       // ══════════════════════════════════════════════════════════════
