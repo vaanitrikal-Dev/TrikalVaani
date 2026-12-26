@@ -2,7 +2,11 @@
 // 🔱 TRIKAAL VAANI — CEO PROTECTION HEADER
 // ════════════════════════════════════════════════════════════════════
 // File:    app/rashifal/[date]/page.tsx
-// Version: v1.3 (12 Dec 2026) — only TODAY's /rashifal/<date> stays live (older/future dates answer
+// Version: v1.4 (26 Dec 2026) — Rohiit approved 26 Dec 2026 ("Rashifal ko abhi hatado"): the daily
+//          rashifal is AI-written and not reviewed by him, so every /rashifal/<date> page is now
+//          robots noindex (still open for visitors) and left out of the sitemap (app/sitemap.ts v10.8).
+//          Bring it back only after the Google penalty is lifted and he decides. Nothing else changed.
+// (previous) Version: v1.3 (12 Dec 2026) — only TODAY's /rashifal/<date> stays live (older/future dates answer
 //          410 Gone, middleware v1.4, Rohiit approved 12 Dec). "Explore More" links moved off removed
 //          pages (/panchang/<date>, /career, /wealth, /marriage, /health, /spirituality — all gone) to
 //          live pages; footer "Prepared by" → "Published by" (no false authorship/review claim).
@@ -161,10 +165,10 @@ export async function generateMetadata(props: { params: Promise<{ date: string }
       images: [OG_IMAGE],
     },
     robots: {
-      index: true,
+      index: false, // v1.4 — AI-written daily page, not reviewed: kept out of Google (Rohiit, 26 Dec 2026)
       follow: true,
       googleBot: {
-        index: true,
+        index: false, // v1.4
         follow: true,
         "max-video-preview": -1,
         "max-image-preview": "large",

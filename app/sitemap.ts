@@ -1,4 +1,12 @@
 /* ═══════════════════════════════════════════════════════════════════════════
+   v10.8 — 26 December 2026 — today's /rashifal/<date> is no longer emitted
+   (approved by Rohiit 26 Dec 2026, "Rashifal ko abhi hatado"): the daily
+   rashifal is AI-written and not reviewed by him, so the page is robots
+   noindex (app/rashifal/[date]/page.tsx v1.4). RASHIFAL_INDEXABLE = false
+   below; set it back to true only when he decides. Nothing else changed.
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ═══════════════════════════════════════════════════════════════════════════
    v10.7 — 12 December 2026 (evening) — more families off the site (approved by
    Rohiit 12 Dec 2026): the 15 domain pages (/career …) and the 9
    /calculators/free-should-i-wear-* pages answer 410 Gone, /astrologer-delhi
@@ -1359,14 +1367,18 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Exactly one URL: today's dated page. See the header note for why the
   // bare /rashifal hub, the 83 cached past dates and the on-demand future
   // dates are all deliberately excluded.
-  const rashifalGen = await readRashifalGeneratedAt(todayISO());
-  entries.push({
-    url: `${BASE}/rashifal/${todayISO()}`,
-    lastModified: latest(rashifalGen) ?? today,
-    changeFrequency: 'daily',
-    priority: 0.7,
-  });
-  console.log('[sitemap] rashifal OK — 1 URL');
+  // v10.8 — not emitted: the page is robots noindex (AI-written, not reviewed).
+  const RASHIFAL_INDEXABLE = false;
+  if (RASHIFAL_INDEXABLE) {
+    const rashifalGen = await readRashifalGeneratedAt(todayISO());
+    entries.push({
+      url: `${BASE}/rashifal/${todayISO()}`,
+      lastModified: latest(rashifalGen) ?? today,
+      changeFrequency: 'daily',
+      priority: 0.7,
+    });
+    console.log('[sitemap] rashifal OK — 1 URL');
+  }
 
   // ── Public report pages ────────────────────────────────────────────
   const reports = await readReportSlugs();

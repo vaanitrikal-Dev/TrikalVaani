@@ -1,7 +1,8 @@
 // ════════════════════════════════════════════════════════════════════════════
 // 🔱 TRIKAAL VAANI — CEO PROTECTION HEADER
 // File:     lib/public-blog.ts
-// Version:  v1.0 (12 Dec 2026) — NEW. Which /blog/<slug> pages are public.
+// Version:  v1.1 (26 Dec 2026) — 9 posts Rohiit approved 15–25 Dec added (101 now). Nothing else changed.
+// (previous) Version: v1.0 (12 Dec 2026) — NEW. Which /blog/<slug> pages are public.
 // Owner:    Rohiit Gupta, Chief Vedic Architect
 //
 // Since 12 Dec 2026 (app/blog/[slug]/page.tsx v4.4) only blog posts Rohiit
@@ -11,7 +12,7 @@
 // is shown as plain text (no link to a 404 page).
 //
 // SOURCE: select slug from blog_posts where is_published and noindex = false,
-// run 12 Dec 2026 (92 rows). When Rohiit approves more posts, add their slugs
+// run 12 Dec 2026 (92 rows); re-run 26 Dec 2026 (101 rows). When Rohiit approves more posts, add their slugs
 // here in the next deploy — until then those calculator mentions stay plain text.
 // ════════════════════════════════════════════════════════════════════════════
 
@@ -26,14 +27,18 @@ export const PUBLIC_BLOG_SLUGS: ReadonlySet<string> = new Set<string>([
   'amavasya-tarpan-remedies',
   'amavasya-tarpan-remedies-hindi',
   'animal-dreams-meaning-hindu-astrology',
+  'best-pitra-dosh-remedies-hindi',
   'bete-ki-shaadi-mein-deri-ke-karan-aur-upay',
   'bhakoot-dosh-explained',
   'bhakoot-dosh-explained-hindi',
   'budh-mahadasha-career-mercury',
   'business-loss-astrology-kab-tak-chalega',
   'chandra-mahadasha-mental-health',
+  'chat-mangni-pat-vivah-ke-upay',
+  'datta-jayanti-par-ghee-ka-diya-upay',
   'death-in-dream-meaning-hindu-astrology',
   'december-2026-vivah-muhurat',
+  'dhanu-sankranti-2026',
   'dream-timing-brahma-muhurat-astrology',
   'durghatna-yog-vedic-jyotish-mangal-rahu-ketu-guide',
   'ex-wapas-aayega-ya-nahi-astrology',
@@ -47,7 +52,9 @@ export const PUBLIC_BLOG_SLUGS: ReadonlySet<string> = new Set<string>([
   'is-mahine-ki-amavasya-kab-hai',
   'is-rahu-ketu-transit-2026-dangerous',
   'january-2027-vivah-muhurat',
+  'jeevan-rekha-life-line-matlab',
   'karz-mukti-ke-liye-jyotish-upay',
+  'karz-mukti-ramban-upay',
   'karz-mukti-remedies-astrology',
   'karz-mukti-remedies-astrology-hindi',
   'ketu-mahadasha-vairagya-symptoms',
@@ -58,11 +65,13 @@ export const PUBLIC_BLOG_SLUGS: ReadonlySet<string> = new Set<string>([
   'makar-sankranti-2027',
   'mangal-dosh-marriage-compatibility',
   'mangal-dosh-marriage-compatibility-hindi',
+  'mangal-dosh-remedies-hindi',
   'mesh-mein-shani-neech-2027',
   'mithun-rashi-2027-bhavishyavani-hindi',
   'mokshada-ekadashi-2026',
   'mokshada-ekadashi-2026-date-parana-time',
   'palm-line-reading-how-to-read-palm-lines',
+  'pati-patni-jhagda-shukravar-upay',
   'pitru-dosh-meaning-remedies',
   'putrada-ekadashi-2027-date-parana-time',
   'rahu-antardasha-confusion-symptoms',
@@ -97,6 +106,7 @@ export const PUBLIC_BLOG_SLUGS: ReadonlySet<string> = new Set<string>([
   'shukra-antardasha-vivah-yog',
   'simha-rashi-2027-bhavishyavani-hindi',
   'snake-in-dream-meaning-hindu-astrology',
+  'som-pradosh-vrat-shadi-ke-upay',
   'star-triangle-square-on-palm-meaning',
   'surya-mahadasha-government-job',
   'swapna-shastra-sapne-ka-matlab-hindi',
@@ -114,4 +124,4 @@ export const PUBLIC_BLOG_SLUGS: ReadonlySet<string> = new Set<string>([
 export const isPublicBlog = (slug?: string | null): boolean =>
   typeof slug === 'string' && PUBLIC_BLOG_SLUGS.has(slug);
 
-// END — lib/public-blog.ts v1.0
+// END — lib/public-blog.ts v1.1
