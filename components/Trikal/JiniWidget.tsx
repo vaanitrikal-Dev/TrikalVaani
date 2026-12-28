@@ -3,7 +3,10 @@
 // ============================================================
 // CEO: Rohiit Gupta | Chief Vedic Architect | Trikaal Vaani
 // FILE: components/Trikal/JiniWidget.tsx
-// VERSION: 1.3 (15 Nov 2026 — Rohiit ji approved "sab ke liye haan": lekh ke jawab ke neeche VM ka
+// VERSION: 1.4 (28 Dec 2026 — Rohiit ji approved, Jini v1.12 ke saath: (1) /samjho ko pichhla sawaal bhi jaata hai —
+//   "kis saal mein?" jaisa adhoora sawaal samajh aaye. (2) VM ka "text" jawab dikhta hai (namaste / payment jaisi
+//   baat par Jini apna parichay deti hai, khaali line nahi). Baaki koi badlaav nahi; purani VM Jini ke saath bhi chalta hai.)
+// Prior — 1.3 (15 Nov 2026 — Rohiit ji approved "sab ke liye haan": lekh ke jawab ke neeche VM ka
 //   "aadhar" (Jini v1.11) ho to ek line "📜 Granth mein is vishay par: Dharma Sindhu — <pariccheda>". Sirf granth ka
 //   naam — koi arth nahi. aadhar na ho to pehle jaisa. Baaki koi badlaav nahi.)
 // Prior — 1.2 (3 Nov 2026 — Rohiit ji approved Option B: "Jini soch rahi hai" — Jini ke charon taraf
@@ -293,6 +296,7 @@ export default function JiniWidget() {
   };
 
   const push = (...m: Msg[]) => setMsgs((x) => [...x, ...m]);
+  const pichhla = useRef<{ q: string; niyat: string }>({ q: '', niyat: '' });   // v1.4: pichhla samjha hua sawaal
 
   // ---- /uttar (SSE) — Jini ke steps live
   const runUttar = async (niyat: string, sawaal: string, janam: Partial<Janam> | null) => {
@@ -411,7 +415,7 @@ export default function JiniWidget() {
       const res = await fetch(API + '/samjho', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ sawaal }),
+        body: JSON.stringify({ sawaal, pichhla: pichhla.current.q }),   // v1.4
       });
       d = await res.json().catch(() => ({}));
       if (res.status === 429) {
@@ -420,6 +424,8 @@ export default function JiniWidget() {
         return;
       }
       if (!res.ok || !d.ok) throw new Error('samjho');
+      // v1.4: vishay badla to naya sawaal yaad; wahi vishay ho ("aur kis saal mein") to pehla poora sawaal hi rahe
+      if (d.niyat && d.niyat !== pichhla.current.niyat) pichhla.current = { q: sawaal.slice(0, 200), niyat: d.niyat };
     } catch {
       push({ k: 'jini', text: 'Abhi Jini tak pahunch nahi ho pa rahi — thodi der baad poochiye, ya Rohiit ji se seedhi baat karein.' }, { k: 'wa' });
       setBusy(false); setPose(null);
@@ -434,6 +440,10 @@ export default function JiniWidget() {
   // ---- samjho ke baad ka raasta (v1.1: shayad / seekho ke baad bhi yahi)
   const aage = async (d: Record<string, any>, sawaal: string) => {
     // niyat nahi mili -> pehle "Kya aap yeh jaanna chahte hain?", warna lekh / granth / Rohiit ji
+    if (!d.niyat && typeof d.text === 'string' && d.text.trim()) {   // v1.4
+      push({ k: 'jini', text: d.text }, { k: 'wa' });
+      return;
+    }
     if (!d.niyat) {
       const m: Msg[] = [];
       if (d.blog?.url) {
