@@ -2,7 +2,19 @@
 // 🔱 TRIKAAL VAANI — CEO PROTECTION HEADER
 // ════════════════════════════════════════════════════════════════════════════
 // File:     app/api/cron/paid-recovery/route.ts
-// Version:  v1.8 (27 Oct 2026)
+// Version:  v1.9 (29 Dec 2026)
+// v1.9 (29 Dec 2026, Rohiit approved) — RAZORPAY LIST: RETRY + SAHI ALERT.
+//   28 Dec 8:45 PM: Razorpay ne ek baar "Too many requests" (429) diya, code ne
+//   dobara koshish kiye bina CRITICAL mail bhej diya; 5 min baad sab theek tha.
+//   A. RETRY: 429 / 5xx / timeout / network par kul 3 koshish (~5s, ~20s ruk kar),
+//      har koshish max 25s. 401 jaisi pakki galti par retry nahi, seedha alert.
+//   B. ALERT: sirf teeno koshish fail hone par. Ek dikkat = max 2 mail (dusra kam
+//      se kam 60 min baad, agar tab bhi band ho). Pehle 30 din mein 1 mail tha —
+//      asli band chhup jaata.
+//   C. DIKKAT KHATAM: Razorpay chalte hi 24h se purane list-fail alerts par
+//      ops_alerts.acknowledged = true, taaki AGLI dikkat ka mail phir aaye.
+//      Koi row delete nahi hoti. Baaki sab (recovery, retry, reports) waisa hi.
+// v1.8 (27 Oct 2026)
 // v1.8 (27 Oct 2026) — HAST REKHA v3 'needs_photo' (paise mile, pehli photo mein hatheli
 //   padhi nahi gayi, customer ko nayi photo ka screen dikha). Pehle isDelivered ise
 //   "delivered" maanta tha → customer nayi photo na bheje to alert kabhi nahi aata.
@@ -133,6 +145,84 @@ const NARRATIVE_JOBS = [
   { table: 'karmic_readings',  label: 'Karmic Reading',      page: 'karmic',  run: karmicPOST,  api: '/api/karmic-reading' },
   { table: 'muhurat_readings', label: 'Child Birth Muhurat', page: 'muhurat', run: muhuratPOST, api: '/api/muhurat-paid' },
 ] as const;
+
+// ── v1.9 — RAZORPAY LIST: RETRY + ALERT ────────────────────────────────────
+const RZP_WAITS_MS       = [5_000, 20_000]; // koshish 1 → ruko → 2 → ruko → 3
+const RZP_TRY_TIMEOUT_MS = 25_000;
+const LIST_FAIL_SUBJECT  = 'paid-recovery: Razorpay list fail';
+const LIST_FAIL_MAX_MAILS = 2;              // CEO niyam: ek dikkat = max 2 mail
+const LIST_FAIL_GAP_MIN   = 60;             // dusra mail itni der baad hi
+const LIST_FAIL_CLOSE_HOURS = 24;           // baar-baar chalu/band = ek hi dikkat
+
+const sleep = (ms: number) => new Promise<void>(r => setTimeout(r, ms));
+
+function errText(e: unknown): string {
+  return (e instanceof Error ? e.message : JSON.stringify(e) ?? String(e)).slice(0, 500);
+}
+
+/** Payments list, 429/5xx/timeout par ruk kar dobara. Aakhri error par .tries laga kar throw. */
+async function listPaymentsWithRetry(rzp: any, query: Record<string, number>): Promise<{ items: any[]; tries: number }> {
+  for (let i = 0; ; i++) {
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    try {
+      const list: any = await Promise.race([
+        rzp.payments.all(query),
+        new Promise((_, reject) => {
+          timer = setTimeout(() => reject(new Error(`timeout ${RZP_TRY_TIMEOUT_MS / 1000}s`)), RZP_TRY_TIMEOUT_MS);
+        }),
+      ]);
+      return { items: list?.items ?? [], tries: i + 1 };
+    } catch (e) {
+      // statusCode na ho = network/timeout (SDK tab TypeError deta hai) → retry
+      const code = Number((e as any)?.statusCode) || 0;
+      const retryable = code === 0 || code === 429 || code >= 500;
+      if (!retryable || i >= RZP_WAITS_MS.length) {
+        throw { code, tries: i + 1, text: errText(e) };
+      }
+      console.log(`[paid-recovery] razorpay list try ${i + 1} fail (${code || 'network'}), retry`);
+      await sleep(RZP_WAITS_MS[i] + Math.floor(Math.random() * 2_000));
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+}
+
+/** Ek dikkat = max 2 mail. "Khuli" dikkat = list-fail alerts jinka acknowledged false hai. */
+async function alertListFail(supa: any, f: { code: number; tries: number; text: string }): Promise<void> {
+  const { data, error } = await supa.from('ops_alerts').select('fired_at')
+    .like('subject', `${LIST_FAIL_SUBJECT}%`).eq('acknowledged', false)
+    .order('fired_at', { ascending: false }).limit(LIST_FAIL_MAX_MAILS);
+  // Jaanch hi fail ho to mail bhejo — chup rehne se behtar
+  const open = error ? [] : (data ?? []);
+  const lastMin = open.length ? (Date.now() - new Date(open[0].fired_at).getTime()) / 60_000 : Infinity;
+  if (open.length >= LIST_FAIL_MAX_MAILS || lastMin < LIST_FAIL_GAP_MIN) {
+    console.log(`[paid-recovery] list fail, mail nahi (khule ${open.length}, pichhla ${Math.round(lastMin)} min pehle)`);
+    return;
+  }
+  await raiseAlert({
+    severity: 'critical', source: 'paid-recovery',
+    subject: `${LIST_FAIL_SUBJECT} (${f.code || 'network'})`,
+    body: [
+      `Razorpay se payments ki list nahi mil rahi — ${f.tries} koshish fail.`,
+      `Error: ${f.text}`,
+      ``,
+      `Iska matlab: abhi "paisa aaya, report nahi" wali jaanch band hai. Har 5 min dobara koshish hogi.`,
+      f.code === 401
+        ? `ACTION: Razorpay key galat/badli hui hai — Cloudflare mein RAZORPAY_KEY_SECRET aur key id check karo.`
+        : open.length === 0
+          ? `ACTION: abhi kuch nahi karna. ${LIST_FAIL_GAP_MIN} min baad bhi fail hua to ek aur (aakhri) mail aayega.`
+          : `ACTION: yeh is dikkat ka aakhri mail hai. dashboard.razorpay.com khol kar dekho ki Razorpay chal raha hai ya nahi.`,
+    ].join('\n'),
+  });
+}
+
+/** Razorpay chal gaya → 24h se purane khule list-fail alerts band. Delete kuch nahi hota. */
+async function closeListFail(supa: any): Promise<void> {
+  const cutoff = new Date(Date.now() - LIST_FAIL_CLOSE_HOURS * 3600_000).toISOString();
+  const { error } = await supa.from('ops_alerts').update({ acknowledged: true })
+    .like('subject', `${LIST_FAIL_SUBJECT}%`).eq('acknowledged', false).lt('fired_at', cutoff);
+  if (error) console.log(`[paid-recovery] list-fail alert close nahi hua: ${error.message}`);
+}
 
 // ── v1.4 — HAST REKHA RETRY ────────────────────────────────────────────────
 const PALM_BUCKET      = 'palm-retry';
@@ -458,14 +548,16 @@ export async function GET(req: NextRequest) {
 
   let items: any[] = [];
   try {
-    const list: any = await rzp.payments.all({ from: now - WINDOW_SEC, to: now - GRACE_SEC, count: 100 } as any);
-    items = list?.items ?? [];
+    // v1.9: retry ke saath
+    const r = await listPaymentsWithRetry(rzp, { from: now - WINDOW_SEC, to: now - GRACE_SEC, count: 100 });
+    items = r.items;
+    if (r.tries > 1) summary.notes.push(`razorpay list: try ${r.tries} par chali`);
   } catch (e) {
-    const msg = e instanceof Error ? e.message : JSON.stringify(e);
-    await raiseAlertOnce({ severity: 'critical', source: 'paid-recovery',
-      subject: 'paid-recovery: Razorpay list fail', body: msg.slice(0, 800) }, ALERT_DEDUPE_HOURS); // v1.6
-    return NextResponse.json({ ok: false, error: `razorpay list: ${msg}` }, { status: 500 });
+    const f = e as { code: number; tries: number; text: string };
+    await alertListFail(supa, f);
+    return NextResponse.json({ ok: false, error: `razorpay list: ${f.text}`, tries: f.tries }, { status: 500 });
   }
+  await closeListFail(supa);
 
   let recoveriesThisRun = 0;
   const runStart = Date.now();
@@ -609,4 +701,4 @@ export async function GET(req: NextRequest) {
   return NextResponse.json({ ok: true, window_hours: WINDOW_SEC / 3600, ...summary });
 }
 
-// END — app/api/cron/paid-recovery/route.ts v1.8 | Trikaal Vaani | Rohiit Gupta, Chief Vedic Architect
+// END — app/api/cron/paid-recovery/route.ts v1.9 | Trikaal Vaani | Rohiit Gupta, Chief Vedic Architect
